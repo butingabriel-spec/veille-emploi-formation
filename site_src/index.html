@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Veille Emploi · Formation · Insertion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="entete">
+  <div class="enveloppe">
+    <p class="surtitre">Veille en sources ouvertes</p>
+    <h1 id="titre-site">Veille Emploi · Formation · Insertion</h1>
+    <p class="meta" id="maj">Chargement…</p>
+  </div>
+</header>
+
+<main class="enveloppe">
+  <section id="bandeau-semaine" class="bandeau" hidden></section>
+
+  <div class="disposition">
+    <aside class="filtres" aria-label="Filtres">
+      <label class="bloc">
+        <span class="etiquette">Rechercher</span>
+        <input id="f-texte" type="search" placeholder="CPF, France Travail, EPIDE…">
+      </label>
+
+      <fieldset class="bloc">
+        <legend class="etiquette">Période</legend>
+        <div class="segments" id="f-periode">
+          <button data-j="1">24 h</button><button data-j="7" class="actif">7 j</button><button data-j="30">30 j</button><button data-j="365">Tout</button>
+        </div>
+      </fieldset>
+
+      <fieldset class="bloc">
+        <legend class="etiquette">Thèmes</legend>
+        <div id="f-themes" class="cases"></div>
+      </fieldset>
+
+      <fieldset class="bloc">
+        <legend class="etiquette">Niveau d'attention minimal</legend>
+        <select id="f-niveau">
+          <option value="0">Tous</option>
+          <option value="1">Modéré et plus</option>
+          <option value="2">Important et plus</option>
+          <option value="3">Critique</option>
+        </select>
+      </fieldset>
+
+      <label class="bloc">
+        <span class="etiquette">Dispositif</span>
+        <select id="f-dispositif"><option value="">Tous les dispositifs</option></select>
+      </label>
+
+      <label class="bloc">
+        <span class="etiquette">Type de source</span>
+        <select id="f-type"><option value="">Toutes</option></select>
+      </label>
+
+      <button id="f-reset" class="lien">Réinitialiser les filtres</button>
+    </aside>
+
+    <section class="flux" aria-live="polite">
+      <p class="compteur" id="compteur"></p>
+      <div id="liste"></div>
+    </section>
+  </div>
+
+  <details class="sante" id="sante">
+    <summary>État des sources</summary>
+    <div id="sante-contenu"></div>
+  </details>
+</main>
+
+<footer class="pied enveloppe">
+  <p>Outil de veille indépendant fondé exclusivement sur des sources publiques. Les résumés et niveaux d'attention sont générés automatiquement : se reporter à la source avant tout usage.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

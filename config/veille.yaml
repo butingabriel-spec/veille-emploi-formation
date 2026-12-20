@@ -1,0 +1,204 @@
+# =====================================================================
+#  Configuration de la veille Emploi · Formation · Insertion
+#  Ce fichier est le seul à modifier pour ajuster la veille :
+#  ajouter un mot-clé, un dispositif ou une source, puis enregistrer.
+# =====================================================================
+
+parametres:
+  titre_site: "Veille Emploi · Formation · Insertion"
+  fenetre_jours: 14          # on ignore les articles publiés il y a plus de N jours lors de la collecte
+  affichage_jours: 365       # le site affiche l'archive sur N jours
+  modele_articles: "claude-haiku-5-5"    # résumés article par article (rapide, peu coûteux)
+  modele_synthese: "claude-sonnet-5-5"   # synthèse hebdomadaire (plus fin)
+  jour_synthese: 0           # 0 = lundi
+
+# ---------------------------------------------------------------------
+#  Thèmes. Chaque thème a :
+#   - des dispositifs (étiquette -> variantes de nom). Un article qui en
+#     mentionne une variante est rattaché au dispositif.
+#   - des termes plus généraux qui rattachent l'article au thème.
+#  Règle d'écriture : les sigles courts en MAJUSCULES (CPF, VAE...) sont
+#  cherchés tels quels ; le reste ignore majuscules et accents.
+# ---------------------------------------------------------------------
+themes:
+  - id: formation
+    label: "Formation professionnelle"
+    dispositifs:
+      "CPF": ["compte personnel de formation", "CPF", "mon compte formation", "moncompteformation"]
+      "OPCO": ["OPCO", "opérateur de compétences", "opérateurs de compétences"]
+      "France Compétences": ["France Compétences"]
+      "Certifications / RNCP": ["RNCP", "répertoire national des certifications", "certification professionnelle", "certifications professionnelles", "répertoire spécifique"]
+      "Qualiopi": ["Qualiopi"]
+      "VAE": ["VAE", "validation des acquis de l'expérience", "France VAE"]
+      "Apprentissage / alternance": ["apprentissage", "apprentis", "alternance", "contrat de professionnalisation", "Pro-A", "CFA"]
+      "Transitions professionnelles": ["transitions collectives", "Transco", "projet de transition professionnelle", "PTP", "Transitions Pro", "reconversion professionnelle"]
+      "FNE-Formation": ["FNE-Formation", "FNE Formation"]
+      "PIC / PRIC": ["plan d'investissement dans les compétences", "PRIC", "pacte régional d'investissement dans les compétences"]
+      "GEPP / GPEC": ["GPEC", "GEPP", "gestion des emplois et des parcours professionnels", "gestion prévisionnelle des emplois"]
+      "Plan de développement des compétences": ["plan de développement des compétences"]
+    termes:
+      - formation professionnelle
+      - formation continue
+      - organisme de formation
+      - organismes de formation
+      - compétences vertes
+      - transition écologique et compétences
+      - métiers en tension
+      - compétences émergentes
+      - micro-learning
+      - ingénierie pédagogique
+      - innovation pédagogique
+      - formation à distance
+      - intelligence artificielle et formation
+      - IA et formation
+      - montée en compétences
+      - reconversion
+
+  - id: eloignes
+    label: "Personnes éloignées de l'emploi"
+    dispositifs:
+      "France Travail / réseau pour l'emploi": ["France Travail", "réseau pour l'emploi", "loi pour le plein emploi", "loi plein emploi"]
+      "RSA (accompagnement)": ["RSA", "revenu de solidarité active", "15 heures d'activité", "15 heures"]
+      "CEJ": ["contrat d'engagement jeune", "CEJ"]
+      "IAE": ["insertion par l'activité économique", "IAE", "SIAE", "chantier d'insertion", "ateliers et chantiers d'insertion", "entreprise d'insertion", "entreprises d'insertion", "association intermédiaire", "ETTI"]
+      "PEC": ["parcours emploi compétences", "parcours emploi-compétences"]
+      "Emplois francs": ["emplois francs", "emploi franc"]
+      "E2C / EPIDE": ["école de la deuxième chance", "écoles de la deuxième chance", "école de la 2e chance", "E2C", "EPIDE"]
+      "Missions locales": ["mission locale", "missions locales"]
+      "Handicap et emploi": ["Agefiph", "OETH", "obligation d'emploi des travailleurs handicapés", "entreprise adaptée", "entreprises adaptées", "ESAT", "Cap emploi", "travailleurs handicapés"]
+      "TZCLD": ["territoires zéro chômeur", "territoire zéro chômeur", "TZCLD"]
+    termes:
+      - insertion professionnelle
+      - éloignés de l'emploi
+      - éloignées de l'emploi
+      - retour à l'emploi
+      - parcours d'insertion
+      - accompagnement global
+      - accompagnement social
+      - publics vulnérables
+      - précarité
+      - illettrisme
+      - illectronisme
+      - chômage de longue durée
+      - demandeurs d'emploi de longue durée
+      - non-recours
+      - accès aux droits
+      - invisibles
+      - NEET
+      - NEETs
+      - quartiers prioritaires
+      - QPV
+      - discrimination à l'embauche
+      - discriminations à l'embauche
+      - solidarité à la source
+
+  - id: etrangers
+    label: "Insertion professionnelle des personnes étrangères"
+    dispositifs:
+      "Formation linguistique / FLE": ["FLE", "français langue étrangère", "formation linguistique", "cours de français", "apprentissage du français"]
+      "CIR / OFII": ["contrat d'intégration républicaine", "OFII", "Office français de l'immigration et de l'intégration"]
+      "Protection internationale": ["bénéficiaires de la protection internationale", "BPI", "réfugiés", "programme AGIR", "HOPE"]
+      "Titres de séjour et métiers en tension": ["titre de séjour métiers en tension", "régularisation par le travail", "travailleurs étrangers"]
+    termes:
+      - primo-arrivants
+      - primo-arrivant
+      - personnes étrangères
+      - étrangers et emploi
+      - intégration professionnelle
+      - intégration des étrangers
+      - migrants et emploi
+      - immigration de travail
+      - parcours d'intégration
+
+# Si l'un de ces termes apparaît, l'article est écarté (faux positifs connus).
+exclure:
+  - crédit d'impôt recherche
+  - crédit d'impôt innovation
+  - Champions League
+  - Ligue des champions
+
+# ---------------------------------------------------------------------
+#  Sources
+# ---------------------------------------------------------------------
+sources:
+
+  # Requêtes Google News par mot-clé (presse générale et spécialisée,
+  # y compris les titres des médias payants).
+  google_news_requetes:
+    - '"compte personnel de formation" OR CPF formation'
+    - 'France Compétences OR OPCO OR Qualiopi'
+    - '"formation professionnelle" réforme OR décret OR rapport'
+    - 'apprentissage alternance aide OR réforme OR décret'
+    - 'VAE OR "validation des acquis"'
+    - '"France Travail" accompagnement OR réforme OR RSA'
+    - '"contrat d''engagement jeune" OR "missions locales"'
+    - '"insertion par l''activité économique" OR "chantier d''insertion"'
+    - '"école de la deuxième chance" OR EPIDE OR NEET'
+    - 'handicap emploi Agefiph OR "entreprises adaptées" OR OETH'
+    - '"territoires zéro chômeur"'
+    - 'primo-arrivants OR "formation linguistique" OR "contrat d''intégration républicaine"'
+    - 'réfugiés emploi insertion professionnelle'
+    - '"métiers en tension" formation OR recrutement'
+    - '"chômage de longue durée" OR "éloignés de l''emploi"'
+
+  # Sites suivis via Google News (site:domaine). Ajouter/retirer librement.
+  google_news_sites:
+    institutionnel:
+      - travail-emploi.gouv.fr
+      - dares.travail-emploi.gouv.fr
+      - francetravail.org
+      - francecompetences.fr
+      - info.gouv.fr
+      - vie-publique.fr
+      - insee.fr
+    controle_et_strategie:
+      - ccomptes.fr
+      - igas.gouv.fr
+      - strategie-plan.gouv.fr
+      - strategie.gouv.fr
+      - lecese.fr
+    think_tanks:
+      - tnova.fr
+      - jean-jaures.org
+      - institutmontaigne.org
+      - ipp.eu
+    medias_specialises:
+      - centre-inffo.fr
+      - banquedesterritoires.fr
+      - lagazettedescommunes.com
+      - aefinfo.fr
+      - focusrh.com
+      - ash.tm.fr
+      - lemoniteur.fr
+
+  # Veille internationale (en anglais, résumée en français par l'IA).
+  google_news_international:
+    - '"vocational training" policy OECD OR ILO OR Cedefop'
+    - '"active labour market" policy evaluation'
+    - 'migrants "labour market integration"'
+    - '"skills" "green transition" workforce OECD'
+
+  # Flux RSS directs (optionnel) : nom -> URL. À compléter au fil de l'eau.
+  rss: {}
+
+  # Publications académiques (HAL + OpenAlex).
+  academique_requetes:
+    - formation professionnelle
+    - insertion professionnelle
+    - politiques de l'emploi
+    - compte personnel de formation
+    - insertion par l'activité économique
+    - intégration des réfugiés emploi
+
+  # Journal officiel via l'API Légifrance (nécessite un accès PISTE gratuit).
+  legifrance_requetes:
+    - compte personnel de formation
+    - formation professionnelle
+    - apprentissage
+    - validation des acquis de l'expérience
+    - France Travail
+    - insertion par l'activité économique
+    - contrat d'engagement jeune
+    - revenu de solidarité active
+    - travailleurs handicapés
+    - contrat d'intégration républicaine
