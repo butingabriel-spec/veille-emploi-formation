@@ -81,6 +81,9 @@ def trier(bruts: list[dict], cfg: dict, deja_vus: set[str]) -> list[dict]:
             date = dt.datetime.fromisoformat(a["date"])
         except ValueError:
             continue
+        if date > maintenant():  # dates de publication futures (revues) : ramenées à aujourd'hui
+            date = maintenant()
+            a = {**a, "date": date.isoformat(timespec="seconds")}
         # Le JO et les publications académiques passent même sans date récente précise.
         if date < limite and a["type_source"] not in ("jo",):
             continue

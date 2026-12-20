@@ -64,7 +64,9 @@ def main():
 
     # Note hebdomadaire de la semaine écoulée, le jour prévu (ou à la demande).
     aujourd_hui = maintenant().date()
-    lundi_ecoule = aujourd_hui - dt.timedelta(days=aujourd_hui.weekday() + 7)
+    # Semaine écoulée = la dernière semaine lundi-dimanche terminée (ou se terminant aujourd'hui).
+    dernier_dimanche = aujourd_hui - dt.timedelta(days=(aujourd_hui.weekday() + 1) % 7)
+    lundi_ecoule = dernier_dimanche - dt.timedelta(days=6)
     cible = SEMAINES / f"{semaine_iso(dt.datetime.combine(lundi_ecoule, dt.time(), dt.timezone.utc))}.json"
     if args.semaine or (aujourd_hui.weekday() == int(cfg["parametres"].get("jour_synthese", 0)) and not cible.exists()):
         produire_semaine(archive, cfg, lundi_ecoule)
