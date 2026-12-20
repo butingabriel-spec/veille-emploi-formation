@@ -1,28 +1,530 @@
 [
  {
-  "titre": "Salaire conseiller en insertion professionnelle 2026 : grille en mission locale, en chantier d'insertion ou en organisme de formation, et rappel de salaire",
-  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdUlqd2QzMk1YRlcxNkd3bzhnZnAwNlZwbzYxeFBBb2o2T2FvNzI1QlZiSjNiRDdMQzFmQURldko2bWVlUm1UeGJDYVJQU05tZmdyRGdUcmpPTzlzV1FGT3dOQk1PQk5TcHJ0TmF6U01wSFNiTnJzTFRNTENUQ0lVdEtiZkcxNlpBcUVtRjFjd21aZjRwVFFTeDNRQlBXd3RFUEJGWko3NmQtWGtoWUt1Z2hMZVM5akd6bVlaWFFJMXBzOGlNUHctakxOREtZQVdNem0zWnZ6MURLa29rUExoWjNRNzBQQQ?oc=5",
-  "source": "Hassan KOHEN",
-  "date": "2026-12-13T16:22:00+00:00",
-  "extrait": "Salaire conseiller en insertion professionnelle 2026 : grille en mission locale, en chantier d'insertion ou en organisme de formation, et rappel de salaire Hassan KOHEN",
+  "titre": "France compétences : les dotations 2027 de l’alternance, du CPF et de la reconversion",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUDAtVFU4T19LY1N4YU5jNVBkNno4TDcxZF9RaG1XZzZ1UThwOVRjVDZ1U3RidGRYOTZfd0h4MjRERkZybzItTDF5NF93d1U2LWh0T0hEeUYwazR0eWRId05PQ2VyS3BUekNaSHNCOFNsNUNEdF9hWVF0VHZ6bThxa282YWpTZ2FmQlp0REdvYmI?oc=5",
+  "source": "Economie Matin",
+  "date": "2026-12-15T07:48:02+00:00",
+  "extrait": "France compétences : les dotations 2027 de l’alternance, du CPF et de la reconversion Economie Matin",
   "type_source": "presse",
-  "origine": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
   "themes": [
-   "eloignes",
    "formation"
   ],
   "dispositifs": [
-   "IAE",
+   "Apprentissage / alternance",
+   "CPF",
+   "France Compétences"
+  ],
+  "termes": [
+   "CPF",
+   "France Compétences",
+   "alternance",
+   "reconversion"
+  ],
+  "score": 15,
+  "id": "9dac120521222e34",
+  "autres_sources": []
+ },
+ {
+  "titre": "Coup dur pour l’École de la 2e chance : « C’est une entourloupe pour faire sortir ceux qui sont les plus éloignés de l’emploi »",
+  "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNZHYwbmhwTmo2S051c193SHZLZEVSNEZQNkpMdm52YzdIUWhFeHg3LTdkTHotN25BempVcVVtS3NLQVVCZlBta2pkQzF2dldqOHU1ZzR6VjN6c0xBelJ5Z0hLSWZ3enZqaXFDYVhNNmg0THVEcFp4eFJMRDRobzY0RklEdS01OE1nSU12cW0wY1JEVU1IRnFMYVV1RF9yMjBsTkU4M2dQOTRVSVc3cGxOajk5MDJ6YjhORzdJUHJJWVNFbTRUd1VyRTVuUGhVelJieS1IQm1JYVQ4eEQ0RVozQW9oUmY2elcwWmVyQVV6VV9tVU5Lb2ZaOV9yQU5EUEdXS0hOM0czOEM4bENfNWpZbFdBdVpISEVuMU52djRSc1daMjV2OWc?oc=5",
+  "source": "Ouest-France",
+  "date": "2026-12-10T08:00:00+00:00",
+  "extrait": "Coup dur pour l’École de la 2e chance : « C’est une entourloupe pour faire sortir ceux qui sont les plus éloignés de l’emploi » Ouest-France",
+  "type_source": "presse",
+  "origine": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "E2C / EPIDE"
+  ],
+  "termes": [
+   "école de la 2e chance",
+   "éloignés de l'emploi"
+  ],
+  "score": 7,
+  "id": "e5e6b8bc71e0d9ad",
+  "autres_sources": [
+   "maville.com"
+  ]
+ },
+ {
+  "titre": "Paris : Lancement du prix national « Entreprises avec les réfugiés »",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd0U5Nng2STJCTXJldEt1SjQ1eTVuUzRYc0pDN1FpYnR2MEZLeU13VE44bmFoQTJVbURNNkNzc2Fpaml2aGxDTV92UXpxd05Nb2JSbVNkdS1mUmJBS2swYUNKOEdtRXVPdzRPSm1YUXhiRTBfd1A2OXdaSlZPSzI0NDlhaXlsN3RucW90aVpLMWN4dnByd09vR25KM2V0WTV5ZjczejRQN1JxY094TXc?oc=5",
+  "source": "Presse Agence",
+  "date": "2026-12-19T00:00:00+00:00",
+  "extrait": "Paris : Lancement du prix national « Entreprises avec les réfugiés » Presse Agence",
+  "type_source": "presse",
+  "origine": "GNews · réfugiés emploi insertion professionnelle",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [
+   "Protection internationale"
+  ],
+  "termes": [
+   "réfugiés"
+  ],
+  "score": 4,
+  "id": "a152d05e144cf4fa"
+ },
+ {
+  "titre": "Poste à pourvoir au Conseil danois pour les réfugiés (DRC) – 17 Décembre 2026",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ0xfMjQ3cEJxN3JqcjRJTWlFZWRNZU9LYnNKcHdlV0RUUjAyNHMtWUNiYXJ4TEt5WFJDczhhVGdGZXdmcDZONHpGRUNhWHZYZlhzQ0RpMHgwb2E3Vml2cUpKYjRoR20tSTltVzhFWEJIeFh2cmVCWWZjcXdCWndOLXc5bHQ5SlNqYzJmNmdCbjFwUnFUMmx5WGNIZWhXQQ?oc=5",
+  "source": "YOP L-FRII",
+  "date": "2026-12-17T18:26:31+00:00",
+  "extrait": "Poste à pourvoir au Conseil danois pour les réfugiés (DRC) – 17 Décembre 2026 YOP L-FRII",
+  "type_source": "presse",
+  "origine": "GNews · réfugiés emploi insertion professionnelle",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [
+   "Protection internationale"
+  ],
+  "termes": [
+   "réfugiés"
+  ],
+  "score": 4,
+  "id": "3e49a8079a45de67"
+ },
+ {
+  "titre": "Luxembourg : offres d’emploi aux travailleurs étrangers en 2027, candidatez dès maintenant-17 décembre 2026",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWdWSEZycFdQekNsYnJvZWQxMWNvNS01OVZtVmJjUFRqQWYwcWt2Q3dzeXVlLXBWMzQyb2xiME01bU4yWGJtZUVyb3NMdWVhbE92RTdHUXNNUk0tQWpSVEt6Z2xzaERHOW9TaXlDakJBNmp3RE80bG5jbS1aeDdwcUFQZENSOHd0ZnEzeC03eFJVc294RmZmVzl1NktJXzdzUzZVSU5fR3VyM2ZKdC1Oekk4SDk4U1BPNzFVWnRZMmxkN01GYWc?oc=5",
+  "source": "YOP L-FRII",
+  "date": "2026-12-17T14:00:39+00:00",
+  "extrait": "Luxembourg : offres d’emploi aux travailleurs étrangers en 2027, candidatez dès maintenant-17 décembre 2026 YOP L-FRII",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [
+   "Titres de séjour et métiers en tension"
+  ],
+  "termes": [
+   "travailleurs étrangers"
+  ],
+  "score": 4,
+  "id": "52c62ab71cd78324"
+ },
+ {
+  "titre": "Une proposition pour la France : Fabien Roussel veut remplacer le RSA par un emploi ou une formation - 17/12",
+  "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQVVRBUVRBLXBEb1dobzk1WG9MRmgyeG1VSWFJYmNNZFJ5OGppZ3MzQWZtb2NiZkQySDdTaGtPbmlBalJyb1J5aHA1TUdTaGU4UnlNdWRNQklsLVdKNFNMS0JpWUVYbDVDVU5kMWVZVENvaXJVM283MzM3azlTcGdLYjl2aFJvOGhJYTJjcUFXTEZXRTNCejJ4ejJwdEo0R2xaMnFOOGxKbWVSR1hFMlVHZElSN3JlY1E4X19faFVrcnZDTVVZMHd1MXBmNjc3M2ZjVzA3ZEVEbk0tUllKSmVtZ2x3V1AzOVI3R2l4cEw2MjlpSkpSQzVQQk9lYW1pRzQ0RVNaRWdHNjdhZ0xqS1B6aA?oc=5",
+  "source": "RMC",
+  "date": "2026-12-17T06:05:28+00:00",
+  "extrait": "Une proposition pour la France : Fabien Roussel veut remplacer le RSA par un emploi ou une formation - 17/12 RMC",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "RSA"
+  ],
+  "score": 4,
+  "id": "86babca1b68f9de5"
+ },
+ {
+  "titre": "Campus numérique thématique : nouvelle formation pour enrichir vos pratiques d’enseignement du FLE",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUS03WXJONmVpODBjX1VTQ1hGdlZ6WURKTUh3ZEJkVDFLQ3Y3d0pyVmU5SE5kS1BZUUIwNFpWcTlMNS1QYXB4YjRPSlhZNDZFTTF1eEhSaXFKR1kyaVhodGpnLWY5YnJYdEFXY05YeTBMNjVuUzhycTRtSERGNnhEOC0tWjIxYTZJYWV2RGRjZk1Jc29CQ19EUmlZcFdlMTJic1RjSFZ4eGluYmVuMGNzbVBKbmNQaWF5Z3h6c0NDSE5scVQwU0E?oc=5",
+  "source": "Université Marie & Louis Pasteur",
+  "date": "2026-12-15T08:00:00+00:00",
+  "extrait": "Campus numérique thématique : nouvelle formation pour enrichir vos pratiques d’enseignement du FLE Université Marie & Louis Pasteur",
+  "type_source": "presse",
+  "origine": "GNews · \"français langue étrangère\" OR FLE adultes OR travail",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [
+   "Formation linguistique / FLE"
+  ],
+  "termes": [
+   "FLE"
+  ],
+  "score": 4,
+  "id": "9fa1ac46bdc0b514"
+ },
+ {
+  "titre": "Handicap en entreprise : comment éviter l’explosion de la facture Agefiph ?",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWGpsVTd4bTh4bG5zQml2cWN1N3lTRUdac3o1WEJpNmNweHNZdnN1UEtYQUVWeGM2ejk3SDdXOFBqNl82bDM2U2JsaF85RFVoVUp0Y3lJN3FybU5TMG9lOTRHZWJCMFo5NVVGRFM3QjhxdTZFRWJ4TUdWN0JmVjVVdUNBYUt1bnRFcTVUeUxlcGhBSEJVTlZyNzZ6UUhXYmJsNE9jQ25MR0piaHpKbzRETEYxLVJjZ9IBuwFBVV95cUxQM2JNb00wWUROc0dsSVlxOWhvV2xNRjlTOFZSaVgwbi1hYXRtLTVpQjNIZGo2alVqbC1GTUFUelFnRnd5YU1kZnhWclR3N0xpbnRELV9KWlRnQllxVjFCdUhYZm1lMHZpbkdXdkdxOEtPQkt4R1FDYXJXMlBFQWdNM1pXa0dWUXJXMzFZR09OMHJjQ1dpeFJFY3VweXE0R2dkZ0xmNl9GNlBIZWJBMUhIUkNTMS1ySEZJaVI4?oc=5",
+  "source": "Beaboss.fr le site des dirigeants de petites et moyennes entreprises",
+  "date": "2026-12-15T06:00:04+00:00",
+  "extrait": "Handicap en entreprise : comment éviter l’explosion de la facture Agefiph ? Beaboss.fr le site des dirigeants de petites et moyennes entreprises",
+  "type_source": "presse",
+  "origine": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Handicap et emploi"
+  ],
+  "termes": [
+   "Agefiph"
+  ],
+  "score": 4,
+  "id": "751ff86272c0d3f8"
+ },
+ {
+  "titre": "\"Nous donnons la priorité aux Britanniques\": pourquoi la gauche au pouvoir au Royaume-Uni ferme l'accès à 32 métiers supplémentaires aux travailleurs étrangers (mécaniciens, commerciaux...)",
+  "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNSHBDUGVHYkxrWmY3TGJNRUZpMTF1bm1xdXJlZkpZSHBoejRqaFRmU0JBMWI2cHdEdzJYUmZnb2ZJQjE5SGdjY2FsdjVOYnRoVGpHekRKLU9pa1BjcWhuYkQxVzUtbUMxcWdSQXlTbTBERXVyS040ckt6TGUzR0t3Mk85WW1YVVVUQWVXNVJSc2JnV2tPY3Z3VzhRbHRUek1YSmxoYkdYNVctMlpVei0tbUhQMVFxQWJ3X1BLN1pHZ2NTcGRRLWFiMHN1S1dDbWlURS1sRUNuVEhDdjZ3aTNRXzRhMVhRNDFJQ21WdWhQdDhCc000MC1FaV9NZDFwc2hTRkwtb25xUHBwa3R0bVAwc1lrUW1mYXZXb3FkQWwxWjZLbkF6SXByNmpVdWM2RFcta0lUcjJVUnNXaC1ZSmhMcHE0YTBQUU5tYkhWN3h5Y3dqV3VnSzBRbkNtVQ?oc=5",
+  "source": "BFM",
+  "date": "2026-12-11T08:00:00+00:00",
+  "extrait": "\"Nous donnons la priorité aux Britanniques\": pourquoi la gauche au pouvoir au Royaume-Uni ferme l'accès à 32 métiers supplémentaires aux travailleurs étrangers (mécaniciens, commerciaux...) BFM",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [
+   "Titres de séjour et métiers en tension"
+  ],
+  "termes": [
+   "travailleurs étrangers"
+  ],
+  "score": 4,
+  "id": "69cbc038b70c64a1"
+ },
+ {
+  "titre": "Burger King renforce son partenariat avec France Travail pour accompagner sa croissance",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdGpzdXdWRkZDZTlMN3FZUjRlbWFxTmpibTF2NDlWTnBrakJoX01Jcm9MRHZhTGxOeDZQU3oyaU56NVRjSlVmb2FEN05GWkpJQ0NQWFNBTmE4MGdHSTdHb3V2UFBaZ1M1Q0RDem0tMU9fZkhIR2FJU2hyMzI3Mkl6VE1CODktbkxYSTMzTGd4dktKNDNEak5DUGVKTGROVVkzWWlSM2x2SG1xdFVzNnNEUHlDUm1zZ1QtR0ZkdUhUeUFDYTJPSlE?oc=5",
+  "source": "Tendances restauration",
+  "date": "2026-12-10T12:55:26+00:00",
+  "extrait": "Burger King renforce son partenariat avec France Travail pour accompagner sa croissance Tendances restauration",
+  "type_source": "presse",
+  "origine": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "aa87913ce9a55e0e"
+ },
+ {
+  "titre": "Burger King vise 3 000 créations d’emplois par an avec France Travail et Cheops",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2luSW1sdXZVcWdUYWlGNTA5TnkxSWszX0tINkRPTXJnbTRudTJvSzlNd0x1N3dadzdnZFNwZmJVVXRQeGhyNFBHN3k0WUJxWjNsU0VLWXBOUEZMTTNGbnlFMjdibzZ1QVptYnZSX1VxVkhodXN4enhwQ0hEWGNjTm14NlE2WlFCWDBaSUhBVFJJT085eE02ak52NTBRYnVPY3lQbjBTTU1ESUxiakE4RENuZG1Dd2sxYldEVw?oc=5",
+  "source": "France Snacking",
+  "date": "2026-12-09T08:00:00+00:00",
+  "extrait": "Burger King vise 3 000 créations d’emplois par an avec France Travail et Cheops France Snacking",
+  "type_source": "presse",
+  "origine": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "f991849be1ab7659"
+ },
+ {
+  "titre": "Marina FERRARI aux rencontres nationales des Missions Locales le 10 décembre à Reims",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGRTbTA1MGtJMzVPSUdseVJFSWtsRl9jaTVHSzNHeWljOU9CS204Q09jMkc5QUZncHVEbnYwamZMSkxfeGRDVDVsRmtyaHQ4U3RtbWw3b29KUVR2WlRldnVoZDNHaDdIQV9NMmxUd2FSRU5BUTZBVDljZzZodHVUeFAzaHlEYll0cDBoOGFCc0x6aFBveHVmMG4zbVc1NmRodDAtdkRkU2s3M01lWG13dWFSVk0?oc=5",
+  "source": "Jeunes.gouv",
+  "date": "2026-12-08T15:20:36+00:00",
+  "extrait": "Marina FERRARI aux rencontres nationales des Missions Locales le 10 décembre à Reims Jeunes.gouv",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
    "Missions locales"
   ],
   "termes": [
-   "chantier d'insertion",
-   "insertion professionnelle",
-   "mission locale",
-   "organisme de formation"
+   "missions locales"
   ],
-  "score": 14,
-  "id": "33f2f7b6f18ae442"
+  "score": 4,
+  "id": "438f242a5e52e146"
+ },
+ {
+  "titre": "Emploi des travailleurs handicapés : extinction progressive du dispositif ECAP d’ici 2032",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05MUlYdjVKVzUycFFBc1ZTVXI0T1RGNWw0Ujk3ajRHRTQ5X0MyRGNvV2I0akg1TkJNTUwwcDZzZU94RFhnOXFWRXB2R2Z1RHh4NWEwM0FJQncyREJpekwzMDgxSTZGRndvQ1JkNmllN1lfQ3dXT2dKT3Fyb3BMQQ?oc=5",
+  "source": "Otre",
+  "date": "2026-12-08T10:10:25+00:00",
+  "extrait": "Emploi des travailleurs handicapés : extinction progressive du dispositif ECAP d’ici 2032 Otre",
+  "type_source": "presse",
+  "origine": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Handicap et emploi"
+  ],
+  "termes": [
+   "travailleurs handicapés"
+  ],
+  "score": 4,
+  "id": "6a1d0791edb05ff8"
+ },
+ {
+  "titre": "France Travail : les États de l’UE veulent prolonger la coopération des services de l’emploi",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQzM3VkthTE9TNlVmYVVwbWxwLU1HSWVUajlHSUZXWUhEVUFaSUEyV0hGNUxFNWltR2dxcDVGN3M5TDl4Sy1WbHN5WDl1M21TVzBRR2dRVHQ3LUNlQmI2VnpMZUplRV9aN1NEMjVZaHo0TDAxUmU3OTVuTDIwOGxOSXdlYTc3b0FxVVZyYVQ1ZTlWdFZLbkJTWg?oc=5",
+  "source": "GBV Dillenburg",
+  "date": "2026-12-07T21:48:59+00:00",
+  "extrait": "France Travail : les États de l’UE veulent prolonger la coopération des services de l’emploi GBV Dillenburg",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "87be258bf04613a4"
+ },
+ {
+  "titre": "Contribution AGEFIPH : un projet de décret prévoit de supprimer la déduction au titre des ECAP",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTnh2VmZqTDVKMG5veWRvVGxLZEwtSEkwcmVCOTc3VGdta2FCSWhqNUtlVUhmYm8zMEtYWDhQa1dwT25PZlgtTXFmRWxaSXp3ck1OOVNPTHF4a1FGbjBfM1puRlFRM0tSWWVPeTNzQjZsQXlpbTBhaC1PSmZrcFBoQnRxTnZWalVkci1faDROWl9GVTJIR3dTRHlJcHY1Zk9ZOUtIVzlKR1QxdDRxSS1OSDRuWjd0ZG84WkRUQXBwcm9tTXZXdTR6THptS19xbEd3RUdVdm9CWjJvYjg?oc=5",
+  "source": "Revue Fiduciaire",
+  "date": "2026-12-06T23:15:00+00:00",
+  "extrait": "Contribution AGEFIPH : un projet de décret prévoit de supprimer la déduction au titre des ECAP Revue Fiduciaire",
+  "type_source": "presse",
+  "origine": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Handicap et emploi"
+  ],
+  "termes": [
+   "Agefiph"
+  ],
+  "score": 4,
+  "id": "d4e9b2c3d5e26268"
+ },
+ {
+  "titre": "Renforcer la formation professionnelle et soutenir l'accès des femmes à l'emploi.",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQzlrNDRGR2tyZmVyZkNpWmd5aUZGOEVGSmdzVXRzcnI2SGExRG81bHBfU09VZHpUSDJLeG1CTUtOUG03WVBPejZITVk4WUM1dW1jY0lrSWZTdUZpdzk1TUt5ZmtoNnhwdkcyM3V4d2JhYW1qR2h1VUw5M0lqeXJDQkRnajRIS0hn?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-20T08:25:18+00:00",
+  "extrait": "Renforcer la formation professionnelle et soutenir l'accès des femmes à l'emploi. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "a01797634bc6c413"
+ },
+ {
+  "titre": "Métiers en tension en France : fin de la régularisation le 31 décembre 2026",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcEhyMVFoUnd6THVNU2luWkNNNTBNY3lSZG83a0pxSldxTWxFWmZmMnk2dDFLR2lqaHBBVmFfX1M5aDF1bU5HeTY3MF85REZXOGl3a2NHX0tJV2x0RnRYSm1kY0wyYzJ3UjRZNTJ5MUJMV1FiNHgzTWxCc3pXNU1DUHJlYjIxRGJzbV84?oc=5",
+  "source": "Voyage France Algerie",
+  "date": "2026-12-19T13:40:58+00:00",
+  "extrait": "Métiers en tension en France : fin de la régularisation le 31 décembre 2026 Voyage France Algerie",
+  "type_source": "presse",
+  "origine": "GNews · \"métiers en tension\" titre de séjour OR régularisation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "métiers en tension"
+  ],
+  "score": 3,
+  "id": "b13486269a19435b"
+ },
+ {
+  "titre": "Formation professionnelle adaptée aux besoins des entreprises, garantissant un placement professionnel.",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0plVVowVHNxdUFLSGpqS1R3dUZTVkZ6WTRFaGVUV093SUk0ekNDaWxTY0ptV01tNDB5UjVFVTZEQmJYYnFuT1QwYU84bUg5TW9PNERmbUpsSjVIWUdzYm9zajl4TUxRcVdQQlpTWnp1UHpIZ2JlR3E4dDFtVFZhNA?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-19T12:03:18+00:00",
+  "extrait": "Formation professionnelle adaptée aux besoins des entreprises, garantissant un placement professionnel. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "61bd2c53229b8dec"
+ },
+ {
+  "titre": "L'assurance chômage élargit les possibilités de formation professionnelle pour les travailleurs.",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQmM2VFNSZ3o5Vkh1emR6dGhabFdMNkpFak4wb3VHdFZveWh1azFEZGxFd2pIQnVWRlhsRXR5SHpydV8tZ1UzU3h2NG1veVl3UkFMMlhSQTdmeHJjWEVWSkVvUXpUN2pFMkh0Y1p6ME5aR3FHYUFkNy1vOGNlMmE5Vlc3TGRHUUdRTllTUjY0VmQwUnc?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-19T04:57:44+00:00",
+  "extrait": "L'assurance chômage élargit les possibilités de formation professionnelle pour les travailleurs. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "630c64fc120c426d"
+ },
+ {
+  "titre": "L’assurance chômage permet d’élargir la formation professionnelle et les perspectives d’emploi.",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMzlHVkVLaEJwYUhqeTN2SWk4TEZmWVRPTU5yOXZQcUVUNWk4M2x0Q3JCQm5XMnNxdXAwS1JCYXVhS0JiMVhRNHlhZXk1czFWU0tod19hckt1S0V3VlFzTFN6UVJTTi0tMXRjcExmc2FLaU5Dd0FPbmc0cGZ4UERxLVE2amliallXV2pvYnVwUQ?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-18T23:15:07+00:00",
+  "extrait": "L’assurance chômage permet d’élargir la formation professionnelle et les perspectives d’emploi. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "4b4338882e2a54b9"
+ },
+ {
+  "titre": "EXPRESSO Contrat d'intégration des étrangers : le RN contre, la droite fait la grimace",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUFudzY0UFJOM3BqM3dCTW5JQnpGMVpXcW1YdTFtMDIybmJwMDZRWHdKRmZaZzZ5aFJTbHczX3pTa3JBOG9SUk5mc3FiUnlSbTY2WTVsZi15SnJmU05XRW1TZGlOUFY1N19mMEVBeXRCVVozMnVHSnpHZTJuWmdJdEhXanh1UXVkcVBna1FQbVVuQ3NiN3JPTGJWRWFuSGFIeWhVMVlidGdCR2I5RDdTWno0YTZoNFRST09YR0xpTFBZa0RJVWJNSlpB?oc=5",
+  "source": "Objectif Gard",
+  "date": "2026-12-18T08:02:47+00:00",
+  "extrait": "EXPRESSO Contrat d'intégration des étrangers : le RN contre, la droite fait la grimace Objectif Gard",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "intégration des étrangers"
+  ],
+  "score": 3,
+  "id": "78165bf9d7a32ca2"
+ },
+ {
+  "titre": "BTP et restauration : le besoin vital « des invisibles », les travailleurs sans-papiers, face à « l’hypocrisie générale »",
+  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVktjR3lpT1NuamFsbTd2b21BRG5CVDlDYzllTjJSQkFUQWFRY1JVS1B5Y3g3cFRKQU9CczFMSmpLakpEeFhHWldlb2JkRmowS1FZamlDSm4zT3lUUjh2V2o0bHNCUGNrQWhBeFkwSE5FejRtbWVudXEtT0JLZ1lhZV9kZFhXV3FhZTlGU3VPM2JpekxtM1VRLWpEdTRCeWNlWV9nc1haRHFRekJmSGk1ZDFIZ3J5VUdYTTJGQlpUQ2V3OTRPR2k5aG40SFNsMGJkYjh0TDk4RVFFaFEwOVoyS2JYS0x2c1RpWmJGeTNWWldfTmVBQVZRaDlhV1pJSzZ2clZWVkJGbGp3a0NFd0E?oc=5",
+  "source": "Sud Ouest",
+  "date": "2026-12-17T07:03:34+00:00",
+  "extrait": "BTP et restauration : le besoin vital « des invisibles », les travailleurs sans-papiers, face à « l’hypocrisie générale » Sud Ouest",
+  "type_source": "presse",
+  "origine": "GNews · \"métiers en tension\" titre de séjour OR régularisation",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "invisibles"
+  ],
+  "score": 3,
+  "id": "c5dc5277d38a7dcd"
+ },
+ {
+  "titre": "Chômage de longue durée. L’ASS, un filet de sécurité à l’épreuve de l’âge",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OclI3RWk4N2l3RWtWeEtJYTZ3ZzAzVGFzdXBQTHg3LWM2NmJtamJ4NTBLNVI5QnZUNkwyUUh5VXlxcDZhNWt0SmdFX0ZaTGptQU5TdzZrand5UlNDLVBXMEtaX2gxckV5cW50WlZn?oc=5",
+  "source": "Unidivers",
+  "date": "2026-12-15T13:30:00+00:00",
+  "extrait": "Chômage de longue durée. L’ASS, un filet de sécurité à l’épreuve de l’âge Unidivers",
+  "type_source": "presse",
+  "origine": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "chômage de longue durée"
+  ],
+  "score": 3,
+  "id": "2c379ff401254ebd"
+ },
+ {
+  "titre": "Handicap : comment favoriser l’insertion professionnelle dans les Outre-mer ?",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ocDVzZUtoU3BnQWczUHlvN1VHWGJqRVFTQ1FBOVRXdnBCUFdnTEpLZV94WjBFZ1lzLVpIM3ZzLVJJMVd2N3BYZTVWMGstanlNXzFwaVhXQTdSN1pmWDlpNThjQ29rUkhadjZBbDVSNDZsZjJVQzJZ?oc=5",
+  "source": "Culture RH",
+  "date": "2026-12-14T08:00:00+00:00",
+  "extrait": "Handicap : comment favoriser l’insertion professionnelle dans les Outre-mer ? Culture RH",
+  "type_source": "presse",
+  "origine": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "insertion professionnelle"
+  ],
+  "score": 3,
+  "id": "0dd1f5e5617b7146"
+ },
+ {
+  "titre": "Guichet unique d'information employeurs recrutement des personnes étrangères en situation régulière",
+  "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUEh0bHRHLWpseEhVSUE4LWFocHZaRlBscTA3ZElrYklXZXpCd3d0eEdnZHg3cXdmTmlObHQtX1VwY2N4Z3lkWW5vX05XSURxZWF6bkFNR2N5bDluc25naVVmRFVyNHFVNC1SVDFlcWJVTjlNUTNTWklYdXdVNWw4bzZOc2c4eV9MeTJkLWxxajZ1N0UxLWk5ZGl1NUdwRUZSZWx1ajg0c3B5c2RwWmNOdW9kQVlmSHJuckxvd2JwY2xGTTRjQjZQSjh1TnhhMGJPSDgxckdBY01OQ0NvcklrT0xvc2pUOEJsZU5RZWx0UVBlMDZwaE10MExkTzRYczVCNS1EdWlqMUcxcktWN2ZqLWgxLVBJQ3MyaFh6NkRmVjBYZ3FiaF8yMkJBckh3ZENoTmh1OHlPSHFMY1NLTl9ZZjA3QQ?oc=5",
+  "source": "Ardèche gouv",
+  "date": "2026-12-09T08:00:00+00:00",
+  "extrait": "Guichet unique d'information employeurs recrutement des personnes étrangères en situation régulière Ardèche gouv",
+  "type_source": "presse",
+  "origine": "GNews · OFII OR \"contrat d'intégration républicaine\" formation",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "personnes étrangères"
+  ],
+  "score": 3,
+  "id": "d23aaf296844ca02",
+  "autres_sources": []
+ },
+ {
+  "titre": "Kairouan : Mouvement de protestation des diplômés au chômage de longue durée",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPanlNaXBpWXJFc2t0NDVZRjRLQTQwS2JsNm85cngzb3RzRmV6SlQzUGtwbkw4ckpvcFhXNC1JRTh1WktqbVhleDk1R3NzbUZPZTB2MEtzNW5RekJtWmNjaDlKdnhnQ1A4NF9jUVF1V0lvM2RSOWY2WFc5azNEZHlSVTdUZllyT1p1cjREOFB4cG4zOXRFNXJORk1JUzFNT1Rlcm9sZDh6UzFBaEhoc1pmLTNfclN6TWQtQ2lRV21NbDZINXhV?oc=5",
+  "source": "Webmanagercenter",
+  "date": "2026-12-07T18:52:08+00:00",
+  "extrait": "Kairouan : Mouvement de protestation des diplômés au chômage de longue durée Webmanagercenter",
+  "type_source": "presse",
+  "origine": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "chômage de longue durée"
+  ],
+  "score": 3,
+  "id": "5e75eea1a4c24bab"
+ },
+ {
+  "titre": "Insertion professionnelle des personnes en situation de handicap : « Les entreprises ont besoin de tous les talents »",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ3Z5QXRBdmQ5ZWtoS0Z0ZGdPcjFIU2pSOGxDUjNHVHNIWDN4dUI5bnZuekJvNGRvU0hta2o4cE9aRVZ5cVhhQUpRdUJlczJjYzc2Q2NJWjh4Wkp1cGx6UHJvX0RuTk1Fc1ZPMWNFbDhPNHNYNDg3Y0NIN0l1bmQ3d3U5M1hhU3hmR0dfcFFSWDk3ZzFPMno3b1ZzVjByc295LXhDYWFaSjMwVUxScEdGdkJWWXlYTXRRZ0VIb3Y5bjNUUHZlMHZqZVY3b0pvNU5IU0t1dVBMZ1AtLUh1dTV5c194OUdvSmp2dUtBclE4dndiLVY1cHBkbmpR?oc=5",
+  "source": "Le Republicain Lorrain",
+  "date": "2026-12-07T08:00:00+00:00",
+  "extrait": "Insertion professionnelle des personnes en situation de handicap : « Les entreprises ont besoin de tous les talents » Le Republicain Lorrain",
+  "type_source": "presse",
+  "origine": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "insertion professionnelle"
+  ],
+  "score": 3,
+  "id": "f889b2403d817f4f"
  },
  {
   "titre": "Reconversion professionnelle : Mon Compte Formation vous accompagne",
@@ -99,73 +601,6 @@
   "autres_sources": []
  },
  {
-  "titre": "RNCP et France Compétences : le guide de la formation professionnelle",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92QVh2el90dTZCOFk3UWUyZmNmVTJkLTF0end3NTI1Y3ZyUU9wTGIzd1JzOUl0T1c3WmxmOUltWF85ajd5eUtESDVfT2RmcXpSSDFleElxVDBNZ1dWWVE?oc=5",
-  "source": "MobiGeeks.fr",
-  "date": "2026-12-11T08:00:00+00:00",
-  "extrait": "RNCP et France Compétences : le guide de la formation professionnelle MobiGeeks.fr",
-  "type_source": "presse",
-  "origine": "GNews · France Compétences OR OPCO OR Qualiopi",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "Certifications / RNCP",
-   "France Compétences"
-  ],
-  "termes": [
-   "France Compétences",
-   "RNCP",
-   "formation professionnelle"
-  ],
-  "score": 11,
-  "id": "79f55fdde4706186"
- },
- {
-  "titre": "Sarah Knafo veut limiter le RSA à trois ans et fermer France Travail",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVRHV3FHTFBlU19zOXg0UWUwdkY5UXQwbHU1bXdSOEI0VFJqRlUyQmpkenVPUEhLUXVTY0YwTWFrNjcyUlZwaTFzVHNva3dGdGNGMVdGb2FTbFA3bG9GYWljV244XzVvX1piRzNySXQ1Sm54UU5kVjloUlUtX0VlYzdKcURwcXFKaGZkVnI3QkR1UGE0RG9VeG9BYkpWc3BxRk9Zc2FUZzBtODI2cnc?oc=5",
-  "source": "Mediaterranee",
-  "date": "2026-12-19T08:33:22+00:00",
-  "extrait": "Sarah Knafo veut limiter le RSA à trois ans et fermer France Travail Mediaterranee",
-  "type_source": "presse",
-  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "themes": [
-   "eloignes"
-  ],
-  "dispositifs": [
-   "France Travail / réseau pour l'emploi",
-   "RSA (accompagnement)"
-  ],
-  "termes": [
-   "France Travail",
-   "RSA"
-  ],
-  "score": 8,
-  "id": "938f46d3a192cdf1"
- },
- {
-  "titre": "«Qui a déjà trouvé un emploi grâce à France Travail ?» : Sarah Knafo veut supprimer l'organisme et limiter le RSA à trois ans",
-  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMGhKMWsxcjNzRWZUaElaSldzalZ0ZGpPUTFGemhyMzItdVluM0tDYzFsNnZZSXJoTEw5ekY2YUpQdFVfWUc3N1lKMXY2VGNNakthWEtxcW5kY191V004LVFoeHp4VUtvbEZpWFJGcnpSX3piRUJyWGxCZ2p6TThLSWtycU5jbElZMjhEcVRINnowRXZNQ2pIQlNJdW90V2t5QW42dXkyVFVyYXZmdnBNNjhtTmNzVXl5RWdSUUsybmlyeUdoMWxNVDNLN2hNdzdWVndfX0p4SHUtZ2FPSkZtZ2RkVFNBV2U3SE9tLVQ2YTkxTEJjdW54NQ?oc=5",
-  "source": "Capital.fr",
-  "date": "2026-12-18T17:04:16+00:00",
-  "extrait": "«Qui a déjà trouvé un emploi grâce à France Travail ?» : Sarah Knafo veut supprimer l'organisme et limiter le RSA à trois ans Capital.fr",
-  "type_source": "presse",
-  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "themes": [
-   "eloignes"
-  ],
-  "dispositifs": [
-   "France Travail / réseau pour l'emploi",
-   "RSA (accompagnement)"
-  ],
-  "termes": [
-   "France Travail",
-   "RSA"
-  ],
-  "score": 8,
-  "id": "f60b165888f66e95"
- },
- {
   "titre": "CPF : de nouvelles fonctionnalités pour faciliter la gestion des dotations des financeurs sur Mon Compte Formation",
   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObFRzMmFwMmY0djlidC1vSVM4UW9sMTE2dXhENEFmRUR1cjRHNkxmNkxMU05CTG9FcGJsMldOV01ld1dlMkxwcUs5enFkOEdmbF9lTVlvM2Q5ampha0hVZXhPRVJtMFhIcnl0MUQ1Qmg0VklkdW5lR3plX3JvUnRxSjA4UWt2ZzZpd3RreVdRNjhLN05YejhOYmxNbEZfYkpTdXRoTDBDVFhDWVNoQlkxR1NDUGE1d2hzYjZFYUtGT0pSR2drUHF1dDBBaXlJQVptczlTdDg3bnF5azZUb3Q0RVBWMEU?oc=5",
   "source": "AEF info",
@@ -186,27 +621,6 @@
   "score": 8,
   "id": "e8fe578e3e9afcd3",
   "autres_sources": []
- },
- {
-  "titre": "RSA : montant du revenu de solidarité active en 2026, seul ou en couple",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW03eXJrQ05yb241bkJOZWVtR2xTSVQwLVQ1ekVfclNtQ3ZUVUJyS2JHbUtWV0JGVmwyME8xcmtCRlZ0NERjMmt4dFhKaDlsaWdndHlzamh5bUU0d0VkaUh5NzYyZlpVV0QzcjlERnlXYUxVeGxuLUhmNEl1NW5FR210N3ZYME0xckFkdV9IQ2Q4cnZYME9Cc011a2NuX24ySGhaWQ?oc=5",
-  "source": "Mediaterranee",
-  "date": "2026-12-14T04:35:16+00:00",
-  "extrait": "RSA : montant du revenu de solidarité active en 2026, seul ou en couple Mediaterranee",
-  "type_source": "presse",
-  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "themes": [
-   "eloignes"
-  ],
-  "dispositifs": [
-   "RSA (accompagnement)"
-  ],
-  "termes": [
-   "RSA",
-   "revenu de solidarité active"
-  ],
-  "score": 8,
-  "id": "fca083f122d298df"
  },
  {
   "titre": "Les opérateurs de compétences mettent à jour leur vade-mecum à destination des centres de formation d'apprentis",
@@ -278,28 +692,6 @@
   "autres_sources": []
  },
  {
-  "titre": "RSA : depuis le 28 novembre, deux nouvelles mesures simplifient les démarches des familles auprès de France Travail",
-  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMlZjMDcwSkIwUW9BUXE0X19Qck1heWxEV1Jwd3dEYXlrd3lwSGZOSnI0bG5VbDQ1cEFUZlNEdGhIczkzd3pab0V3TEJxVUNidjNFOE1WZVBlQVlSbTdjekxoOFRZd0cxLWk2VURRUGpDX1J2TEd1LU9iX1Y0Y2U2QWhMNUliNmFEUG9qS2YwSWV5amw4aXhpLURXY1Y3QUQ1VllJamlTRzMybjNhdVJ0Q0xRdnJzbHRlYW5lQmYtNXlrMWVPTnN1dUhrajZ5WXFXNFBuclBTaEwta1loUHZieTJnd3pzdw?oc=5",
-  "source": "Magicmaman",
-  "date": "2026-12-09T04:00:00+00:00",
-  "extrait": "RSA : depuis le 28 novembre, deux nouvelles mesures simplifient les démarches des familles auprès de France Travail Magicmaman",
-  "type_source": "presse",
-  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "themes": [
-   "eloignes"
-  ],
-  "dispositifs": [
-   "France Travail / réseau pour l'emploi",
-   "RSA (accompagnement)"
-  ],
-  "termes": [
-   "France Travail",
-   "RSA"
-  ],
-  "score": 8,
-  "id": "7efa9c82f9514bef"
- },
- {
   "titre": "Les sénateurs conservent la plateforme nationale de l'alternance et amendent la gouvernance du fonds de soutien aux CFA",
   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZU5URHhteFp5RmZtRWswUV80MEdZcGJuSVA0Y0VwMkV5WHY1WHd4aWFHZGkwNkZxX1NtOW1SYkt5dWxuTFhiVTRwQlFSbm91ZFZ6SV9GOGhibGFTVU45QUdWRmRFdkZjQThQU3pkNF9rdVhsU3RUUWVVZG5ydy1OdE1CUk1LanFxcDhmaVNmWmp3NmFyaDE1RWUzZ2o0NWpZYnRQMEh4X1F6ZnVLZW90QUxwOEx1SFlfSnowWlJ4TFV3Q1k1TWNIZ0NMdU9SOTJpd19DVWxVdk9BQzVEWDREeGo5UVVuaDFyNmRjdg?oc=5",
   "source": "AEF info",
@@ -319,52 +711,6 @@
   ],
   "score": 8,
   "id": "40c26baf17e0ce0c",
-  "autres_sources": []
- },
- {
-  "titre": "Permis de conduire et RSA : aides disponibles en 2026 (APRE, CPF, aides locales)",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGtsUkJEWklFVFQyZkxNUXZPQXBlMWdHSTczNHl6QWFXRnJvTlA4azJDMjNKcnQzV1c3VHloVlpOclRaeTJCRHBmRWVGS0plWkNBU1VEYV9WUDNYT0JsYlFiUWpBOVBJVm5RVk8ydG1Hd2JBbmswRDR4VExESzlmTA?oc=5",
-  "source": "Ornikar",
-  "date": "2026-12-07T08:00:00+00:00",
-  "extrait": "Permis de conduire et RSA : aides disponibles en 2026 (APRE, CPF, aides locales) Ornikar",
-  "type_source": "presse",
-  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
-  "themes": [
-   "eloignes",
-   "formation"
-  ],
-  "dispositifs": [
-   "CPF",
-   "RSA (accompagnement)"
-  ],
-  "termes": [
-   "CPF",
-   "RSA"
-  ],
-  "score": 8,
-  "id": "281357ab70f03e16",
-  "autres_sources": []
- },
- {
-  "titre": "Aide pour le permis des apprentis en alternance : le guide",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDJ6dHMta1owbEFkRWktUFJGRFlKOHNlVzNjNy1ZS1VueGNya085MkZCcFZmTlZIZklCMGZPazBkdXBnMjNzeTBFSTR4Qnc4WGEtY0xwamswX0pUeGhaMWJSVWtVdUNKc2FDSC1RR1gtQy1UaHlrRTdKblhVX0NyeG1YWnFiVVBMRGF3SmJibkJQMnlUZGs4TmppRGlZUQ?oc=5",
-  "source": "Ornikar",
-  "date": "2026-12-07T08:00:00+00:00",
-  "extrait": "Aide pour le permis des apprentis en alternance : le guide Ornikar",
-  "type_source": "presse",
-  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "Apprentissage / alternance"
-  ],
-  "termes": [
-   "alternance",
-   "apprentis"
-  ],
-  "score": 8,
-  "id": "e066036251b374f4",
   "autres_sources": []
  },
  {
@@ -454,29 +800,6 @@
   ],
   "score": 7,
   "id": "286d9a6a2a76b2bf"
- },
- {
-  "titre": "Inscription à France Travail : une nouvelle possibilité pour les étrangers primo-arrivants",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV2tCaFFWNFRJc0lIVzFnWkV3N3RCUjdtdlItbjEzenNIWGw4NDc1QnNFQ19tRERtckk0WEhDeUFLWmZib2tuVVM4OUlyOW12dGxKYU5pcFRmNF9IUk9EQ1R1WmtmT0lLdFhZX1dKeDREV3ZzZlBsMXZ0a21rUDJXS3ZnV2xhMGVYQjJJM3gzTFY2VXVwX1FqcWRBWDRfV0dOeElmTnV5SE80LVFQa3JBdUhQOHVnTzl1RHNiemZRbjBvbUlwYTR6VlBKWG9hN1V10gHWAUFVX3lxTE82N01sNTBYYUlWUEtHWlgtZUlUa2lhLUtxbEM3RkJLSGZxVDhiQVFETkFQMjhOcjBOaV9KNkx2WWtZQ3Q3MXJRVUlOb3NQTldrWjlFUlZmMmFFWGw4M3dYUVZuV0dDeWd0cDNNVkQzbUZDai05LVdVcmZSWmpNUG1kUXFsQzVtX0hRRGdNZ3NsV0hCWWFFb3liamlsaGdfOHdGWmJqLTRGNUFtQkJqc2l2WVZmUTAybkNsQnhHSGVaTDBpSWNVTjMxLXk1cUdyWktkd1JwdEE?oc=5",
-  "source": "Démarches Administratives",
-  "date": "2026-12-07T08:00:00+00:00",
-  "extrait": "Inscription à France Travail : une nouvelle possibilité pour les étrangers primo-arrivants Démarches Administratives",
-  "type_source": "presse",
-  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "themes": [
-   "eloignes",
-   "etrangers"
-  ],
-  "dispositifs": [
-   "France Travail / réseau pour l'emploi"
-  ],
-  "termes": [
-   "France Travail",
-   "primo-arrivants"
-  ],
-  "score": 7,
-  "id": "69dabff738560c3d",
-  "autres_sources": []
  },
  {
   "titre": "EXCLU RMC. \"On est vraiment dans de la survie\": face à la précarité, de plus en plus de jeunes sollicitent les \"missions locales\"",
@@ -776,46 +1099,6 @@
   ]
  },
  {
-  "titre": "BPJEPS surf en UC : avant l’abrogation du 1er avril 2027, comment finir votre formation ou votre VAE et enseigner le surf contre rémunération",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTlppdnNxZ292UnZnTlR5bVdSVEtJMzhqTkxqTVBNaFJZdFN0eFEtY2Q2TXZkZ3ZrdXdNa3lRZDNXWmJaZDJZSnBwUkwyeU9NMXBUdVNkanhSZU1DX2pRN3BnNWxIWWxQRW9RLUxjZGxjbmZxai14TGlCVG1RdHZ5VlNQdHhfU290LTBfYU9QUlRKcldaX0dkNFFCY0FIbXVBZFUw?oc=5",
-  "source": "Hassan KOHEN",
-  "date": "2026-12-19T02:48:00+00:00",
-  "extrait": "BPJEPS surf en UC : avant l’abrogation du 1er avril 2027, comment finir votre formation ou votre VAE et enseigner le surf contre rémunération Hassan KOHEN",
-  "type_source": "presse",
-  "origine": "GNews · VAE OR \"validation des acquis\"",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "VAE"
-  ],
-  "termes": [
-   "VAE"
-  ],
-  "score": 4,
-  "id": "3be849b9cb082925"
- },
- {
-  "titre": "BPJEPS golf : l’ancienne mention est abrogée au 1er janvier 2027, que deviennent vos UC, votre VAE et votre carte de moniteur",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSWl6WFh5VFV6aExSVEo5dHBrTUFMM3VsNjJlU29JbkZNZUh1SzQ2elAzbF9nZ1pqdFV5cW5lRXZvLXl2TlR1NWc5a2k5b0VJWEVYUlk4QkswZng5ekQyMDdrSUxwT19lS0ZYTFRFYWxQMDVlaEY5TVZldV9NRUxud0tXc1RjQVRMZTlOUm93TmpNUTc3T2VXcGt6LXZMTU1vWmtHLVBlc3hlRHZhcV9OUEtscDV6YTda?oc=5",
-  "source": "Hassan KOHEN",
-  "date": "2026-12-18T20:46:00+00:00",
-  "extrait": "BPJEPS golf : l’ancienne mention est abrogée au 1er janvier 2027, que deviennent vos UC, votre VAE et votre carte de moniteur Hassan KOHEN",
-  "type_source": "presse",
-  "origine": "GNews · VAE OR \"validation des acquis\"",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "VAE"
-  ],
-  "termes": [
-   "VAE"
-  ],
-  "score": 4,
-  "id": "92d5a5d651f31759"
- },
- {
   "titre": "« On ne pourra pas toujours faire plus avec moins » : déjà sous tension, France Travail subit de nouvelles coupes dans ses effectifs",
   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbHhPQ1FaTk5rVEJLTUFGQ0hjYzlNRk9QMUxqODUwT20xWmdpaWF5WFI2cU9hbE5OWDlabTgwckhVbFU3REc5cnVxYXVORW52T1cwZ2ZQb0l6YVN2QlNTaEhYc0Y0WnNYLXpSemdISC1CMTRQa3lyazE5bi1TcEVPUmlUc09CXzlFMFlTUDl2M3pMNlo0X3VqZnJ2N3ZucC1GUjJSOUQ3X1o0Ym1qNWVQd2gyN1pua3puRVFPVGZIS1hRbXBzZ1l3Q1lRQzhWenI5TW9Qb21GVWxJaGRlenJJVTcxMzZodUprcnFSYmk1b3E2RVFSRE95TlkyOGtSMWQ4ZmszSHQwSy1acjhO?oc=5",
   "source": "Les Echos",
@@ -835,26 +1118,6 @@
   "score": 4,
   "id": "1afabf97a98717cd",
   "autres_sources": []
- },
- {
-  "titre": "BPJEPS tennis de table : l’ancienne mention s’arrête au 31 décembre 2026, que deviennent vos UC, votre VAE et votre carte d’ entraîneur",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWRvamNYZE9HSXNFY18ycHhrQW05WThuelBDaEFod0Vhb29mcHVCNkp4U2p4OXJsU18xem9CQlUxWDFwYmowbkxkd2ZlOWo0Wm8xaVV0VFBfNUhzd2dZYlJnWFZaNEd6cm53OFpvNHVlQ05LbDRqRUplMjVNaGJQeXlRTF9FSHhkU2FZOFdzdDhKTk1yNlh2bWxpaGMxQl8ycDhkUHBia3ZKREZMd3paelJJeDNSYUZmQ3c?oc=5",
-  "source": "Hassan KOHEN",
-  "date": "2026-12-18T17:47:00+00:00",
-  "extrait": "BPJEPS tennis de table : l’ancienne mention s’arrête au 31 décembre 2026, que deviennent vos UC, votre VAE et votre carte d’ entraîneur Hassan KOHEN",
-  "type_source": "presse",
-  "origine": "GNews · VAE OR \"validation des acquis\"",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "VAE"
-  ],
-  "termes": [
-   "VAE"
-  ],
-  "score": 4,
-  "id": "80e75d3fbf0fee48"
  },
  {
   "titre": "Après l’apprentissage, quatre jeunes sur dix n’ont toujours pas d’emploi six mois plus tard",
@@ -976,26 +1239,6 @@
   ],
   "score": 4,
   "id": "4622276a94419f01"
- },
- {
-  "titre": "BPJEPS judo-jujitsu : dernières épreuves et VAE avant le 31 décembre 2026, que deviennent vos UC et votre carte professionnelle",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXRWQmZUVGZBVmd1elV1ZnFyUmZCbDY5TVZJNWFkSTNNUmpWUG1WY1ljbnduYVhzaFNYZEFWX2duVVZKTXNQT0dFTmE1YzlBeFVCdkFnYjZId2ZHTTVFWVBaZzZ6QmViSGRzRVVYZnEwaE5OYWFMdEN6ZGtvLWZzRGlQV3Q1NnpHX2ZvNERJU0F3bHBsVEowRGo5Y1BWUlNwXzVzQ295ZF94YlB6UFVr?oc=5",
-  "source": "Hassan KOHEN",
-  "date": "2026-12-18T11:41:00+00:00",
-  "extrait": "BPJEPS judo-jujitsu : dernières épreuves et VAE avant le 31 décembre 2026, que deviennent vos UC et votre carte professionnelle Hassan KOHEN",
-  "type_source": "presse",
-  "origine": "GNews · VAE OR \"validation des acquis\"",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "VAE"
-  ],
-  "termes": [
-   "VAE"
-  ],
-  "score": 4,
-  "id": "bca568b359d1dd2c"
  },
  {
   "titre": "Apprentissage : la réforme manquée du second quinquennat (Fouzi Fethi)",
@@ -1689,26 +1932,6 @@
   "id": "c806b8168b63c4f4"
  },
  {
-  "titre": "CPF et permis de conduire, le budget 2027 préserverait l’accès sans cofinancement pour les chômeurs",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVNNdEloclZiRUpaUGNYRC1pNVROZjFFa2FIc0puV1FEWFBpWnhJbldNaGFFNkNJekhTMF9pSlU0NlZCSnk5VUliZFBveGtfZjRnT1hHYjBzQkZZcmlZenJNWDBQQlNIRmlnZkNpVzJLa1paYkFySm9MNjBJc3IxVlRmcWphTG9SeFp0djJB?oc=5",
-  "source": "Économie Matin",
-  "date": "2026-12-14T21:46:38+00:00",
-  "extrait": "CPF et permis de conduire, le budget 2027 préserverait l’accès sans cofinancement pour les chômeurs Économie Matin",
-  "type_source": "presse",
-  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "CPF"
-  ],
-  "termes": [
-   "CPF"
-  ],
-  "score": 4,
-  "id": "873e670233ad6d30"
- },
- {
   "titre": "La régulation du CPF transforme les usages et les financements sans baisse globale des engagements en 2025",
   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTVhnQjFXaWQ0cV9seDgweWJkaVhOOVBnRlRnbkFiTmZfWXpvVjg5MmhpYmFuRi1sZVBpRklIbkJuRHBQUWpSVXBpcnZyYUdyOE5rVVFpOUJyOF9JeERycVh5XzZ5OENkb2RmenpINlFEZ2ZmejhTZ3Z4RzExLThQdDh2Qzc3ZHpLSDFBOUZ2QmkyLU9Gcy03OUlBSHM0czJfSnQ2bkZDYXlDd1ZyMlA3TllMaVVjN1lZZlhwbjJOZzhJOE5Nc29Yem80ZzlRSTkyTF85N3dsSWZTRGxF?oc=5",
   "source": "AEF info",
@@ -1930,86 +2153,6 @@
   "id": "39d8de99b17bc9c3"
  },
  {
-  "titre": "DESJEPS football : l’ancien diplôme disparaît, que deviennent vos UC, la VAE et la carte professionnelle",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbElSUWlqR3Blako4cGxlT1d6NTJaWFRRSTBlajMyZkYzdXV3Y1hSenZGT0o3cGt6WmJ4WVM3eXF1T1pKN1hHWmlVdXFiWXJEZklHMmVsM2JFakNuckdsbTlxUkNYdEl3NUFYZVFiUlVUcmZyUmxsTEZWaGEyaGFEdFFkU0o1Yzd3MWtvMER3WEp4UnFnTF9wUjZ6VGVmN19PXy0zaG5yYlRBck1pVTRvT3I2eEE?oc=5",
-  "source": "Hassan KOHEN",
-  "date": "2026-12-13T05:51:00+00:00",
-  "extrait": "DESJEPS football : l’ancien diplôme disparaît, que deviennent vos UC, la VAE et la carte professionnelle Hassan KOHEN",
-  "type_source": "presse",
-  "origine": "GNews · VAE OR \"validation des acquis\"",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "VAE"
-  ],
-  "termes": [
-   "VAE"
-  ],
-  "score": 4,
-  "id": "2357af017b0fc51f"
- },
- {
-  "titre": "CAFDES non obtenu : bloc non validé, mémoire ajourné ou VAE partielle, comment contester la décision de l'EHESP ?",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR2JDVWJYY1hBS2w5NXJSNDByckFacDFFaU1ycTBSbHlEN1R2d3VoZWpGYzc4a2tSbUxMYzctUlNXTWt1bUhyN0ZTZ3BzQWRQNjdMNGNiVDNuRkViWmNDVjVnbHJiRktuaDBBZHFVNEJENjFxejY3STB3TFFVYmIxb0NrcFRBZXNMUkVySEVNcmF1dmJ5ekhqUXE4SQ?oc=5",
-  "source": "Hassan KOHEN",
-  "date": "2026-12-13T00:31:00+00:00",
-  "extrait": "CAFDES non obtenu : bloc non validé, mémoire ajourné ou VAE partielle, comment contester la décision de l'EHESP ? Hassan KOHEN",
-  "type_source": "presse",
-  "origine": "GNews · VAE OR \"validation des acquis\"",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "VAE"
-  ],
-  "termes": [
-   "VAE"
-  ],
-  "score": 4,
-  "id": "1aaf50cfa2630c22"
- },
- {
-  "titre": "DEJEPS en blocs de compétences : dernières sessions en UC, fin de la VAE et UC déjà validées, mention par mention",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ254d0xtTUNOSlFVM3ZfbXJETndrT0Z1SEtVUGxpMXRZeU9VeFI0Qkg0TkM0c0Q4VmtkeXVMUk9oSjFKNUE2dEQyaVphdVFvV196dmpSQUZrdVRJczBaR21SZnJtQ1kyMUpma2VZUlJUckZZTUZLNFN0MHdITjBLYzhCajJYb3lfT0hrbVl0XzZrRDE5b3RlZEZta0IzUmFoN05oc3JR?oc=5",
-  "source": "Hassan KOHEN",
-  "date": "2026-12-12T23:46:00+00:00",
-  "extrait": "DEJEPS en blocs de compétences : dernières sessions en UC, fin de la VAE et UC déjà validées, mention par mention Hassan KOHEN",
-  "type_source": "presse",
-  "origine": "GNews · VAE OR \"validation des acquis\"",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "VAE"
-  ],
-  "termes": [
-   "VAE"
-  ],
-  "score": 4,
-  "id": "f7c316a2b6537a90"
- },
- {
-  "titre": "VAE éducateur de jeunes enfants refusée ou partielle : comment contester, et que deviennent vos blocs acquis",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTlhQdV9CVG8tNVE5VHRxSDVvU0RGSkFXTW10RjJHdFMxeHVhREVFREVkYjg3SmJlMUw3UGZTbzJpZUphZFgtUDVleVpaei15RjZES3huQUVoT3NDWTEzc3VZdnM5NlNJSXhaSjZ2SThyQ2JIRWxlRmpfMlo3cmhVVDRscVVTWGEwUXltT01VUmFnamhxVEEweE52cw?oc=5",
-  "source": "Hassan KOHEN",
-  "date": "2026-12-12T15:33:00+00:00",
-  "extrait": "VAE éducateur de jeunes enfants refusée ou partielle : comment contester, et que deviennent vos blocs acquis Hassan KOHEN",
-  "type_source": "presse",
-  "origine": "GNews · VAE OR \"validation des acquis\"",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "VAE"
-  ],
-  "termes": [
-   "VAE"
-  ],
-  "score": 4,
-  "id": "c508335cd5f26366"
- },
- {
   "titre": "Prime de Noël 2026 : le virement CAF et France Travail débute le 15 décembre, mais voici qui risque de devoir patienter jusqu'en 2027",
   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcDdlcEZHZm9jYTNOdkxGQkhhWTJNYmY3NU5WZDFOX2t1N1plZ0JUcE1uQldFQVlYTF9tUTZTa1lteHFFVGtTRXRxMl9Qb0tlcndCekRYVF9LZFlteFpueEoxQUtqenlXZzVoRnV6TW1JYmNPQWVUOXpLWlJ0OHIza19Nd2J3cmtianJJQUhZamdjT3ZtS05rdkxCdjVydlNtbW1xNVhJSUE0dXptSUNEUE5BQUxHMUpaOGdfcFRoRDMtdVFFSUg4cDJ3ckhTQkluMDVtQkpscERxY2JoaVBZaXZPanVveXpnSWVYUWpKS0g2czg?oc=5",
   "source": "Bourse Inside",
@@ -2131,26 +2274,6 @@
   ],
   "score": 4,
   "id": "e7ad1b1da6a0c911"
- },
- {
-  "titre": "Décret micro-crèche 2026 : faut-il passer une VAE d’auxiliaire de puériculture pour garder son poste",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkhaQTl0eUFqZjlDWkJEd1R1VGpoaTEwTWkzUG82ZGVHZndwdGJOS1VXWXkyWFN6SnZjdTVLOHluaHVJTGlXa1dSUDJwZG9jVmZWSnhKVVJIVmRNa3B0b3pwaS1IWWxYNl95QVUxckhLZVMzUlpJX09nRkFFTHVnbndsQWtUdkI2emp1bFFYaElQQU1UQWgxWE9SeE1nYWM?oc=5",
-  "source": "Hassan KOHEN",
-  "date": "2026-12-11T16:11:00+00:00",
-  "extrait": "Décret micro-crèche 2026 : faut-il passer une VAE d’auxiliaire de puériculture pour garder son poste Hassan KOHEN",
-  "type_source": "presse",
-  "origine": "GNews · VAE OR \"validation des acquis\"",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "VAE"
-  ],
-  "termes": [
-   "VAE"
-  ],
-  "score": 4,
-  "id": "609a763e62c8c85a"
  },
  {
   "titre": "Tour de France de nos Industries : La French Fab et OPCO 2i poursuivent leur mobilisation pour faire découvrir l’industrie aux jeunes",
@@ -2456,26 +2579,6 @@
   ],
   "score": 4,
   "id": "d34dc06fc55b46b2"
- },
- {
-  "titre": "Apprentis : 156 € de plus au premier salaire, mais pas pour tous les diplômes",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcl9xQ0hCa0xrWUpXaHVWS0hmNTUxSWhSRTQtSFRfQktaQU1fZGxYVFdYX2ExMnBRNzlwblduVFJfZS1TNUh1NmNyN25LYlpxVW5Kd1ViaFhUVDk4a2U2VW52bkZackUxUUVVYVlBbUVkTDJOUW9uVnppQ3VzSFo2ZHQ3Y0ViYmJtcWNpUFI0RmxCYU5taDk2elVmZld0Tld5MHpJengtZHFfOWI5MHJlcHVOcVVVRzk4ZVpGYnoxVUZpQndnRWdZWVRiUTgxYkVmVjRSbW5mdm5UbWxSVzNCenhmRlpLVDM5LXZtcF92dll3RGV2STU0?oc=5",
-  "source": "Studyrama.com",
-  "date": "2026-12-10T13:15:12+00:00",
-  "extrait": "Apprentis : 156 € de plus au premier salaire, mais pas pour tous les diplômes Studyrama.com",
-  "type_source": "presse",
-  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
-  "themes": [
-   "formation"
-  ],
-  "dispositifs": [
-   "Apprentissage / alternance"
-  ],
-  "termes": [
-   "apprentis"
-  ],
-  "score": 4,
-  "id": "015aa2a4e72a4675"
  },
  {
   "titre": "Le dispositif « territoires zéro chômeur de longue durée » inscrit dans le Code du travail",
@@ -2798,26 +2901,6 @@
   ],
   "score": 4,
   "id": "8bf544434a2a42c0"
- },
- {
-  "titre": "Les allocataires du RSA qui déménagent n'ont plus que la Caf à prévenir",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQlRfQkIxX20yWnN4X1ctWGl0azZDNUhWNWlsZXlybkFUYWxUUEoyTXZHVk1DWUtaU3FYUkR0THViMWNrNkVvZU9GWUVWQTZvQ2pGX1d1SUd4aEI5TE81WU01OUdCMXBhU2lpZnBHUEZmbzdydjctakRkT1ZrRVB0bDc1cGM3OVFaV0ctQnRpLUZvdkZwMEFEaVMzUVhjX25nTmMxWGI0LTlBR29JZENkeGpR?oc=5",
-  "source": "Mediaterranee",
-  "date": "2026-12-09T08:00:00+00:00",
-  "extrait": "Les allocataires du RSA qui déménagent n'ont plus que la Caf à prévenir Mediaterranee",
-  "type_source": "presse",
-  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "themes": [
-   "eloignes"
-  ],
-  "dispositifs": [
-   "RSA (accompagnement)"
-  ],
-  "termes": [
-   "RSA"
-  ],
-  "score": 4,
-  "id": "a2fecc399bd8182d"
  },
  {
   "titre": "La majorité des jeunes aidés par les missions locales en difficulté financière, selon une enquête",
@@ -3340,27 +3423,6 @@
   ],
   "score": 4,
   "id": "0e2970882d63cbd9"
- },
- {
-  "titre": "Aide France Travail permis supprimée : les solutions pour demandeurs d'emploi",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcU90UllHbFJMVzBGSUVMMmtydFZCZzcwVTFxOUFvamczNmFWbXVXMVZGSi1wNEFaam1NdDlxSFp3RFdXazctZkhDQ0xJRnF2a25ON19zRjFIY2E3YWdKcGVaWDRGeE1pRFJOSE0tZVp0RTVESTl4RXBqMWFaNm84SkV3VU9GckVkSWMw?oc=5",
-  "source": "Ornikar",
-  "date": "2026-12-07T08:00:00+00:00",
-  "extrait": "Aide France Travail permis supprimée : les solutions pour demandeurs d'emploi Ornikar",
-  "type_source": "presse",
-  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
-  "themes": [
-   "eloignes"
-  ],
-  "dispositifs": [
-   "France Travail / réseau pour l'emploi"
-  ],
-  "termes": [
-   "France Travail"
-  ],
-  "score": 4,
-  "id": "018aa1226866c23e",
-  "autres_sources": []
  },
  {
   "titre": "VAE : nouvelle procédure de dépôt !",
@@ -5054,26 +5116,6 @@
   ],
   "score": 2,
   "id": "e027e657ff64e808"
- },
- {
-  "titre": "Mes Ressources Formation : le simulateur qui lève les freins financiers à l’entrée en formation",
-  "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNYXFNcEdBNGgwVzhTUVpPdUtaelNJRjljN3pycHkwdTA1UU84RlkxZ0czQzlsUWJlSWlyaGJJYWdFTnlvUDdDcmZ1S0V3Sk5kaU1CUDRBOUNCNHRPaEZIQnFDZ3dwbkhCTXBUMXNnckdDUXV5Sm0yRUtjUnNPM3REUVZ1cUEzWnhNV0pHQjBUeTJKUWhqMFAtMkhHMjFVN0Y4RXdicmxmb1V2MEk0N2dmZzhMQXBaY0VqNzdYcEphR05iYzQ5dGN2WWt4WmFJODZTeElHbUJsQzVGQ2lyQXpsWER1VlNNY2RsVjZPbV9tSDYxU2JRUjM5alFDdlZhbXdTd2l6SHgzdHdnaWo0amZHdUcycTBZWnp2N0o1N1pJTTRVTklwcjNHQ2p3RU92bVQyTTZMaHNXQVJBUXg0VHdZWkxFdEo1UWdO?oc=5",
-  "source": "France Travail.org",
-  "date": "2026-12-11T08:00:00+00:00",
-  "extrait": "Mes Ressources Formation : le simulateur qui lève les freins financiers à l’entrée en formation France Travail.org",
-  "type_source": "institutionnel",
-  "origine": "Site · francetravail.org",
-  "themes": [
-   "eloignes"
-  ],
-  "dispositifs": [
-   "France Travail / réseau pour l'emploi"
-  ],
-  "termes": [
-   "France Travail"
-  ],
-  "score": 2,
-  "id": "08672576c7777e7d"
  },
  {
   "titre": "Amendement des Conditions Générales de Financement pour l’AIF et la POEI.",

@@ -6,7 +6,7 @@
  },
  {
   "source": "GNews · France Compétences OR OPCO OR Qualiopi",
-  "articles": 61,
+  "articles": 59,
   "erreur": null
  },
  {
@@ -16,7 +16,7 @@
  },
  {
   "source": "GNews · apprentissage alternance aide OR réforme OR décret",
-  "articles": 52,
+  "articles": 53,
   "erreur": null
  },
  {
@@ -26,12 +26,12 @@
  },
  {
   "source": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "articles": 60,
+  "articles": 59,
   "erreur": null
  },
  {
   "source": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
-  "articles": 31,
+  "articles": 32,
   "erreur": null
  },
  {
@@ -46,8 +46,8 @@
  },
  {
   "source": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
-  "articles": 0,
-  "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=handicap%20emploi%20Agefiph%20OR%20%22entreprises%20adapt%C3%A9es%22%20OR%20OETH%20when%3A14d&hl=fr&gl=FR&ceid=FR:fr"
+  "articles": 10,
+  "erreur": null
  },
  {
   "source": "GNews · \"territoires zéro chômeur\"",
@@ -61,8 +61,33 @@
  },
  {
   "source": "GNews · réfugiés emploi insertion professionnelle",
-  "articles": 0,
-  "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=r%C3%A9fugi%C3%A9s%20emploi%20insertion%20professionnelle%20when%3A14d&hl=fr&gl=FR&ceid=FR:fr"
+  "articles": 4,
+  "erreur": null
+ },
+ {
+  "source": "GNews · OFII OR \"contrat d'intégration républicaine\" formation",
+  "articles": 3,
+  "erreur": null
+ },
+ {
+  "source": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "articles": 65,
+  "erreur": null
+ },
+ {
+  "source": "GNews · \"français langue étrangère\" OR FLE adultes OR travail",
+  "articles": 1,
+  "erreur": null
+ },
+ {
+  "source": "GNews · \"métiers en tension\" titre de séjour OR régularisation",
+  "articles": 10,
+  "erreur": null
+ },
+ {
+  "source": "GNews · intégration des étrangers emploi rapport OR étude",
+  "articles": 4,
+  "erreur": null
  },
  {
   "source": "GNews · \"métiers en tension\" formation OR recrutement",
@@ -71,8 +96,8 @@
  },
  {
   "source": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
-  "articles": 0,
-  "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22ch%C3%B4mage%20de%20longue%20dur%C3%A9e%22%20OR%20%22%C3%A9loign%C3%A9s%20de%20l%27emploi%22%20when%3A14d&hl=fr&gl=FR&ceid=FR:fr"
+  "articles": 9,
+  "erreur": null
  },
  {
   "source": "Site · travail-emploi.gouv.fr",
@@ -86,12 +111,12 @@
  },
  {
   "source": "Site · francetravail.org",
-  "articles": 99,
+  "articles": 94,
   "erreur": null
  },
  {
   "source": "Site · francecompetences.fr",
-  "articles": 42,
+  "articles": 41,
   "erreur": null
  },
  {
@@ -136,7 +161,7 @@
  },
  {
   "source": "Site · tnova.fr",
-  "articles": 6,
+  "articles": 5,
   "erreur": null
  },
  {
@@ -206,7 +231,7 @@
  },
  {
   "source": "International · \"skills\" \"green transition\" workforce OECD",
-  "articles": 2,
+  "articles": 3,
   "erreur": null
  },
  {
