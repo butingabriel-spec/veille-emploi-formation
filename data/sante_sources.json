@@ -1,0 +1,277 @@
+[
+ {
+  "source": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "articles": 47,
+  "erreur": null
+ },
+ {
+  "source": "GNews · France Compétences OR OPCO OR Qualiopi",
+  "articles": 61,
+  "erreur": null
+ },
+ {
+  "source": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "articles": 62,
+  "erreur": null
+ },
+ {
+  "source": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "articles": 52,
+  "erreur": null
+ },
+ {
+  "source": "GNews · VAE OR \"validation des acquis\"",
+  "articles": 59,
+  "erreur": null
+ },
+ {
+  "source": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "articles": 60,
+  "erreur": null
+ },
+ {
+  "source": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "articles": 31,
+  "erreur": null
+ },
+ {
+  "source": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "articles": 29,
+  "erreur": null
+ },
+ {
+  "source": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
+  "articles": 13,
+  "erreur": null
+ },
+ {
+  "source": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
+  "articles": 0,
+  "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=handicap%20emploi%20Agefiph%20OR%20%22entreprises%20adapt%C3%A9es%22%20OR%20OETH%20when%3A14d&hl=fr&gl=FR&ceid=FR:fr"
+ },
+ {
+  "source": "GNews · \"territoires zéro chômeur\"",
+  "articles": 10,
+  "erreur": null
+ },
+ {
+  "source": "GNews · primo-arrivants OR \"formation linguistique\" OR \"contrat d'intégration républicaine\"",
+  "articles": 9,
+  "erreur": null
+ },
+ {
+  "source": "GNews · réfugiés emploi insertion professionnelle",
+  "articles": 0,
+  "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=r%C3%A9fugi%C3%A9s%20emploi%20insertion%20professionnelle%20when%3A14d&hl=fr&gl=FR&ceid=FR:fr"
+ },
+ {
+  "source": "GNews · \"métiers en tension\" formation OR recrutement",
+  "articles": 10,
+  "erreur": null
+ },
+ {
+  "source": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
+  "articles": 0,
+  "erreur": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22ch%C3%B4mage%20de%20longue%20dur%C3%A9e%22%20OR%20%22%C3%A9loign%C3%A9s%20de%20l%27emploi%22%20when%3A14d&hl=fr&gl=FR&ceid=FR:fr"
+ },
+ {
+  "source": "Site · travail-emploi.gouv.fr",
+  "articles": 34,
+  "erreur": null
+ },
+ {
+  "source": "Site · dares.travail-emploi.gouv.fr",
+  "articles": 13,
+  "erreur": null
+ },
+ {
+  "source": "Site · francetravail.org",
+  "articles": 99,
+  "erreur": null
+ },
+ {
+  "source": "Site · francecompetences.fr",
+  "articles": 42,
+  "erreur": null
+ },
+ {
+  "source": "Site · info.gouv.fr",
+  "articles": 51,
+  "erreur": null
+ },
+ {
+  "source": "Site · vie-publique.fr",
+  "articles": 100,
+  "erreur": null
+ },
+ {
+  "source": "Site · insee.fr",
+  "articles": 100,
+  "erreur": null
+ },
+ {
+  "source": "Site · ccomptes.fr",
+  "articles": 77,
+  "erreur": null
+ },
+ {
+  "source": "Site · igas.gouv.fr",
+  "articles": 6,
+  "erreur": null
+ },
+ {
+  "source": "Site · strategie-plan.gouv.fr",
+  "articles": 25,
+  "erreur": null
+ },
+ {
+  "source": "Site · strategie.gouv.fr",
+  "articles": 0,
+  "erreur": null
+ },
+ {
+  "source": "Site · lecese.fr",
+  "articles": 100,
+  "erreur": null
+ },
+ {
+  "source": "Site · tnova.fr",
+  "articles": 6,
+  "erreur": null
+ },
+ {
+  "source": "Site · jean-jaures.org",
+  "articles": 62,
+  "erreur": null
+ },
+ {
+  "source": "Site · institutmontaigne.org",
+  "articles": 16,
+  "erreur": null
+ },
+ {
+  "source": "Site · ipp.eu",
+  "articles": 4,
+  "erreur": null
+ },
+ {
+  "source": "Site · centre-inffo.fr",
+  "articles": 0,
+  "erreur": null
+ },
+ {
+  "source": "Site · banquedesterritoires.fr",
+  "articles": 100,
+  "erreur": null
+ },
+ {
+  "source": "Site · lagazettedescommunes.com",
+  "articles": 100,
+  "erreur": null
+ },
+ {
+  "source": "Site · aefinfo.fr",
+  "articles": 100,
+  "erreur": null
+ },
+ {
+  "source": "Site · focusrh.com",
+  "articles": 12,
+  "erreur": null
+ },
+ {
+  "source": "Site · ash.tm.fr",
+  "articles": 56,
+  "erreur": null
+ },
+ {
+  "source": "Site · lemoniteur.fr",
+  "articles": 100,
+  "erreur": null
+ },
+ {
+  "source": "International · \"vocational training\" policy OECD OR ILO OR Cedefop",
+  "articles": 9,
+  "erreur": null
+ },
+ {
+  "source": "International · \"active labour market\" policy evaluation",
+  "articles": 3,
+  "erreur": null
+ },
+ {
+  "source": "International · migrants \"labour market integration\"",
+  "articles": 6,
+  "erreur": null
+ },
+ {
+  "source": "International · \"skills\" \"green transition\" workforce OECD",
+  "articles": 2,
+  "erreur": null
+ },
+ {
+  "source": "HAL · formation professionnelle",
+  "articles": 8,
+  "erreur": null
+ },
+ {
+  "source": "HAL · insertion professionnelle",
+  "articles": 2,
+  "erreur": null
+ },
+ {
+  "source": "HAL · politiques de l'emploi",
+  "articles": 0,
+  "erreur": null
+ },
+ {
+  "source": "HAL · compte personnel de formation",
+  "articles": 0,
+  "erreur": null
+ },
+ {
+  "source": "HAL · insertion par l'activité économique",
+  "articles": 1,
+  "erreur": null
+ },
+ {
+  "source": "HAL · intégration des réfugiés emploi",
+  "articles": 0,
+  "erreur": null
+ },
+ {
+  "source": "OpenAlex · formation professionnelle",
+  "articles": 15,
+  "erreur": null
+ },
+ {
+  "source": "OpenAlex · insertion professionnelle",
+  "articles": 15,
+  "erreur": null
+ },
+ {
+  "source": "OpenAlex · politiques de l'emploi",
+  "articles": 15,
+  "erreur": null
+ },
+ {
+  "source": "OpenAlex · compte personnel de formation",
+  "articles": 15,
+  "erreur": null
+ },
+ {
+  "source": "OpenAlex · insertion par l'activité économique",
+  "articles": 15,
+  "erreur": null
+ },
+ {
+  "source": "OpenAlex · intégration des réfugiés emploi",
+  "articles": 12,
+  "erreur": null
+ },
+ {
+  "source": "Légifrance (JO) · non configuré",
+  "articles": 0,
+  "erreur": null
+ }
+]
