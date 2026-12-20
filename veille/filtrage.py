@@ -23,6 +23,8 @@ class Correspondance:
             for terme in th.get("termes") or []:
                 self._ajouter(terme, th["id"], None)
         self.exclusions = [normaliser(x) for x in cfg.get("exclure") or []]
+        self.sources_exclues = [normaliser(x) for x in cfg.get("sources_exclues") or []]
+        self.titres_exclus = [normaliser(x) for x in cfg.get("titres_exclus") or []]
         self.labels = {th["id"]: th["label"] for th in cfg["themes"]}
 
     def _ajouter(self, terme: str, theme: str, disp: str | None):
@@ -33,10 +35,16 @@ class Correspondance:
             motif = re.compile(r"(?<![a-z0-9])" + re.escape(normaliser(terme)) + r"(?![a-z0-9])")
             self.regles.append((motif, False, theme, disp, terme))
 
+    def source_exclue(self, source: str) -> bool:
+        s = normaliser(source)
+        return any(x and x in s for x in self.sources_exclues)
+
     def analyser(self, titre: str, extrait: str) -> dict | None:
         brut = f"{titre} {extrait}"
         norm = normaliser(brut)
         if any(x and x in norm for x in self.exclusions):
+            return None
+        if any(x and x in normaliser(titre) for x in self.titres_exclus):
             return None
         themes, dispositifs, termes = set(), set(), set()
         score = 0
@@ -75,6 +83,8 @@ def trier(bruts: list[dict], cfg: dict, deja_vus: set[str]) -> list[dict]:
             continue
         # Le JO et les publications académiques passent même sans date récente précise.
         if date < limite and a["type_source"] not in ("jo",):
+            continue
+        if corr.source_exclue(a.get("source", "")):
             continue
         cle = cle_titre(a["titre"])
         if cle in deja_vus:

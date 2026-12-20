@@ -117,6 +117,33 @@ exclure:
   - Champions League
   - Ligue des champions
 
+# Sources écartées (sites grand public, pratiques ou commerciaux, peu utiles à la DGEFP).
+# Le nom est celui affiché sur le site, en minuscules ou non.
+sources_exclues:
+  - Ornikar
+  - Magicmaman
+  - MobiGeeks
+  - Mediaterranee
+  - Démarches Administratives
+  - Hassan KOHEN
+  - Capital.fr
+  - Toute la Franchise
+  - Journal du Freenaute
+
+# Titres écartés s'ils contiennent l'une de ces expressions (contenus « pratiques »).
+titres_exclus:
+  - grille de salaire
+  - "salaire "
+  - montant du RSA
+  - "montant du revenu de solidarité"
+  - simulateur
+  - "le guide"
+  - "comment utiliser son CPF"
+  - "permis de conduire"
+  - offre d'emploi
+  - recrute un
+  - recrute une
+
 # ---------------------------------------------------------------------
 #  Sources
 # ---------------------------------------------------------------------
@@ -138,6 +165,11 @@ sources:
     - '"territoires zéro chômeur"'
     - 'primo-arrivants OR "formation linguistique" OR "contrat d''intégration républicaine"'
     - 'réfugiés emploi insertion professionnelle'
+    - 'OFII OR "contrat d''intégration républicaine" formation'
+    - 'étrangers emploi "France Travail" OR insertion OR formation'
+    - '"français langue étrangère" OR FLE adultes OR travail'
+    - '"métiers en tension" titre de séjour OR régularisation'
+    - 'intégration des étrangers emploi rapport OR étude'
     - '"métiers en tension" formation OR recrutement'
     - '"chômage de longue durée" OR "éloignés de l''emploi"'
 

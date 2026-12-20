@@ -43,6 +43,10 @@ def main():
 
     cfg = charger_config()
     archive: list[dict] = lire_json(ARCHIVE, [])
+    # Applique les exclusions actuelles à l'archive (utile après un ajustement de la config).
+    corr = filtrage.Correspondance(cfg)
+    archive = [a for a in archive if not corr.source_exclue(a.get("source", ""))
+               and corr.analyser(a["titre"], a.get("extrait", "")) is not None or a.get("type_source") == "jo"]
     vus = {a["id"] for a in archive}
     sante = lire_json(SANTE, [])
 

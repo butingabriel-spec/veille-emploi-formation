@@ -54,9 +54,13 @@ def _date_entree(e) -> dt.datetime | None:
 
 
 def _lire_flux(url: str) -> feedparser.FeedParserDict:
-    r = requests.get(url, headers=UA, timeout=TIMEOUT)
-    r.raise_for_status()
-    return feedparser.parse(r.content)
+    for tentative in range(4):
+        r = requests.get(url, headers=UA, timeout=TIMEOUT)
+        if r.status_code == 429 and tentative < 3:
+            time.sleep(20 * (tentative + 1))  # Google limite le débit : on patiente puis on réessaie
+            continue
+        r.raise_for_status()
+        return feedparser.parse(r.content)
 
 
 # ---------------------------------------------------------------- Google News
@@ -112,7 +116,7 @@ def google_news(cfg: dict, jours: int, sante: Sante) -> list[dict]:
             articles += lot
         except Exception as err:  # noqa: BLE001
             sante.ko(nom, err)
-        time.sleep(1.0)  # politesse envers le service
+        time.sleep(3.0)  # politesse envers le service (évite les refus 429)
     return articles
 
 
