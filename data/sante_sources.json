@@ -1,12 +1,12 @@
 [
  {
   "source": "GNews · \"compte personnel de formation\" OR CPF formation",
-  "articles": 47,
+  "articles": 50,
   "erreur": null
  },
  {
   "source": "GNews · France Compétences OR OPCO OR Qualiopi",
-  "articles": 59,
+  "articles": 60,
   "erreur": null
  },
  {
@@ -16,37 +16,37 @@
  },
  {
   "source": "GNews · apprentissage alternance aide OR réforme OR décret",
-  "articles": 52,
+  "articles": 56,
   "erreur": null
  },
  {
   "source": "GNews · VAE OR \"validation des acquis\"",
-  "articles": 59,
+  "articles": 55,
   "erreur": null
  },
  {
   "source": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "articles": 60,
+  "articles": 63,
   "erreur": null
  },
  {
   "source": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
-  "articles": 32,
-  "erreur": null
- },
- {
-  "source": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
   "articles": 29,
   "erreur": null
  },
  {
+  "source": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "articles": 28,
+  "erreur": null
+ },
+ {
   "source": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
-  "articles": 13,
+  "articles": 14,
   "erreur": null
  },
  {
   "source": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
-  "articles": 8,
+  "articles": 9,
   "erreur": null
  },
  {
@@ -76,12 +76,12 @@
  },
  {
   "source": "GNews · \"français langue étrangère\" OR FLE adultes OR travail",
-  "articles": 1,
+  "articles": 2,
   "erreur": null
  },
  {
   "source": "GNews · \"métiers en tension\" titre de séjour OR régularisation",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
@@ -96,32 +96,32 @@
  },
  {
   "source": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
   "source": "Site · travail-emploi.gouv.fr",
-  "articles": 34,
+  "articles": 37,
   "erreur": null
  },
  {
   "source": "Site · dares.travail-emploi.gouv.fr",
-  "articles": 13,
+  "articles": 17,
   "erreur": null
  },
  {
   "source": "Site · francetravail.org",
-  "articles": 96,
+  "articles": 90,
   "erreur": null
  },
  {
   "source": "Site · francecompetences.fr",
-  "articles": 40,
+  "articles": 46,
   "erreur": null
  },
  {
   "source": "Site · info.gouv.fr",
-  "articles": 51,
+  "articles": 54,
   "erreur": null
  },
  {
@@ -136,7 +136,7 @@
  },
  {
   "source": "Site · ccomptes.fr",
-  "articles": 75,
+  "articles": 66,
   "erreur": null
  },
  {
@@ -161,12 +161,12 @@
  },
  {
   "source": "Site · tnova.fr",
-  "articles": 5,
+  "articles": 6,
   "erreur": null
  },
  {
   "source": "Site · jean-jaures.org",
-  "articles": 62,
+  "articles": 67,
   "erreur": null
  },
  {
@@ -206,7 +206,7 @@
  },
  {
   "source": "Site · ash.tm.fr",
-  "articles": 56,
+  "articles": 54,
   "erreur": null
  },
  {
@@ -216,7 +216,7 @@
  },
  {
   "source": "International · \"vocational training\" policy OECD OR ILO OR Cedefop",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
@@ -226,7 +226,7 @@
  },
  {
   "source": "International · migrants \"labour market integration\"",
-  "articles": 6,
+  "articles": 7,
   "erreur": null
  },
  {
@@ -236,7 +236,7 @@
  },
  {
   "source": "HAL · formation professionnelle",
-  "articles": 8,
+  "articles": 7,
   "erreur": null
  },
  {
