@@ -1,5 +1,797 @@
 [
  {
+  "titre": "Ce qui change pour le RSA avec France Travail – Vidéo pratique",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85LWVOb0pxcVNLXzN2ZkU3VVJYMzRwOTRFMXpfanB6d3BzTWZSR053Wjd2Y0c0X1ktQWF2N1V0WWFDRDczeDA4dUdpeFhWZlFjZ3A1Q184VUhQV2RpVDFzNHVzOXlXZ3hD?oc=5",
+  "source": "stephanelarue.com",
+  "date": "2026-12-19T07:03:45+00:00",
+  "extrait": "Ce qui change pour le RSA avec France Travail – Vidéo pratique stephanelarue.com",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi",
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "France Travail",
+   "RSA"
+  ],
+  "score": 8,
+  "id": "05026a33953c5f17"
+ },
+ {
+  "titre": "Baisse marquée des dotations de France compétences pour le CPF en 2027",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMXdoU21WUEhkOVdNckQ4MTRwd01LVEs2d190ei1faTdPSjhYdGJWeVlnVW43SkJGc29iVUNXLW9tR1NVLWoyWkFLcEdGZjFwQWQ0dkZ6dmxWUF9ra3RDV0kyNldfaFlrUjVaaEdaY2hMMmpvMC1ISTg5RlhQalN0UXpfSzlCek56VGlUNHNGOUU1TldoelVtWk1aUHotdkZVaUU4UzlZVzYxdw?oc=5",
+  "source": "Banque des Territoires",
+  "date": "2026-12-15T14:13:10+00:00",
+  "extrait": "Baisse marquée des dotations de France compétences pour le CPF en 2027 Banque des Territoires",
+  "type_source": "medias_specialises",
+  "origine": "Site · banquedesterritoires.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF",
+   "France Compétences"
+  ],
+  "termes": [
+   "CPF",
+   "France Compétences"
+  ],
+  "score": 8,
+  "id": "122cdad6072d9600"
+ },
+ {
+  "titre": "En 2027, 900 suppressions de postes annoncées à France Travail, les syndicats inquiets",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOVNoSzBsSHNNbFMzMUJPSUZGQ3d4LVVNX0paaGVtY3FHdVpkSjdTZ2lfOXY3c3ZHUXdPZU5WZjNhazIyY1NrNi1KYi1NWnd5M1Vab0ZReUl1SHRQREZfeG15bllIbkNNUUluN3hoOFBReUJFSDJUaEhqRnBnNFN6ZmJuQmtPYWV3UFRaVG9sN1ByWGlqejduS0hkWm94V3FRRERtQ0t2Sm5FZXFBWU9wRUtPa2NoR0lQdGhIbDd3ZlY2dEllakdJNDVtaG1JNFI5RkpqOVFn?oc=5",
+  "source": "franceinfo",
+  "date": "2026-12-21T18:34:38+00:00",
+  "extrait": "En 2027, 900 suppressions de postes annoncées à France Travail, les syndicats inquiets franceinfo",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "860ba3fc0956eea2"
+ },
+ {
+  "titre": "France Travail : des syndicats inquiets des 900 suppressions de postes annoncées pour 2027",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQUlUdExCTF8zaFZqeWFmLUV5amxtaU9iM3pKUXJaZERPN0JCOWU0X0NOM1NnOVY5bjU5ZFZxSHRFbUtqcnRmVWVVNFU5Y2JlLVZyQnViR2JIUWxnTUR4MElDSDEtdFZqNFRvazd1VENQOFJRVE1IeDMyakNnSmNhQU9EY1Q?oc=5",
+  "source": "Yahoo Actualités",
+  "date": "2026-12-21T16:33:32+00:00",
+  "extrait": "France Travail : des syndicats inquiets des 900 suppressions de postes annoncées pour 2027 Yahoo Actualités",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "0a97d71cd8c55b42"
+ },
+ {
+  "titre": "France Travail : 900 suppressions de postes prévues en 2027",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkFYdXZoaUN5anI3aHpLWmk2ZVVhZTQ1SHFraVF3VFpzbFBNVkpUbG1EMUZHZVRQcldjUkNFNmpCelVuaDFqc0VPWHZUZXlmcWV3ZkowM3VXVkxobzRHd0xMazRPUWFOb3pubUxrOU9pZkloYTVSYjh0Mk53WTlmYmgxVm9xODdsVnc?oc=5",
+  "source": "Le Journal des Français",
+  "date": "2026-12-21T16:32:17+00:00",
+  "extrait": "France Travail : 900 suppressions de postes prévues en 2027 Le Journal des Français",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "2abc8e0414538167"
+ },
+ {
+  "titre": "La CAF peut suspendre votre RSA si vous ne demandez pas l’ASS, prévient un avocat",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yVDdmYkRlSjJKcm1KNXJVemY4TGRYTUJ1R09SZ2Y2S3hOeWhNUXR1alpzX0RpbEEzR294dTZxN2FoLVRNUEtST0R5UzJJQjgzbFp5cEZPVXlIWklUNGdpRUNFMW8xQklLTlUwc29lRTQ?oc=5",
+  "source": "MCE TV",
+  "date": "2026-12-21T15:04:11+00:00",
+  "extrait": "La CAF peut suspendre votre RSA si vous ne demandez pas l’ASS, prévient un avocat MCE TV",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "RSA"
+  ],
+  "score": 4,
+  "id": "00838bf8eb909f3a"
+ },
+ {
+  "titre": "Nathan, en BTS Gestion forestière : \"Pour moi, il était essentiel d'être en alternance\"",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0ZjN1N0MGdwWEM2STVaTmw1TW51TDhOY2ExQjd6YS0xWDZuSEhPN1hXVHhmSVg1TTFPQmRiVjkxTXBDcEtTcW1xSVlkeWNwT3BKOWsyTHIyazdaQ1VxdHBxNFJHN1ZoM0c5Z3pjVzZZREVSOC1pUTByMzNkREtHZGVGWkJZTVhHOVl6NVZGSlJlZ1FYMXVvZ0Nmblo5WmU4aHBKdHktZDA4TTItSmJFRzEtT3lId0hoNTloZXdsOU1fOTl5Vkc1Sw?oc=5",
+  "source": "L'Etudiant",
+  "date": "2026-12-21T13:00:00+00:00",
+  "extrait": "Nathan, en BTS Gestion forestière : \"Pour moi, il était essentiel d'être en alternance\" L'Etudiant",
+  "type_source": "presse",
+  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "alternance"
+  ],
+  "score": 4,
+  "id": "2890e581111eb4b1"
+ },
+ {
+  "titre": "Missions locales : un coup de pouce… et de pub de la CEA",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa2ttMm5IM2l2MDNQaGMyQXVLM1Q3NWhJWU40OFVTSGpyZExWX1Y2czdhN1lsUlJtWTU2b3NjeUktaEk5N2hTT0VPZU1oNnFZSU1tN2ZKMVdxNzF6Rkh5SmVSbGMxTGpCY0xrRUFRZV9BV1l0S2NFMEUzNlhmODBZSzRhckJCWk1qMnM4d2dHcGRZMzI0a1RhQ196QkY?oc=5",
+  "source": "L'Alsace",
+  "date": "2026-12-21T04:49:58+00:00",
+  "extrait": "Missions locales : un coup de pouce… et de pub de la CEA L'Alsace",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Missions locales"
+  ],
+  "termes": [
+   "missions locales"
+  ],
+  "score": 4,
+  "id": "b29e8a21e52f7d13"
+ },
+ {
+  "titre": "Les aides pour l'alternance seront-elles maintenues en 2027 ?",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQmJzU1ozQmhKb0ZNZjRTOUFxTENfWWVpYktmOGR0TFhHMTBmazdrWU1aOXczTEJTVEJBc2gyMGFwOEFaTjdqZ2l3NlZ0bUxEOUR2NzVycEpYT1ppdDJEVnBKc0JxUUdqRlhGN0xpRjlrVVlKVmY5V2VHMHlSUExqakNfQl9HUWVOLWhYdVZkb3BCY09HRjluMFBza0ZkZw?oc=5",
+  "source": "20 Minutes",
+  "date": "2026-12-19T12:02:00+00:00",
+  "extrait": "Les aides pour l'alternance seront-elles maintenues en 2027 ? 20 Minutes",
+  "type_source": "presse",
+  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "alternance"
+  ],
+  "score": 4,
+  "id": "95db1a13b9ae1ecf"
+ },
+ {
+  "titre": "Accessoires vélo électrique 2026 : les meilleurs équipements VAE",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGxwai1CRUJyN3JuV3dKSG5lM0UxdFoyM25kWlVpRzhwVGhzSDVKTWprSHBRQUdtSXZ4djQtQm15TkQ5U2FpTHhvZGxPazZOaFVxLUhzWHVZNDQxeTNnVFBBSjV1RnRvMlo4M2hBcldTbGpqSElZNGhOUElIREpOamhQcVR4dG00d1FRbg?oc=5",
+  "source": "Frandroid",
+  "date": "2026-12-17T15:48:48+00:00",
+  "extrait": "Accessoires vélo électrique 2026 : les meilleurs équipements VAE Frandroid",
+  "type_source": "presse",
+  "origine": "GNews · VAE OR \"validation des acquis\"",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "VAE"
+  ],
+  "termes": [
+   "VAE"
+  ],
+  "score": 4,
+  "id": "b39d01d20977085e"
+ },
+ {
+  "titre": "Baisse de 125 M€ pour France Travail, moyens supplémentaires pour l'insertion... les ultimes arbitrages du PLF 2027",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY3BWanNQMjktZ1p0LUVDMjBUOGx1dDk2VjFsZzlZVU1PZ25VVTNHakRibWlZRFBUNXpLWjFCYTNxOXpDczdjSk9qa21UYWluNVdvNDlZWGp3WFNYM3k1SGVDR3pzZDdTZVpvWHdsM2pOU0ZjenpJOW9xaVJDcTY0UTJWYVU4VkkzdlI2Z0dUR0E0QXRKS1Y2N0x2Z0JlYlVtdHVmU1hRekJsUTJkMnFCWkU2TGxRWWpiLXp4RVJNSllQYlMzNmMtMGtwcmRiamwxTlV4enRGVU15OXVwMno4?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-16T16:10:00+00:00",
+  "extrait": "Baisse de 125 M€ pour France Travail, moyens supplémentaires pour l'insertion... les ultimes arbitrages du PLF 2027 AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"territoires zéro chômeur\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "f6980fcaf0201d34"
+ },
+ {
+  "titre": "Vittel : la municipalité efface les 1 800 € de charges locatives de L’Escale et livre ses vérités sur le chantier d’insertion",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRUZBd0ZQb2NIQVFDa01vV0tBeHN0Y2hlaG9Ba3RQVUJYaW1PZjNuMkoxSmdnX3dacDJ2TkktRHJ4bTRZMDNiQkluZGstVjZRektNRV9fcWVKVWFqOU02YVVvZ2g0YnNhQ2Mtbk9JNzZqQUJCaUxmZ2VvRU52dXBBUEI4M0E1Y0pPeEswODd1WXBTZmVHdkc4Q0hGRXAwTjdHTTZJNlRtMzhDRXo5SjFiZVhIXzYwakt3WVo3bmIyX2g0elk1M003SV8xVHpxSU5hMnNkajJmQW8yUDFzdHM2RndPekxqVDRmWkFlc3RYZER2Z3NKTlFkblZLSzQ0Zw?oc=5",
+  "source": "Vosges Matin",
+  "date": "2026-12-12T05:30:00+00:00",
+  "extrait": "Vittel : la municipalité efface les 1 800 € de charges locatives de L’Escale et livre ses vérités sur le chantier d’insertion Vosges Matin",
+  "type_source": "presse",
+  "origine": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "IAE"
+  ],
+  "termes": [
+   "chantier d'insertion"
+  ],
+  "score": 4,
+  "id": "88df36c61f6bdaab"
+ },
+ {
+  "titre": "CPF : un métier n'est pas une liste de compétences",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNG9kNjlWZXBUSHczRHFuRXVRUnV2ZGpjSDBYMlE0amZLckJ6VzdtTGJwbmVhTUVqeFBVcnMyM1NyWHotMmc3ZFc2VkhxZU5yM1NqS25SSUpVSnRjYkcyUnBZZlo3bGlZV0F3WTAzeEh5b212NWhZT1RmQ0RyY3RjZkFKY21RMm1mS3hsSW5UY0djYjA5NThVamQ5ZzMtWkMwalV4akZhZ1ZaNGc?oc=5",
+  "source": "JDN",
+  "date": "2026-12-10T12:56:04+00:00",
+  "extrait": "CPF : un métier n'est pas une liste de compétences JDN",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "424a3d9f0eaf27e6"
+ },
+ {
+  "titre": "La certification relative aux compétences de maître d’apprentissage/tuteur",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTNTNXpkZ1B5VjI4SEt3X2tZY19kUVFzRldtWjQ5UldwSVphdFhYdmhwdmN2MkV1MFp0T3pxQ0x6WlNSa3hiOElqcHV2Q2NFVDJ2VzZPUmZJbzBXZkVoaVpkRHZkZXFpQXYzd3JaNlozOW1aSFFGT1FZR0JJZ1dzajRuLTRsNFI1VWl5c0hlM2VWUVk0SVl5N2ZrQTNwLXp1aEZzdFln?oc=5",
+  "source": "Ministère du Travail et des Solidarités",
+  "date": "2026-12-10T08:00:00+00:00",
+  "extrait": "La certification relative aux compétences de maître d’apprentissage/tuteur Ministère du Travail et des Solidarités",
+  "type_source": "institutionnel",
+  "origine": "Site · travail-emploi.gouv.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "f9da1f04d963ca52"
+ },
+ {
+  "titre": "Fraude à l’apprentissage : AKTO dénonce 445 signalements restés sans réponse",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vbXVYam54d0pTdWVDODVuaGtvbVVnejZYcGl2YlVXengxSzdtUTJFU0t1OU5JSFFfZHV3aXVBekNvM19xZHB2NG40TTVCcE1yT2VfOElVRTF5anhEQ1puYk1pY1BXSlNEbllyNW5SYkh2RlBBZFE?oc=5",
+  "source": "CPFORMATION",
+  "date": "2026-12-09T08:00:00+00:00",
+  "extrait": "Fraude à l’apprentissage : AKTO dénonce 445 signalements restés sans réponse CPFORMATION",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "f1ee5946c00d988a"
+ },
+ {
+  "titre": "\"La décision nous a laissé pantois\" : la mission locale de Reims regrette les coupes budgétaires de la Région Grand Est",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1hKR2ExUGp4UjdBOS1mOHhFOE5QdE13RGxGRTZiWUlLRkt3Q0xOeE5wb1JuakUydkFYcHZfUWVpVnJmYlE4SVcxRDNNOXVuNHk3MkFkWEhnSl9lMWdqcWItVTM5aklER0pUUFAyVFozRVZpNlBHLTgtd0VUR3l4WS1fWi1QQVFtYWFNdElxeGQzUmxGTlZZM1lYV1hwSmlfSjdFUkJFbF96dm12UUlDRGlXSzlzVFpqcmJ6TmhHYzZtd3VIa0NCMFVnZ1Z3cGpvVWhxT3k0MkgtdnFu?oc=5",
+  "source": "ici.fr",
+  "date": "2026-12-09T08:00:00+00:00",
+  "extrait": "\"La décision nous a laissé pantois\" : la mission locale de Reims regrette les coupes budgétaires de la Région Grand Est ici.fr",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Missions locales"
+  ],
+  "termes": [
+   "mission locale"
+  ],
+  "score": 4,
+  "id": "09f18fc064416ad3"
+ },
+ {
+  "titre": "L’E-LEARNING DANS LA FORMATION PROFESSIONNELLE AU MALI : LE CAS DE L’INSTITUT DE FORMATION PROFESSIONNELLE DE MOPTI",
+  "url": "https://doi.org/10.62197/tbwo4770",
+  "source": "Kurukan Fuga",
+  "date": "2026-12-22T05:58:05+00:00",
+  "extrait": "",
+  "type_source": "academique",
+  "origine": "OpenAlex · formation professionnelle",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "d753d77da3f37ec6"
+ },
+ {
+  "titre": "Loire : reconversion de la friche Roche du Soleil en quartier résidentiel à Saint-Étienne",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc1NWZXI2YXVtWE5VSkpQUmlVLVREbk0wczZlclNaZDNJRnJGaUVMaE9NVUl4eUJZamdqWEstanRUazJYZDFGdS1FejlJYVR1QWthVDFEbFJnXy1rc0Roc2xwOTZQQTlXZGtia3NFQjdwN1FWTzhyTXZRQm45WDJPQjJWNHhZeTRTLWhWVkh4a0tsOTBMUlFncl9rTGZMSkk4SnJDLW81Tzk4WUUzTDBxYVBlY2dIU2lsZVdvM3RHSHdCZVhWZWlLVUZzeFFNT3JhTWtVTHNYUEVxNGxkX0NiZlFic2JUUE5pZ1hlUA?oc=5",
+  "source": "Le Moniteur",
+  "date": "2026-12-21T13:23:17+00:00",
+  "extrait": "Loire : reconversion de la friche Roche du Soleil en quartier résidentiel à Saint-Étienne Le Moniteur",
+  "type_source": "medias_specialises",
+  "origine": "Site · lemoniteur.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "reconversion"
+  ],
+  "score": 3,
+  "id": "ee98209bf4e606c6"
+ },
+ {
+  "titre": "Thai Nguyen aide les minorités ethniques à réduire la pauvreté grâce à la formation professionnelle.",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdGZ2d0hhQ1pndzh0V2stdUFwSnppQ1dCZGlhejFBMUpEQ192S2tidHowMDUzeGhmd2puOTNUR0JtcHV1d1NpaEc5ZURYekhIVjQwY1lRZWxrYkdLUTdVR2tpZ3R5VW1kVlplbGlGZzFsNmFlbDU1T0JSVW9fWmpodGpZc0ZleksxYTlTZVJLMEpWb0tSYzF5bGY0QXY?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-21T05:54:33+00:00",
+  "extrait": "Thai Nguyen aide les minorités ethniques à réduire la pauvreté grâce à la formation professionnelle. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "1f6833a25f57e937"
+ },
+ {
+  "titre": "Rabat : le CMED clôture son projet d’insertion des jeunes NEETs",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaGR4VV90ckhqbFFyTjlxZGNYSHpaWXZZam4tbUExcWtEeEVBWFBxZG5HelNmd3BVbThxNUgtamxlNEJXT3RfaUkyTzhGRGxVQTNIUG1QcFlaWXVNY1R0Y1RQTlh0T3YwU2t3VDVZVy1IVUZxY2h1UTB4aGt6ZXExWFdCdnh1X3dFdXN4VFpFSE5VV3hwMEw1LTh3?oc=5",
+  "source": "Lebrief",
+  "date": "2026-12-16T16:20:00+00:00",
+  "extrait": "Rabat : le CMED clôture son projet d’insertion des jeunes NEETs Lebrief",
+  "type_source": "presse",
+  "origine": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "NEETs"
+  ],
+  "score": 3,
+  "id": "ad9a598a39fd7907"
+ },
+ {
+  "titre": "Bac +5 en formation continue : pourquoi un salarié sur cinq retourne étudier après ses premières années de travail",
+  "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbm9zM2FtUEY0NFlCanRKTGVtRTJuX3hxMGVrMXBBbU5RZnhLcldXZk1wTzB0UFZQTWVhUEc3LVFRbUd2UE8wWlVPS1IyR295RUhURmdQcEp3Z211V2ZYSG5waWMxOEQwa3dhV1pMcWQzNzVFSkh4QUZBN0hDdVNOVzNSeGtmY2Eyc0hldWVnZTgtaHJjeVQxVFpBNTdIM3ZISGltSG9RUWExbE1TNUU2N1ZkTV91M28xdkxYQXRsV0RNd0xpQjFkbS1GUHBGUGpkZUQ5YWIzdy05bFlnS0FyZHdTcExYX1FNelpHRmRwOWVENEEtQmhGU1FOdXh4bFFyMVdqZ0Z6SjNDVURmMnFJejFfX25YR2FHaDVF?oc=5",
+  "source": "Le Parisien",
+  "date": "2026-12-10T08:00:00+00:00",
+  "extrait": "Bac +5 en formation continue : pourquoi un salarié sur cinq retourne étudier après ses premières années de travail Le Parisien",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation continue"
+  ],
+  "score": 3,
+  "id": "cd3eb5d344dadd09"
+ },
+ {
+  "titre": "Métiers en tension : le dispositif s'éteint le 31 décembre, une circulaire en préparation",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVThfdmtKSWVjcHJHeFNjaVF5T1BkLTcyZ0FRRVk4WmNXUEI1WjRtRkRmemEyY1lBc3dLRGxKNTJRM0xVWUJaVV9rdHpvNUhPd1NTbF9IR1hkcUxBNFE3YWppMk5UNEswYm8yUjdMMk45V3UweTg0dkxhN1BxUVdUOGtPVTM3TTFmcVJaV2pCY0ZxMXJscGFUNHFnNHlieFd2TmdPeEtVZkJUZXpzcTdsU0ZvOWNPcjFCdnJkU1NaRQ?oc=5",
+  "source": "Diasporas",
+  "date": "2026-12-09T08:00:00+00:00",
+  "extrait": "Métiers en tension : le dispositif s'éteint le 31 décembre, une circulaire en préparation Diasporas",
+  "type_source": "presse",
+  "origine": "GNews · \"métiers en tension\" titre de séjour OR régularisation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "métiers en tension"
+  ],
+  "score": 3,
+  "id": "9cfc3a67517dacad"
+ },
+ {
+  "titre": "Décision DG n° 2026-139 du 21 décembre 2026 (BO n° 2026-73)",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMmtpVEVDZTJNZDIwb0F1eFl6S0ZlOFlBdWJOT1hhNE5HVFJnSEM0UzUtUXV1X1otdGZCb1YxaFdWeUlqWDRvU1Jxd1hWRFpGZmNlQkFvYU10S0VERVY5YzNFR0c1b1hlTzVnaWsyN0h3Vi1ITDJOX2hpbC0tOWJnMzRMZldkaURrM0s0ZWF5ZzVXckZwbENGYUczVFhOVlh5cEpQbUxlaUZBcjlpaDdfWWNhRzZtai05SUR2bFBuT0tXVHdlM1c2UkViZ0FIUjVSNkk2WkFhT2ZyeHd4dU9XU0lLeHJNY0ZTMUVGdVdoWU5vdw?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-21T22:23:28+00:00",
+  "extrait": "Décision DG n° 2026-139 du 21 décembre 2026 (BO n° 2026-73) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "2f5ee3fb9261298f"
+ },
+ {
+  "titre": "Résultat de votre recherche (1 offres, page 1) / Votre rémunération brute (pour un temps plein) : 48 800 - 61 700",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUWpDdjNfdkV3ZVZfdjRzNERqVlpHbTB1NmlsSmt1ZHhGOXJFb2s0STFsQ0F3MnVJZ0lHTE1hTFJmY3VkWmhZdEVvQUp2dXVlbVFKRHM0SzI2Y1dUYnFyLUNBME5LU3E5aUF5bnpHdmpCckJZUHZxZDFWbHh0V2pFa2lzNHozMmhROS1OdWtvcWl0UURjcmRsUmhJRUkzcUVNdFgzQ09MRUE3VmZqNGY2VXZR?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-21T16:27:05+00:00",
+  "extrait": "Résultat de votre recherche (1 offres, page 1) / Votre rémunération brute (pour un temps plein) : 48 800 - 61 700 France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "dbe950bc81baf66c"
+ },
+ {
+  "titre": "CHEF(FE) DE PROJET F/H",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXo2VmkyM1hSWXUyUHBwQ01fc1A3dlg3VnRDNFdwUGFaZS1ZOTVmUG9TaEJZb2dPSzhYMkVmbUMzSFY2bGs2aElOeXdud3JlelVuVDBCUG00XzF4UjREV0VWUGxTalBENTlQcGw1Wjhibk1vVFMtRUhWcUZnWERaMmMtSVlqOW44T2ZBTldPaTBMTkk?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-21T16:18:56+00:00",
+  "extrait": "CHEF(FE) DE PROJET F/H France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "caaa71ef6bda888a"
+ },
+ {
+  "titre": "RNCP42999 - Motion designer",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJMXl4Y05hR1BEZkV5YkU5cG44dHZWbnZoYWZmZ3lhemhPYVN6WHpKS1FtX2dRdWVRX0doZHJUMWYxRTFPMFFFTFN0UmY1V1dxck5keXBlRFBSSm1Sa1E5aW42QQ?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-21T14:51:10+00:00",
+  "extrait": "RNCP42999 - Motion designer France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "f5f1aa911db72348"
+ },
+ {
+  "titre": "Jumelage entre Vitry-sur-Seine et Treichville : le temps du bilan",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeHB0cHZlSzlkU3hqb25SQmU1clpvV1RvM04xbjBncmN3RkpYMk9IUUlDMHl1Qk5fWlRkZUw5RHpUZ05waUdvVklDcVJ6VjNqQW44XzlkcmU3R1ByV1VmMW1Ud2MtZDFILXdiZGlrd0ZxYWE2N0lxbk9jQW9aMzEyNWMxaXFMN1lxZ1dPRGJNc2d1MHhxMUxyUDZRSzJWQ0R1RjFIUzJLX1hjSlY5MklkcjRQQnZnWkEyYnF5SkcxdUZhLTAxOXI0Zi0wanZoTjhISXdsZFdjY1dJRlZ4Rl82RUN2WQ?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-21T10:13:02+00:00",
+  "extrait": "Jumelage entre Vitry-sur-Seine et Treichville : le temps du bilan France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "672a91052be7dc32"
+ },
+ {
+  "titre": "Coordonner les interventions des acteurs en lien avec le particulier employeur pour favoriser le maintien à domicile",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11NHhwV2hLdE1tcE12SC14VmdqTWhRSjNlTmFiblhhd2FxaE1JbW5wMGV2VnZHV0Fmenk2eTh3T0FGMEdJd1VlaVZpemUzNkJFOHNNeGRlR0lmRHlxcEtz?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-21T08:53:17+00:00",
+  "extrait": "Coordonner les interventions des acteurs en lien avec le particulier employeur pour favoriser le maintien à domicile France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "8724faec5fa55949"
+ },
+ {
+  "titre": "RS7803 - Conduire les transitions professionnelles : accompagner, conseiller et animer",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XNTVveG11bGtzdE0xbzNuYW9WN0J6ajI0NkJRbHFWUFQxOWFSTDVZOVZSVU5heVJjTzluTEpMUmZhbjJZR0hCYTFmTE95NmJpTWg1V29za2RZTVpEcGJF?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-21T06:15:32+00:00",
+  "extrait": "RS7803 - Conduire les transitions professionnelles : accompagner, conseiller et animer France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "02cde6b8d8f28412"
+ },
+ {
+  "titre": "RNCP39930 - DEJEPS - Spécialité Animation socio-éducative ou culturelle mention Coordination de projets",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUkFTeC1IeURXUERQUWFqQ0Fod3NYeWpDY3RFbWgyaUIyT3NDTHA4cXE3by1xaDBPNnRmeFhXR0pnNkI5RWx4MGJlc1J4ZWVHR1JXWnMxN0tBZGg3ZGlaQnVVc215S0RWcWlxMEszZW9LeWhpLUxBellqUlMyeWc0OXhkWXlzQ2I1a3NuRUlDeC1YaHNHSVRzNmlCdnd3bGd4eFVhRGtkNzhZYlRTbWpETE42TVBYYmdjY2FLM2dJR3J5WHUyQjAwLUZTY3ZuVjBHNlp5Q1BlcXJfNl94dmEyUWVZbFQ5Wl9yYTBqWFk1LTBrSjBrTTEtdWc4ZWJMNUk?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-21T03:14:34+00:00",
+  "extrait": "RNCP39930 - DEJEPS - Spécialité Animation socio-éducative ou culturelle mention Coordination de projets France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "a187cd39df18ca9d"
+ },
+ {
+  "titre": "RS7733 - Appliquer les techniques de maquillage permanent",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fc2VlWUo2X1JmeWF0MFd1V0d6aExzRzRFWjF6X2xLTWZSaW5KdHdGdTM3cXBVeEFEejhHdV84b0FsYlNNeTlvWGppNm1VcFF3TVBrMUVSMnE3bTVURTZF?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-20T18:20:23+00:00",
+  "extrait": "RS7733 - Appliquer les techniques de maquillage permanent France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "31b236fc00502333"
+ },
+ {
+  "titre": "RS5711 - Accueil, accompagnement, éducation des jeunes enfants en situation de handicap dans le milieu ordinaire.",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MWVZaZkQ4M3A4aHJ6QzIyRFpldFFTcElVSUQ3U1l1b3o3Z2ZSY3FYdHVGS2s1RXFIQ1Z1NmtfdV9IbjIwZ3o2WmtDVnZ1UVVneXZONWZnS3NQd2lreVNNVw?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-15T08:00:00+00:00",
+  "extrait": "RS5711 - Accueil, accompagnement, éducation des jeunes enfants en situation de handicap dans le milieu ordinaire. France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "eae9a8da24030274"
+ },
+ {
+  "titre": "La Semaine des métiers de l’industrie, du 16 au 20 novembre, une semaine de découverte métiers et de recrutement",
+  "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOOFkwS2pLdU5sRk9wSWxWN0V6eVZ5S0RTRDBCeDd3UmRxOEs5ZlN1bnNGRk4xaWlTajFDR3I0ZDBKaXRyOUlyektuTWFpQVB2VmNxdlFFd1dkZU9WTkRaRlVWWVoxUWFpQU03ZGVWM2ZuY3paREoyZU1RYndHcVA1TlZyc3hKUE5rQ0tINnBmbWF5WE1sTDJ4dDlnQ2ZQczlUdWpXOExEMk1feXpfOVVUenMxUV9XYWV2UDJ1YzdHYTBwYURNWjF1YlRLRnozcHNvUFUwTUxLWXdmRmVGZVA5bVpXRmU3TEpWaldHMWdjYlZJbEdzRVB3X0pMT1BMRjFLbnE3dy1scW5MUzIwdF9EeFVzLVBBaWk4aXNmUW9MSkFRVXNWaXBNbmVhamh5cWs1UUZDUFphTTBqQTR5MU9UYkRiakNvWXBSM2ViZjd3?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-11T08:00:00+00:00",
+  "extrait": "La Semaine des métiers de l’industrie, du 16 au 20 novembre, une semaine de découverte métiers et de recrutement France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "010b4f3dc18ed09b"
+ },
+ {
+  "titre": "CONSEILLER(E) INDEMNISATION THOIRY",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOF9fTUc3eUttWWNlSmtpdU1naUtkd1BSU0x2dFp2S0Rfd2k5anlBWjdYems3ekFSa0lDZVBwS3F0TldyelpxQXAzTDA3MkJCZUdjS1pfRjNULTJ2c19wRkY5Ti1XeENzdXYzbEVhZm1PRHhFRkJTT2kzVWlsejZTV1l1NGpKbExNQ21yM2REV2pXYTBJV0F3RDJvVXZMdFh3OTlN?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-08T16:19:44+00:00",
+  "extrait": "CONSEILLER(E) INDEMNISATION THOIRY France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "329f093042446901"
+ },
+ {
+  "titre": "Décision Gua n° 2026-38 DS Dépense du 1er décembre 2026",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbmdjYlBVS3dYWHk1Zi1panRiMmduRUNCbkxacTFKanQ0SlpLNmlYQldtcWwxSFA1SGNTRUdLRlpnanV5SHAxZEJQMDRXVUE2U1VNRi1BaldYdUp3NGo4QmlTNVo0ajZHcGczQnc0OWZLVmFJekRqOUt4ZGZGTUI5LU01ckVJZnJWaHFKTzVwN09RQ3FxXzk1cmFBTDN1YXgteEgyUFloV1htV2NKNVhtSm1OQ0tZazdDMGo3d25vbGE5cnpFcGMzS1dZQnBnQjZVdFNFOE9kQ1BodDNMYl96MzhrME0zdVZQeG1IVHpqeDVrUkNEUDM5WHhVQm8zOVdS?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-08T08:00:00+00:00",
+  "extrait": "Décision Gua n° 2026-38 DS Dépense du 1er décembre 2026 Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "f9360b7d44bc6d88"
+ },
+ {
+  "titre": "Décision Gua n° 2026- 41 DP IRP CSE du 1er décembre 2026",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQa0p6TE9RTlVLWDNlRHQ1V2I4REpkRzFJb0l2YUs4SVp1NUFTbFVuNVdfa0xPaFNldkZONnNIQUNQN0dBMnJDNl9ybjVKcEU0T0NRd0pTS0tEWTYyNkFldlBTYTQ1OWxTdWZXZjZzR1hYMlRVX01admVTbTJLUnRLTG9nQjVTaXNOTFhCdzdqS01WNWVGeWZFNUFCWU1IUEVneGVCWjFxVFlYOEpCZW1ZVFIxQ2lCdGdQQ0dEYUlNLVgzVngyWXBwM2ZJakQyUjB6VDBOaHdlVWpkajg0V3g0ZmpYVkppdEZSSEp1VWtPLXJEWFJlWUZNcHBaRVgzUTEy?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-08T08:00:00+00:00",
+  "extrait": "Décision Gua n° 2026- 41 DP IRP CSE du 1er décembre 2026 Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "26662e2550ed6c04"
+ },
+ {
+  "titre": "Décision Gua n° 2026-44 DS DT du 1er décembre 2026",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVTBUZERzZnNXMnZfOEZ6ZjJrWjVRcTJvb1hhT2YtTzB1WWE4cVBGa1A2dExuVnRYc1pPMmlvTTAwaE5za2V6ZWJzUGRmQnZRVmR6OEVrdHAtWW1lWDExMm05UFU5bENpaHFPRkxicFJMTVYzajVHMDBWV19samtYVVJhdk1IeHhXZXEyQ0NmWDdmQmRVS296VW1kb2Y0X2ZvZlBud3BSNHJiMnBtZWFjWGZXN0R0NEhqRk1tMUNnVnpRT0lJWnk3UmVxVFpUYU9oZ01RTy1oMnpoeE50RGRxbjJFSDRVZG9HMGlZUV95NllNcWlBUG5iNVNn?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-08T08:00:00+00:00",
+  "extrait": "Décision Gua n° 2026-44 DS DT du 1er décembre 2026 Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "c4acb812122fcabb"
+ },
+ {
+  "titre": "Décision Gua n° 2026-40 DS PTF du 1er décembre 2026",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcXY4Rkxab3FqNUdSWUFXY3dIdTlEQTN0cHF5cU1lOUw5bmFEUUhNc01QMmFHZHhOZHdtd0J1QVdOUTB5TE83TEpzTy1aRm41VnNkeVQ5eFFpVjVMUmRBck5yTE5BUDFtLVJ2NHJfMGJjdHZVRkl5MjVqRzh4MXBhN3hPSTRoVkd0NkF5NzA3NWthYk5jdVlJdEdOeFEyZHA2SlpxVk9RNW9HZkUtdE9EYzRaVmVrTFhKRkdDazlYaERhUHdHaF9Ubk5GTHNVQmhVbHhVY1hZY2dEQnk1VXh6aWxKck1XV0xza2lOS1V4YlRIbERtZlhkaThYQQ?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-08T08:00:00+00:00",
+  "extrait": "Décision Gua n° 2026-40 DS PTF du 1er décembre 2026 Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "a66293db3397c1df"
+ },
+ {
+  "titre": "RNCP42362 - LICENCE - Gestion (fiche nationale)",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlYVVsdUIxMjZGODNkTm11UUxWUnczQ3BxRmV1Y1RKWXIwU29lbWhMUUg5VjVLV3BBZFlyRnlSZ3Z6ZGQyYjNMZDMyMUpfQ01qd0F0WXN6NVQyc3EtZkZCLWtqQQ?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-08T08:00:00+00:00",
+  "extrait": "RNCP42362 - LICENCE - Gestion (fiche nationale) France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "33889dc64b63ccf8"
+ },
+ {
+  "titre": "RNCP42354 - MASTER - Entrepreneuriat et management de projets (fiche nationale)",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxR1lzTnlGaUtObU9Qa2FfRWU2Z1UzT3EwY3NwZEZGcXl3QlRRRXBkc0R2VkRrUl8wSFIwX1FJeW9sSkQ1YUJGU1p0a0tGbjRxVTRHZjZlRWNkNHJIR2NITlhMUQ?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-08T08:00:00+00:00",
+  "extrait": "RNCP42354 - MASTER - Entrepreneuriat et management de projets (fiche nationale) France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "6e04b4ab7d31e9b0"
+ },
+ {
   "titre": "Prime de Noël : Caf et France Travail ont versé de 152,45 à 442,11 €, vérifiez le vôtre",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGwtUl9yQXpBVDlQamtBZl83MXZ1Y1hWVmZndDQzTUpvUDBzSXZNUy1ZZEhYWnNfclZMd3ZabmgtME10cWlaLVhKY1FFdC15cUxCbFVGaHNLV0tKTlIyS0xCYWlxU0JEQzJ4ZEF6RzdyanFPbVNUZFFrTEpaNGRGWGhmX1VUYUlGOE4ybWNfd0NWS3dFenpSLUFsREJCcGhJcDlfRDBXRXRVTzZDQ1hSeA?oc=5",
   "source": "Stéphane Larue News",
