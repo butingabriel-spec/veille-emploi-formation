@@ -1,5 +1,911 @@
 [
  {
+  "titre": "L'inscription automatique des allocataires du RSA réduit la part des personnes indemnisées par France Travail (Dares)",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQUZibnBfR0djakRsYTJPOGEyVWFiNmRicGNJclByMjVtUjYtSWU3bk5QWkU2N2ZsTXBLUnFNVFhhU2xkOElPRk1WZ3d2ZEpFUDVNWTZfT2tYT01fdU5FLXdwYWs0SDVWak8tNW13ZzRGTzMyaEE5WFdNWUFIcU9VcE45cE1ONXRMVS1IX3BieU42a2pZQS1vT0duT2NWOWREUWp3UmJNbGpvbzVoT3hPMVZGZC00WVA5c3NSbHkyTjJxSUxKSGxTU1dZaGw5LXhTZ1RFNDRCSW9oek5jNlZ3OFlSaU5LZ1U?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-22T17:00:00+00:00",
+  "extrait": "L'inscription automatique des allocataires du RSA réduit la part des personnes indemnisées par France Travail (Dares) AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi",
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "France Travail",
+   "RSA"
+  ],
+  "score": 8,
+  "id": "35f950a263b871da"
+ },
+ {
+  "titre": "À Antibes, France Travail et la Mission Locale rapprochent leurs équipes pour faciliter l'accès des jeunes à l'emploi",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMnJpNVUxV19OX2xZRGIzaDdEb0VnbWZxbHYyX2NVaW9OUVV6ZzVlREdyOWJyX285X21FWmwwRDB6QVV2TVN4Mm5uTWU1V0JiT0RnZXBNbWFLSWJtcTNhTDZCSDNDZTIwMGlOTXZtTTUtSGlYSlYtOHZsVVlqOWk3ZTRTRnpDaHFzT2JOajRKU0ZkVW1jenpYOHhmTXRKeWxOSHc?oc=5",
+  "source": "Petites Affiches",
+  "date": "2026-12-22T08:20:19+00:00",
+  "extrait": "À Antibes, France Travail et la Mission Locale rapprochent leurs équipes pour faciliter l'accès des jeunes à l'emploi Petites Affiches",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi",
+   "Missions locales"
+  ],
+  "termes": [
+   "France Travail",
+   "mission locale"
+  ],
+  "score": 8,
+  "id": "c690082f365d1b51"
+ },
+ {
+  "titre": "Le compte personnel de formation (CPF)",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uZHFvRkp5ME5EUlJTN3dqY2FCWENSeENyN3VUSDE2VkM2cF9VX3k4YWFRNHlzMWktWUlrZEwycWhMblBiV21XY3hER1JkT2FUaXJ3cEdpc2JkZFctVk0zeFp4azdWc0VxNW5nTEg2aDZNYTNnTGhNTE1PUQ?oc=5",
+  "source": "Académie de Normandie",
+  "date": "2026-12-14T08:00:00+00:00",
+  "extrait": "Le compte personnel de formation (CPF) Académie de Normandie",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF",
+   "compte personnel de formation"
+  ],
+  "score": 8,
+  "id": "52e36ed11b21284a"
+ },
+ {
+  "titre": "L'Île-de-France adopte un budget 2027 pour la formation professionnelle et l'apprentissage en baisse de 20 % sur un an",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaHZoUmo2Z0VnbHpDeGR3LTN5aWdqNUpnLWI3anpsS0s2ZmhPNHJPejI4eGJVY0VZcHJ4Yy1SeTZfbXpyUlRrUnBzLUliVlYtMGFkTk0zc0xoZ1IzeksyMldwNGEzNDdxRVhfRWxxSjFjcVpabVBqQTV3M0pCaGJuYVFoY01NWTFlZ2JVVlk3UEF0Y2hEekpMMWpFV3BSMmt2YnpqU0J6aHBMb3dJbWN0dUlEbFM1UGhzZF85TEdtR3RIYnhSc25ObnFWdlQ1VG9ocTJDWDBnR3VMNmptYmM1WFF4TUw4NEE?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-22T17:34:00+00:00",
+  "extrait": "L'Île-de-France adopte un budget 2027 pour la formation professionnelle et l'apprentissage en baisse de 20 % sur un an AEF info",
+  "type_source": "presse",
+  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage",
+   "formation professionnelle"
+  ],
+  "score": 7,
+  "id": "927e20bb51ad837f",
+  "autres_sources": []
+ },
+ {
+  "titre": "Certains territoires zéro chômeur de longue durée pourront être sauvés en Wallonie",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONlZYMm5LY3NTMG95Q00yWV9vaHJ2RldLYVRRdnoyc0tVa0lOdmhMaUN2ZWw2ZFZPNWdhRmRrSmhZc1Z2djlFY2hLWkpYZ1A5WVZwSVprRzF4VV9Fd25XcWdnVGRfRUNtblVkZ0pWVzBzczdUTWlENVdjR1dPcXpYTjV6UVV5S2NfaUdpMTNjUjVYRlhtVWhoeXBHSE81Sk9ZVENJWWlIZHZuOWFsSi1tNnlWcjNWdUxVWmpNbVN4bDI0cE1ZVngySmg4WkZmUlVETlVaZHVFUVlLdVhaRDRiX1UtcjV1Z0Nha0F5WGoyaDdEc1lOMF9JLUZqS1VZQQ?oc=5",
+  "source": "La Libre.be",
+  "date": "2026-12-23T05:44:00+00:00",
+  "extrait": "Certains territoires zéro chômeur de longue durée pourront être sauvés en Wallonie La Libre.be",
+  "type_source": "presse",
+  "origine": "GNews · \"territoires zéro chômeur\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "TZCLD"
+  ],
+  "termes": [
+   "territoires zéro chômeur"
+  ],
+  "score": 4,
+  "id": "fe109811e7faf4db"
+ },
+ {
+  "titre": "Responsable d'activité CFO CFA - Tertiaire (H/F)",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3VSalVJbGMxX05UejV1aVVQSFZQNW5XaXBGRnB1ek5ZcFlQWkJlYmVfN01EWE5ERGFrZ19pU0hqNnpZSk5NMHNtOGEwczYzeldHSkRJWjdsUTZnZUtwS09fQWZqZGIwNWpRLTZ0d3d3d1FEQkFPdks1eHVQZWJFR2IwWFlsdnJKTzJnWE9R?oc=5",
+  "source": "Le Moniteur",
+  "date": "2026-12-23T05:28:27+00:00",
+  "extrait": "Responsable d'activité CFO CFA - Tertiaire (H/F) Le Moniteur",
+  "type_source": "medias_specialises",
+  "origine": "Site · lemoniteur.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "CFA"
+  ],
+  "score": 4,
+  "id": "27f292df5c6508a8"
+ },
+ {
+  "titre": "Technicien d'études projeteur CFO CFA en BET MOE H/F",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPejVnbHNzbW1JYU9Fc3VCTnM2UHJDS2VaSGFpSTJWSWU2WVlhdmZURnBQZHozMUJ3b0xDTnZwblhlaktobWdZRlMtRWRKclg1LV8tejc0blVmZGNzcWZkR0R6QTVKTmYxVGpKWUlGYTZxR1ZHTzdDLVNVUElqOVJKUlhud1UzTk1hcERtOU02eHpJM0JvYW5qdg?oc=5",
+  "source": "Le Moniteur",
+  "date": "2026-12-23T05:28:25+00:00",
+  "extrait": "Technicien d'études projeteur CFO CFA en BET MOE H/F Le Moniteur",
+  "type_source": "medias_specialises",
+  "origine": "Site · lemoniteur.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "CFA"
+  ],
+  "score": 4,
+  "id": "f592c4814cf086f6"
+ },
+ {
+  "titre": "Responsable de Bureau d'études CFO/CFA (H/F)",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMHgzRFFXTjBES3Z0VWVadzUzT2JUbDhuUnB1REVkeHRfNEUwQ3l5LVdtVTF0RGY1SFNRR3NmSEVra2RRQ21wOHZiaF9vZktEZFB3bnUzdm53aXBxZVRZY2JJcjlwUnZLSzVwSmlNVmFya1VkdnJWSkxmblRnQzI4dDVva3Q3empWS0E?oc=5",
+  "source": "Le Moniteur",
+  "date": "2026-12-23T05:28:23+00:00",
+  "extrait": "Responsable de Bureau d'études CFO/CFA (H/F) Le Moniteur",
+  "type_source": "medias_specialises",
+  "origine": "Site · lemoniteur.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "CFA"
+  ],
+  "score": 4,
+  "id": "3d3d6e47f01a02de"
+ },
+ {
+  "titre": "Ingénieur chef de projet CFO CFA en BET MOE H/F",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXh0bmIyX1p0M2p4ellfVnJ5WDEzZnk2TmxEQVc2QUY5ZGE2ZE8wMW9nbTl6N0dHYWs0cmtDd2FNcTRzRlQ0UkxxMlduY3I2eFNXcU0wNTBfM3hsMm14aThVUmZqbHEtempjZVpMNFk0NkhIVXhabTZQdFgzMlVBMmJlVGVCenQzNEp4Z2lvN211VW8?oc=5",
+  "source": "Le Moniteur",
+  "date": "2026-12-23T05:27:00+00:00",
+  "extrait": "Ingénieur chef de projet CFO CFA en BET MOE H/F Le Moniteur",
+  "type_source": "medias_specialises",
+  "origine": "Site · lemoniteur.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "CFA"
+  ],
+  "score": 4,
+  "id": "35370f7961762d6f"
+ },
+ {
+  "titre": "À Laxou, un campus à 16 millions d’euros face au recul de l’apprentissage",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQVhBemo2c2NkQXpsZTFDQ0taOGpEU0xIRWE0d1RlQnR0b3lXV2RHaVFnQjFoTi14YWhtR1pkUy1EMzdYUi1zN1NONWQ2dWJvVVdKWmRGeUdHUEVyaWNfOUlCSEhiQ1RrR0hzTmxWaVNMaUxWaGNGdlZDbmJWZkIxcmdwbFdQRzBHYWRBSmhxSjA?oc=5",
+  "source": "Économie Matin",
+  "date": "2026-12-23T03:58:06+00:00",
+  "extrait": "À Laxou, un campus à 16 millions d’euros face au recul de l’apprentissage Économie Matin",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "9c052e9383c84188"
+ },
+ {
+  "titre": "France Travail : l’aide qui permet de terminer sa formation après la fin des allocations chômage est reconduite en 2027",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZW5jQThKdGhTVEFuSDctU0xXN3FkV09jdEZCamlINGcwYnptMl81dFV6U0tJM2NHOFktUzJaMVVXbmVVQ0xFLU5VOThUX0FKUlRsYVNZaC1fODExcEdqNXJkVzlxNjNtS2FWRlY2NzUyRDN5SkVybl85WUtBb1ItUVY4Z1FXWnEwS2hhTklCWThjUVE?oc=5",
+  "source": "Social Mag",
+  "date": "2026-12-23T02:50:21+00:00",
+  "extrait": "France Travail : l’aide qui permet de terminer sa formation après la fin des allocations chômage est reconduite en 2027 Social Mag",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "6c93616ffe7109a2"
+ },
+ {
+  "titre": "Artisanat : 100 maîtres d’apprentissage ciblés par un programme de reconnaissance et de …",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWpGeVFsT2MyTG5hZ2lSVU0tUEM1UFI5TWpCaTBsZENyNmxyUWh6cGR5SkFEVS1IWFVkU0NEM0RmMmgxZm9DNEZCejRRU1hwMjk4eGpEZnVKLWxoNTZxeHVNRE02UURiSXRIVmNDU0JTbnVVM05RMmpkU2FPanQyN1JYWVpGSVBpazB5TFBFcDVFcnhnSDlCSzFzMU9JaVZmcmc?oc=5",
+  "source": "APS - Agence de Presse Sénégalaise",
+  "date": "2026-12-22T18:29:00+00:00",
+  "extrait": "Artisanat : 100 maîtres d’apprentissage ciblés par un programme de reconnaissance et de … APS - Agence de Presse Sénégalaise",
+  "type_source": "presse",
+  "origine": "GNews · VAE OR \"validation des acquis\"",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "8b84ccf1118f5ddb"
+ },
+ {
+  "titre": "IAE : les résultats pèseront davantage dans l'attribution des moyens",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbGhvMmxWOGM4cHNDOGFHMDRJTno4Slp5aWNSanozS3kxb1JpcEprTFJrVXhnUDdyaGl3c3UtcG1HaW0xSHlLQThYOWthWVpFWWYtZklTTHgyc3lJNlRLTlpWZHdDNDRTUDFmNGhSeEVFTFJZbC1yTFJ0Z3dpbWtzY19NM0FheGZMUVowTVhITDRRSWtWTHQzUnltUk82T0R5a3dOTA?oc=5",
+  "source": "Le Media Social",
+  "date": "2026-12-22T17:54:30+00:00",
+  "extrait": "IAE : les résultats pèseront davantage dans l'attribution des moyens Le Media Social",
+  "type_source": "presse",
+  "origine": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "IAE"
+  ],
+  "termes": [
+   "IAE"
+  ],
+  "score": 4,
+  "id": "09cc20d82cf4f27f"
+ },
+ {
+  "titre": "\"Faire mieux avec moins\" : l'application de la circulaire \"qualité\" suscite des inquiétudes dans le secteur de l'IAE",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT2RZN2otS21wajRiWHVHVjhKbTRndm5XSzlURGRTaENfYzFuMEhqWVBhWUwtTmZ4RC1Ea0Q1ckt6cGFmbWlqSzNhdF82RHI0VjdRTDd6alNIbVZNWXEteloyQ21LbVZvS0x1Z3h2czNfSlJKWkNicWRrQnpBLW03cDVaQVhrcE9peC1VZnN1S3BFdkQyMVVBdFNmazdHTk5kWnpRUk9sOWN2X1ZIWGJHTERwQWp3YzkyRWlmYk8wdlBxZ0k5bjJ3TlBVQ0w4QU9KblFDVG1BdnBMbHlqZlJn?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-22T17:07:00+00:00",
+  "extrait": "\"Faire mieux avec moins\" : l'application de la circulaire \"qualité\" suscite des inquiétudes dans le secteur de l'IAE AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "IAE"
+  ],
+  "termes": [
+   "IAE"
+  ],
+  "score": 4,
+  "id": "117051201ebb6ead"
+ },
+ {
+  "titre": "Indemnisation des inscrits à France Travail en 2025",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdi1ZbjN2bVVYb21kTHJxcE0yNkRxeC01c0NHUV9oak9WQ3pEZnRTakdYY21aYjFsZ2VSNVhmSDBqUnJ6ZVF4aHl1ckE1Rkp0dkhBWnRpZUVLZXNVd0dUVHgtai02ckZ1bWxEc25CN3dlWnpWNnI3VDFOSndRaENReFNHTW1fUlpCWHhEMlpLcTRFSl9WVHl0NFN2RUVFMUU?oc=5",
+  "source": "Dares.travail-emploi.gouv",
+  "date": "2026-12-22T17:00:46+00:00",
+  "extrait": "Indemnisation des inscrits à France Travail en 2025 Dares.travail-emploi.gouv",
+  "type_source": "institutionnel",
+  "origine": "Site · travail-emploi.gouv.fr",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "994b0e735f3b06b0",
+  "autres_sources": []
+ },
+ {
+  "titre": "Un programme de certification cible 100 maîtres d’apprentissage des régions de Kaolack et Ziguinchor",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnZSZ0U0U3pjUG5pNVBTSkxPbmZ5RG9KNGtvbDJUeXpZOVozWDdHZzRmb3V0S1FKQWtyWGhYWjZJQUFMZ2YtWGZYeWMxYWJjODMxaFN5VGR5UUxGRlBtVl9zLVZnWlBtTVhDcFpHNE45UFlsQkdIZE4xT0FwbExHR0ZGNm42MkVSYzVFamJLV2U3ZldQakRxYnZubFBMWGtfVG01azh5bUk3LXNLWUI2QXJhZVNPZw?oc=5",
+  "source": "APS - Agence de Presse Sénégalaise",
+  "date": "2026-12-22T12:23:00+00:00",
+  "extrait": "Un programme de certification cible 100 maîtres d’apprentissage des régions de Kaolack et Ziguinchor APS - Agence de Presse Sénégalaise",
+  "type_source": "presse",
+  "origine": "GNews · VAE OR \"validation des acquis\"",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "d0c91ada3179840c"
+ },
+ {
+  "titre": "France Travail perdrait 900 postes en 2027. Qui récupérera les dossiers ?",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMHpjeEk3OHREOGY4a0gtZXN5MHloLTg4VzNZenJQUnAwbDV5U2g1T1E5dVVaZUVKVVFXUGloMngzLTdWMTIxUjRjS1Q2VTFDRUJUUFNQTnhZQ3YydS02SDdHVTBvMTFEdXR2cnZlY2N5d3cwY2d1TlpNaXJzUEdBMThNb2ZUZ3Fpem1lVkhuSFdUb2Y4b1NCeHFiZ2otM2c5Qmc?oc=5",
+  "source": "RSE Magazine",
+  "date": "2026-12-22T09:09:00+00:00",
+  "extrait": "France Travail perdrait 900 postes en 2027. Qui récupérera les dossiers ? RSE Magazine",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "c88161507e9d158c"
+ },
+ {
+  "titre": "Jérôme Viaud élu vice-président de l’Union nationale des Missions Locales",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOERHOUV3VlI3Vkhna3JkSnVPVU9uZ2ItZ3FnSXNoNHZmdXRyc3dvOVlOQ0N3cWRRZXBQUENTWU5IdEIyNndwRjMzTnZXRUFQREMxeTVLeml2Z2ptTUVGODdSSVN2NlJHMDlVbHVWNG9UV0NnRHd6Nm02S0plcHBaMV9xNXF6NnZjTzVyWDdLR2pzTWRKREY0?oc=5",
+  "source": "Petites Affiches",
+  "date": "2026-12-22T08:45:50+00:00",
+  "extrait": "Jérôme Viaud élu vice-président de l’Union nationale des Missions Locales Petites Affiches",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Missions locales"
+  ],
+  "termes": [
+   "missions locales"
+  ],
+  "score": 4,
+  "id": "7cd25ce11505917f"
+ },
+ {
+  "titre": "La Mission locale prévoit d'accueillir Catherine Hervieu",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDBVcmxUei1EelllR01XTjU0N0IzTHBYSEZxbE9aVzJTNUlZbDZLR3N3Q0IzZFc4UW54dzdfcC1QcUJvUVIyUkZrM3BQWDQzNzJ1UzBESmg2WEtyaDQxNjlZekV6MDJVT1VraW93dlg5Vmp6a2FHMEFMbE1PWXh5SEtDUTFpX1AwTnlwVHhsWW5wQmhRLXFETEJRY0Z3b0Y4UThqQ19qRjJNMURZSkdwZ0NKZ3g4SWpXdUdBenV4elFrSXBUT205VWx3Nkd4QQ?oc=5",
+  "source": "Infos Dijon",
+  "date": "2026-12-22T07:59:00+00:00",
+  "extrait": "La Mission locale prévoit d'accueillir Catherine Hervieu Infos Dijon",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Missions locales"
+  ],
+  "termes": [
+   "mission locale"
+  ],
+  "score": 4,
+  "id": "4082055a83c501c2"
+ },
+ {
+  "titre": "France Travail perdrait 900 postes alors que certains conseillers devront suivre 500 chômeurs",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFl4WnNxWmEwdjlERHJBM1J5a3NqWEo2VHF4VHlOM1dpN3ptMHNEWm5jS3ZFVGxfZlNzd0RXek9GTnk4TVNjVWh5WEhWM01jcGVKbW9NVkNFbE0tRGowZkctaldBN1FVREdBS3QzTjNpeDhZN08zUkVtQ3UwbE5DN3Boanh5VWVLa09fT0w3TGlYcHNJV0Y2SXl4TndMb0FZSTNXajhtZzljUU9HNnc?oc=5",
+  "source": "Social Mag",
+  "date": "2026-12-22T05:44:00+00:00",
+  "extrait": "France Travail perdrait 900 postes alors que certains conseillers devront suivre 500 chômeurs Social Mag",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "2450771405a1c618"
+ },
+ {
+  "titre": "Compte CPF bloqué par la Caisse des dépôts : contester la suspension et récupérer ses droits",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPblNzQlZQbF9ISFRaemJYUnBUalkyQkc0MkNOZmxETzhfZUUwcjRrX0xSQ2hNeWROY01ZdHNlQUZvQnp5LTY2M2l3UUhJem9SeWx4MU1jMElmalNnZG9UaHl0UjJSYVlZWlFXQk9QTHoxOUZjTFBCcU50R2MzWDZPQ2o3QTNPZFZ3dGYwMU9UOU9EbGlQZ3RDbjVkOHZMazQ1NVFNV1Q0N1hma1RxQUE?oc=5",
+  "source": "Reda KOHEN",
+  "date": "2026-12-22T04:40:00+00:00",
+  "extrait": "Compte CPF bloqué par la Caisse des dépôts : contester la suspension et récupérer ses droits Reda KOHEN",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "b2d575fc4661847a"
+ },
+ {
+  "titre": "Le gouvernement s'associe à l'association Movin'on pour favoriser la mobilité des apprentis en milieu rural",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV0M5NFRpRlFxNVBwbDJ0R29RbHBOaGZOZURLNDYzckFwcjliNW9aZ0k3U2tyNkNWY0lTRlpmeklDMmJBSllZUXRfUmpYNll2bmdUSUJnNFlxcmNzS0JseXFBTjZ5SDRGeC14bFYyWV9ZYTNRZ2FHaThJTVdnM0cxVmJ0ODh1ZVNDemtkX2EwNGIwWWszZE42dTZDN21UWDE4bFBqQ29yMkRhRmIwb2hldEV1c0ctNkEwYkJzQnhnaU1lUjFOamtldHV6c1E5cWcyS3lLTGJpbWlhdw?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-21T17:25:00+00:00",
+  "extrait": "Le gouvernement s'associe à l'association Movin'on pour favoriser la mobilité des apprentis en milieu rural AEF info",
+  "type_source": "presse",
+  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentis"
+  ],
+  "score": 4,
+  "id": "a7d4a81fe6cc7f30"
+ },
+ {
+  "titre": "France Travail : « on s’attendait à un coup de rabot, on a pris un coup de massue », 900 suppressions de postes annoncées pour 2027, les syndicats s’inquiètent",
+  "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPSm5xMUNEUjl0cU50NldfNy1OY2Q2dUFQMkJZczhvMlBJRmFHaHlKTnU1WWdhVERLWFpGaC1OLVZwaXpoVVBKZFhIbklyYl9xbnllVXFUZDBIMzlkMGdiYndnNEFuVmdlcV9La2paal9zV0dubDB5U2J4UGlWR3ZkV296V2hLRUwxRXNuc2swQnctNFpFYzR6Vk9yams1bUF5OXpzRU9sTkt5YUxjX0Nqb1FhYWU5dTF3MjNjdTRyOHRWQkNoWW8tbklRMkRfOUpjbDVxS3RyYmFOdW1tOUFpMC1XbEdSSlVvaGxMQ3p0Xy1sb21wWVlkeWNZY0FpUkxNelMyT2hCUXhpYVJwSHAzTzJGZEp0ZnJ3ekNZY1N6TEFvMU9MeFdISTNJckFOT3Yy?oc=5",
+  "source": "Sud Ouest",
+  "date": "2026-12-21T16:59:05+00:00",
+  "extrait": "France Travail : « on s’attendait à un coup de rabot, on a pris un coup de massue », 900 suppressions de postes annoncées pour 2027, les syndicats s’inquiètent Sud Ouest",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "cb88b8a9a6124bac"
+ },
+ {
+  "titre": "Du stade à l’emploi, la soirée des clubs sportifs engagés avec France Travail à Blois",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3BKT1AwdXNnSWtTMlZZU3RSeGZoLU5UWi1NY3hFdmFFTHJNeEkwUlM4NkpRci1kMnEwQ1QxanhWdktJQ1NZdVpuSjlLS0JLTXp3R0YyYlBjeEdLX0ZMcEJ3MXM5bEZ4WDd1RUd4RUlMa3k1bzR4Umh1MU9Edy1va0w5ZzJnY1BoQUdjOUxYT3ZlY25ZaF9xQW83THdmQlctajlDdXduZ2lZT3FiM1ZocVFRdUdkODhzT1lqSEEzdDZ5eURlVUJCaHFlS29IWXdjcHI3WWdqOEtrMExI?oc=5",
+  "source": "lanouvellerepublique.fr",
+  "date": "2026-12-21T16:48:07+00:00",
+  "extrait": "Du stade à l’emploi, la soirée des clubs sportifs engagés avec France Travail à Blois lanouvellerepublique.fr",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "b861a04f12c1ab4d"
+ },
+ {
+  "titre": "\"On s'attendait à un coup de rabot, on a pris un coup de massue\": des syndicats déplorent les 900 suppressions de postes attendues chez France Travail en 2027 alors que le chômage augmente",
+  "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOaDUtc2pIb0tEZVVucy01NVVCZExDd2ROXzR1dEdWeTNPRHAwQXg3MXlEX0QxMnZWNWZfY0Vxd0hXcng1YVlZUkZqVTRacHc0LWwwOUo4T1EzbjVrZDVFWFJhbFdLbk9HeTFGa1cweXhBa1pfQTB1aEJWY0M4UHhxZTNkLWJUNC0yWnVHam9nQ0RNSll6MlBnMEc1X1plbDdQMEFFOTdHODFEaU9obVBraUhaS1Q5UXBFNDl2YnBlQ3phdlAtMk1YZXpSQmxLTE9sUmx1ZVlzd2p6RFlXbzNYR1JZai1ob2JMSnI4TFhuNW1hbU9TWFdmMndTcThzUGs3a2RRMHZlNjd0OG4zVTJXXzNrdWRLc0hKVy1OUUI1OWJUcE0xS25hSURIdkNVbTdfT1hqRDhWcDZxd1ZKcnRjZGM1Wm02TkI3YUJTcEc0YURGaWdDSEFHYUV0TzRRM1RH?oc=5",
+  "source": "BFM",
+  "date": "2026-12-21T16:14:50+00:00",
+  "extrait": "\"On s'attendait à un coup de rabot, on a pris un coup de massue\": des syndicats déplorent les 900 suppressions de postes attendues chez France Travail en 2027 alors que le chômage augmente BFM",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "3335fbc91a93ec81"
+ },
+ {
+  "titre": "Le CFPPA d’Auterive : un site propice à l’apprentissage",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaDF0SVNBYjVDRVd5SjdJX050a21kTVFReEZZbDREdF9VTTFVVnJiTXlvTWpWUkstVHJXVmFjVEJ2QkQ2clNNTkRyOEF6TVJ0U1hyQVB4eU85MVFjOHFxOVBid0xyWERzODdkTEwzTWh5MldIeHp0SENCeF9lRU9KVUtzWDlTVERoWUhEMjR0dEFXQmRMNnpsWlVPWmJZZmhIMGc?oc=5",
+  "source": "ladepeche.fr",
+  "date": "2026-12-19T04:13:00+00:00",
+  "extrait": "Le CFPPA d’Auterive : un site propice à l’apprentissage ladepeche.fr",
+  "type_source": "presse",
+  "origine": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "87edbef539af5d69"
+ },
+ {
+  "titre": "France. Travail des jeunes : quand le prix du trajet ferme la porte de l’emploi",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qWUxTWldZNGpqOC1YLUtyVjVEazFzR1NtWDJ0TUJHSDFmWHNRUHZRRVFMTjdpUERjMVhRZ2cxUjduNGFpSlBiR0tWbnJESUpZMDVfeWZHS2ZnSUhua21saFo3SVBkT2VrN3Jr?oc=5",
+  "source": "Unidivers",
+  "date": "2026-12-16T20:56:41+00:00",
+  "extrait": "France. Travail des jeunes : quand le prix du trajet ferme la porte de l’emploi Unidivers",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "08ed1d072d34eae1"
+ },
+ {
+  "titre": "Avenir de la maternité et Mission locale : retour sur les vœux du conseil municipal et de son opposition à Sedan",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNXzJTQ0xMa1hjNVI0UmhJOTlJcjByYUNOMGxCVXB4T2ZISXpibF9FTnlPcnFmRTcxR2JUNlVPcjR3QkJGUG5OdGJHYlRlTW5VaG9OYWh0WFB4N05WaTU3VFlVeVdGMl8taGhnakRBRGFTeVdoeUZjTllZQ1BLam5rS0Qwa04wTDhUc3o2bVFDVlI2dEhMNHNOd29pSm1pdDdrMW1aN0Z4bFR1QjZ6MERnT2VfQk5IMTRlZVRHZVFGeFRqLU5T?oc=5",
+  "source": "L'Ardennais",
+  "date": "2026-12-16T16:43:01+00:00",
+  "extrait": "Avenir de la maternité et Mission locale : retour sur les vœux du conseil municipal et de son opposition à Sedan L'Ardennais",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Missions locales"
+  ],
+  "termes": [
+   "mission locale"
+  ],
+  "score": 4,
+  "id": "627b68037c6a8ab6"
+ },
+ {
+  "titre": "Eure-et-Loir : routes, RSA et événements au menu du Département",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXRKT3pVbHR1d3JGajlaejhreGxvQ0ZyMlR0WXNGbVluaE96TFE2OEd3cGNScWZkWHVVSGhabXNwQVpjaHJTdVJUUjBHbHRuWnRYMXByazl1eGxSX0trckRCOW9Cbmswa1lVaFNIN0g3TG05M0lQMmtZWjBPVnowb3ZVWDEzYmJvUXc4VkJqdw?oc=5",
+  "source": "Radio Intensité",
+  "date": "2026-12-14T17:28:00+00:00",
+  "extrait": "Eure-et-Loir : routes, RSA et événements au menu du Département Radio Intensité",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "RSA"
+  ],
+  "score": 4,
+  "id": "4c707aea14ea33a6"
+ },
+ {
+  "titre": "Aide à l’apprentissage 2027 : ce qui se prépare",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3IzaHc3TDJrR250VlJwSUxGQjJvNkl1enFoeUFObWxIcmxhNmd6RzJZRG1JNzNDTGxNSHM3a0dIUkxkRWdTNDJndUtodUdiM0ZpX3VfbW9PVkw3ZHFfdXc3bUVFX0dZTHJZQmxkOVl6WGRwM2NYUTZ3eDhmTC1JMW95OFhLTWE2VUV3RDAzMmg4cWd3eHJqajNuT3FsUzE5ZVN3Mg?oc=5",
+  "source": "Editions Tissot",
+  "date": "2026-12-14T08:00:00+00:00",
+  "extrait": "Aide à l’apprentissage 2027 : ce qui se prépare Editions Tissot",
+  "type_source": "presse",
+  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "9ad27f67bd8b6c32"
+ },
+ {
+  "titre": "Bulletin officiel de France Travail",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3pKeEY3aVM0VXNLQnJKdmFseVlyYzVqUVQyNlpoTWxxOGY5QlJ6cWw3TU80RmxEQTZxYl9va1pHOHpXZ0NGZ3BCQ0UxclJkN0VhamN1MHRocnV3MXRoeHI3VVhsYWhqQVFqTS1IeldpZVZQY2JIbUM4d2dQN3cydEEzcGktUlF6NjFKV0RB?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-11T13:00:07+00:00",
+  "extrait": "Bulletin officiel de France Travail Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "060b6ff42f7927f1"
+ },
+ {
+  "titre": "Aide à l'apprentissage 2027 : quel avenir pour les employeurs ?",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObFdHSHlUZGltbWwyV1ZnLUpoeVd3MlBLck9MWTRhM0lfWVlxdWRwRi04VXlsRDZ3WVM5b0V0b0o2a3NzaXZDcW1JMVhmV29kTFFDTGNldjJnQThxWEstSG9tWW9KYTdWNzdEQ29JUjlCWUs2TnJHaXRESXVxN3BpTGQ0Sk1PemV5WEtwVnpYb0JUY3Bhc21NUWlydEF6UEI0LW5ubng0ZkNCbllWU2wxdWM1Nk9mWVdaN1k3dlpNZUZac0xPVnB2Z2JtOFhFa3JKZm90ZC1B?oc=5",
+  "source": "Le nouvel Économiste",
+  "date": "2026-12-11T08:00:00+00:00",
+  "extrait": "Aide à l'apprentissage 2027 : quel avenir pour les employeurs ? Le nouvel Économiste",
+  "type_source": "presse",
+  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "570c85c56aa70e89"
+ },
+ {
+  "titre": "“Pour les territoires ruraux, l’apprentissage est une opportunité” : comment le Cantal peut attirer en formant ses forces de demain",
+  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYkNKWjFqUUFZMkF2RjBsOTNMR195SDVBdGhxWjdJcmVHVkNKaHI5SUR2ajRXbHJqNWxzWERsdHQzWUV4WDhCZVJQWXJWQ1NHbElHenhVUmxSTmNUb3JpTHI3TzRHZ1pDMUtnUVZucDRaSkJDQlEzTE1TSjJBTkpPcE5vcGZ0VldrZWZIejktazVDbzBtaVJBQ3dxVWY3aERDYUtUYzMtSDJ4LXV1TF94bTFNb3lueUwtZVk3WkhlWEszZXJJY19WdVk4dnM0Ri1xdklyTlJOUkJtZ2pVNkJnMHByblhYZ3NfckE2UjNmaWdzZzhfZ1FkUnR4Y2d2ZHhSTXF6UnNGUW9tSGZKdlZLZ2ZB?oc=5",
+  "source": "La Montagne",
+  "date": "2026-12-09T15:34:00+00:00",
+  "extrait": "“Pour les territoires ruraux, l’apprentissage est une opportunité” : comment le Cantal peut attirer en formant ses forces de demain La Montagne",
+  "type_source": "presse",
+  "origine": "GNews · \"métiers en tension\" formation OR recrutement",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "8e9c30829d481924"
+ },
+ {
+  "titre": "Devenir ingénieur après 30 ans : la formation continue, mode d'emploi",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYVAyeVBQV0ZCdVM4OTlHMEhZdW9QSGdiZ0hNWkh3QmJsalFKNkZ1X2xIM1FFcGFwb3BtajNVaEJwZ2N4ZndyNzdVLW5UeWR4MXhpdnpHN2JKN2xrajkzNVBmekdUUGpydDd5c1otRm9NdWVXN0Q3bjRiQmpTYi02M014c2Nud0tJZHpDR1dWVEFlTC1DaGtJRw?oc=5",
+  "source": "Thot Cursus",
+  "date": "2026-12-09T08:00:00+00:00",
+  "extrait": "Devenir ingénieur après 30 ans : la formation continue, mode d'emploi Thot Cursus",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation continue"
+  ],
+  "score": 3,
+  "id": "76acb7acadf9897f"
+ },
+ {
+  "titre": "Offres d'emploi 1er semestre 2026",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRGtaUEN6ZW5wVlQ4NjhJYjZEcER4cFBqa3ItUzBKdGRlc3VlVk9HeS05TG0tUzV2ZUJEQmJmeFpnR2dhU0NQc3hVOGtza3RzdmZvcjNOdmxZNndzdy1MY2JueHV3REpXZzVacGZTdUdHZEdJNXdNc1RfcEZZQ3pQR3VPSnFmMjBzTDN3V1Y2Tm1vZUVMZEdnSUdwMHlpLTBNRXR5clBrQkRQYUR2U3Y1TmRnWndZb1ZWUmQtM083SVpKWUJWa05lbWlDeEU1blpqY0VxMDRpRDF4REdHamlSSzV1ZjhaVWt0YlFyNkI4UktQcnd1c2VOTllMaS1CeGs?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-22T19:38:06+00:00",
+  "extrait": "Offres d'emploi 1er semestre 2026 France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "b5af3be5e42da17a"
+ },
+ {
+  "titre": "CONSEILLER(E) RELATION DEMANDEUR D'EMPLOI - CDD - ANCENIS (44)",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWlRQk9PaUM3VGgzLXJham5HZzFZelFhaXNVRlQ1UEREOXNwWV9NTUYyQlk1YU5tekMwamhreURtdE1KRGp4c0wxZEFEVndxT2YydEI3a2tWdEVhNjI5VzZZSlNRdTNqWUNWSTlNWGpqTkNuS2NpbS0xa2NRa09pRm4wcnJ6NnBtRy1pNmh5c0JkOW5rekRpSFppZk5CVGprNFhFUkhjVVIzZjRSTWVTTnY5dVlxdmpQSkJ1NFB5cXhoQQ?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-22T15:43:19+00:00",
+  "extrait": "CONSEILLER(E) RELATION DEMANDEUR D'EMPLOI - CDD - ANCENIS (44) France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "e3576eb271b88238"
+ },
+ {
+  "titre": "CONSEILLER(E) INDEMNISATION AIX LES BAINS",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3AzQ3R4WHo0alhfNzJ4Qy1LcmkwZ2ZyRGEzTlliZTQ0anVvb0VvZEhpZUtuWmItWEtjemtOclFCTXNYb0R1OUhDdm94XzN6dVN4V3ROM3pzRzJTWWlERDVPQ3UyS3I0Wll1YkdFWklIWEVVaktUTTJIdXJjcmoxN3J4UktEX0ZJMTl2SEZwb1Fkdm9YWnppZTRTcUZ5QmRfVjRVbnRnY0FZMGQx?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-21T15:52:59+00:00",
+  "extrait": "CONSEILLER(E) INDEMNISATION AIX LES BAINS France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "dfcde4147bbc156a"
+ },
+ {
+  "titre": "Avis n° 2026-68 du 17 décembre 2026 (BO n° 2026-73)",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT2tLcFlUUDdpZUJGRDJPRnMxdENLakg1R1owNGNFd29CX2EtTmZhdkJNeDlXenc4T1FlRXJwY1QtT052NXBFLWlDeUFzT0xLZFVXM3k5S3pwTTJQb1JoUWcwT0I3dHhXZjlMRHJMNEVaRGlNUDdZTVhKUl9mYkltazUzWWZEUzVKNUFuTWJSbWVUc3V4TUl4TWhLWHNJampLb1F0Z2JrM2U3ZUI3Z1JyR1dGdUFYcTBkbWNkNFdoT2VOUFFUaEZFenlpNHgzN2t5LWJ1Q25XRE04dnZHRElGMjFHeTJsRjQ?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Avis n° 2026-68 du 17 décembre 2026 (BO n° 2026-73) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "17df5b75b9af4dd0"
+ },
+ {
+  "titre": "Délibération n° 2026-60 du 17 décembre 2026 (BO n° 2026-73)",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRWJHZ3ljZTVZbjB0MEl6T2lEakVIa3JxQnlsbkYwNHZfZTBIZkVoSGRVS045cnRub3dHVFI4ZHBQWnU3RHF0cjBhWFNCMUluREN1NVFqMVFUaVZfUERhSnR2VThIUXc1aTBESWc4RlJ2MHF5RmhMYWZNOUFxbWtpWDM4bGZpOEdIdXRQNTlKQ2Y5YlZIamlwY29Ld3hGcDFSclFkdDV3bmZHUUpvS3VFRWlabm85Q09GYVk3NmF6Nldxd2pRX3FLQUJEQ1VxVGpzU3psMk5OTTRJbzkwMjh4Vkw3bXlVamJETV9tcHFUOVRiUQ?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Délibération n° 2026-60 du 17 décembre 2026 (BO n° 2026-73) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "0a7d1a806b11a47a"
+ },
+ {
+  "titre": "Délibération n° 2026-66 du 17 décembre 2026 (BO n° 2026-73)",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZmpjWTFadU80eExVS1RrZnZFMnJ4cEpGakNCcFZsd3g0VWNHb3lnQU03RXdDcF93eGVCbXBYSkg0NXE5MzJKT3NJY2tmZzlQYUJaSjE3T0lYc1RNUmJoTWstVGtCR210V1JReDdNR2M3SUlZb0p3MmFQU0hjY0Q2R1k5THdXMjBkeTd1WXBfWk5aenJWbHJwb1ZQQ1ZqaTBfUlliZDVMa01yX3BOOXdPZXFIdk1NdmJKbFdzOFAtRDVWUzE1MVFuVTlyeklxUXBTNG1CcWtaNG5PdmtPY0U5WHowQ2tqWk9Wem5mM2hhcTJ5QQ?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Délibération n° 2026-66 du 17 décembre 2026 (BO n° 2026-73) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "763127105edd2a6c"
+ },
+ {
+  "titre": "Délibération n° 2026-61 du 17 décembre 2026 (BO n° 2026-73)",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYkFGdUlJR1FGNC1MRmJGN2tKTVhFdnhVNklKMlpjODFsQ2IyR2huaktBelZXdUJBSVZpR3E3THR5VTE2N3VSNk1Wa2hhMmt6TVRkejMtLXVmakFlYzM1NmJ5VV9sdUNRODZGSG5JRkoxMTVHOFVhU2V5dHd6QUNpSzRxamtEcDBLNXVPTmpTUl9Xek8xZzcxWTJZckxwenRTQU5tVVBkd211OUFFNUtzZzhlWmlEcG8tOE5qWVdBNG83Szd1V2N2UGU1SXRRVmdsR0YyMkRGcFlsMENfUTgyRGl4ajBjZ3N6Nk9FcDhycmdqQQ?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Délibération n° 2026-61 du 17 décembre 2026 (BO n° 2026-73) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "21baf3c6f2ba256b"
+ },
+ {
+  "titre": "Délibération n° 2026-67 du 17 décembre 2026 (BO n° 2026-73)",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQWZqblBkUzBrVmxJenQ0SHljZnZmS243UEotOTB6cnJpZUlDX09GOEZzZDNaREY0UkFXSlVCbzdLOUNwY3VRaV9GdTA4SGt5VzV1VUg5UWtiMXVKVVczSW5JcDZFT1pJSndfN2NSMjh5cEN6OFBfT2pwQ3RNRHJ4REFtYTEybVdyUC13YTlCRUw5RmRCaFpfVl9ZR2NuTldMdEEweTg4Rk4wQXFsMUtqNy1FVVVIV085bVJiX3AzSnFmUlBkdmIzVFZNV0p3MVlWZzg5V3laUWpNUkNYclplcFF5dlE0V0RpczFaelVLTGlZZw?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Délibération n° 2026-67 du 17 décembre 2026 (BO n° 2026-73) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "d93ecc1151a8b58d"
+ },
+ {
+  "titre": "Délibération n° 2026-62 du 17 décembre 2026 (BO n° 2026-73)",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSGs5RExvR1F0SmpYOF8zazdYQThCNjFPQW1wX2xYc2VzaTd0c1NEUzN3cnR3WlFXTEZLbnpWaHhRMlVKYUVqeFdxNGZKWXkwRFRpTzM1cFFHM1RFRXMyUzNNUDl1eWgxS3hKWU9DblFOcjQyUHRwUFkzREswWnlKeFd2T3I1RF9oS2lnUVRiNDV4aWNkVmozQ3BIU09GYUVYNy1ocjBmS202TFBPNDVSY05zYlBDNGU2V3hkWkh2VVE1MUhkcFJiamVZSWpDSE40cHZiM0swWjFDN0k3U2dfT0lNeDFUeU5CenpwOWJsX2FYZw?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Délibération n° 2026-62 du 17 décembre 2026 (BO n° 2026-73) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "061e7e6db5472cca"
+ },
+ {
+  "titre": "Délibération n° 2026-63 du 17 décembre 2026 (BO n° 2026-73)",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR0RKSGJ4dnNDY2xIQm1KaXlPTk43VGVrdk5aMEtvMURERmFPelVPaEpiREhjdmVTTUxMNWFqSktyZmtVRDJLend0YnFnOUZHSXFyRHJzRktIcjRCVTYzNnh6SlY2b0s1c1BwRUl0NjlKVjdvbWRfRXZwMC1uYkFtZ2htb242aGVqWFd6cnJrTjhmSE9sVXI0Y1dsTFVXdFM2S09ySUFwZnk0VFdMU2l0bmg5aHZkZ05aeTlrdjE4akpjeC1DTWI3eC1NcGRJNFd6anJKbVQ2RVlyZl9OWE5IclowSXpUeVYwZWtvRUwwRzM4dw?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Délibération n° 2026-63 du 17 décembre 2026 (BO n° 2026-73) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "0b5a4f474717c75e"
+ },
+ {
+  "titre": "Délibération n° 2026-64 du 17 décembre 2026 (BO n° 2026-73)",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOckNHTmx5bnA4SFF6c3BuRjFGaThQd3YxeUhtd0xoRlpPWGprWFRPS0paZVk0czA4Vm9pMFhMQXhnT1FON2F3WGdzVnZ3Y2ZRajhiUkVFTTdEbFBRYUdKeXQzWjVYV04tSEFtR1pUMGlXOTR3YUNOM0pCLVdnVm90V2xvSUNBV2hMTjFicHVkQ3FHZGtUUzhBTzhWLVpnbG1JaGdEWEs3UGxCbjZhS0s5NnRIZUhZMlBqVzVrREdzdGVZOHRDcEJ5V093TzZQNTg2bEhWUVNRQWZqVlFmVXkwNlU3b082VFpUT1lBSFYxZHhaUQ?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Délibération n° 2026-64 du 17 décembre 2026 (BO n° 2026-73) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "4b2f42c56401b1d0"
+ },
+ {
   "titre": "Ce qui change pour le RSA avec France Travail – Vidéo pratique",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85LWVOb0pxcVNLXzN2ZkU3VVJYMzRwOTRFMXpfanB6d3BzTWZSR053Wjd2Y0c0X1ktQWF2N1V0WWFDRDczeDA4dUdpeFhWZlFjZ3A1Q184VUhQV2RpVDFzNHVzOXlXZ3hD?oc=5",
   "source": "stephanelarue.com",
