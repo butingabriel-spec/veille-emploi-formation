@@ -1,5 +1,644 @@
 [
  {
+  "titre": "RSA : faut-il encore s’actualiser chaque mois auprès de France Travail ?",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHU1cGtrR293MTk1TFEyZkdtSGFBWE5tTnh2RkhSQ19Ud19tVUJzWXNlTjRyRXgtOVlUaGFrZ0ppWDhXcGc3dm02bk54aWI5eHVyWjlyVUR0VkpUQ2d1N0lmaTJwLVZDVXJlbkdCY3RCb3hvSjJwTmM3bmtyRWtIeDViWmdMUVdBZVJqMGQ0bjlHNzA?oc=5",
+  "source": "Social Mag",
+  "date": "2026-12-10T11:32:19+00:00",
+  "extrait": "RSA : faut-il encore s’actualiser chaque mois auprès de France Travail ? Social Mag",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi",
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "France Travail",
+   "RSA"
+  ],
+  "score": 8,
+  "id": "1c431ad49980ab66"
+ },
+ {
+  "titre": "L'enseignement et l'apprentissage des langues étrangères sont liés à la formation professionnelle.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Nczk5U1dvR0Q1Wkp2dWdHM1NENDRzcVZyU003MkJFeDlVS0tsNGF5UHdiQkl1UVk1Z3BUblhGNzd4WTc2eVFsX1NHTEdWUmN5c2xzOEh4UjJqbHpISFJlNUhzQktSLXpQaFVSYWp5X2FMVzI1VHc?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-22T07:17:55+00:00",
+  "extrait": "L'enseignement et l'apprentissage des langues étrangères sont liés à la formation professionnelle. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage",
+   "formation professionnelle"
+  ],
+  "score": 7,
+  "id": "db40ae048f645e18"
+ },
+ {
+  "titre": "Apprentissage : l’emploi recule, sauf chez l’entreprise formatrice",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR3NIbzdDMmUwNkRSUnJfemM5NXlNcTZFblBxcEk1dkF6ODlfZGtKRFMxRUFaRUY2amhvZU92V1FYQXBNaWxhMkxJRC0tQmtoMG53WVFTYXZOTkpwamlmQlJQMWlYMmFPbWFmT2FHU2RURmNFeG91U09HYTlia2doMVFlSF9mN0M1ajNCX21PVVU5UQ?oc=5",
+  "source": "Économie Matin",
+  "date": "2026-12-23T19:52:14+00:00",
+  "extrait": "Apprentissage : l’emploi recule, sauf chez l’entreprise formatrice Économie Matin",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "da5cb5894be9d2f3"
+ },
+ {
+  "titre": "CPF : des demandeurs d’emploi devront payer 150 € pour se former",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84SzNycEF3UWxBeW1hSFlZQXg3N2lqRHVwcDlkRC1LTTNWWGpxMUpNeUZmdkxoaDZIeURUMFk2SFJJSnNJZ2YzbGtKNktXSV92dElrMFNCMnNyLWtmS29kNXBxXzdqbWJBZUpTeWg4aXlRVkNpbjc4?oc=5",
+  "source": "CPFORMATION",
+  "date": "2026-12-23T19:38:16+00:00",
+  "extrait": "CPF : des demandeurs d’emploi devront payer 150 € pour se former CPFORMATION",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "c21d394ca042ffb1",
+  "autres_sources": []
+ },
+ {
+  "titre": "Budget 2027 adopté : les langues perdent leur protection CPF, la bataille se joue désormais sur l’arrêté",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Xd3FiSG80SjRTbVlHYU9CcFNpM2syZldkV3dPSFA2M2lIT2lXUHFpa3VUVUJVbG03Rk5mLWtQcWU4d0VWTksyTnpSX1ZmcjJpVElPQ1B0c1RHd1dTQUNLc3FCNUVYNkd4YUJMRDVzbw?oc=5",
+  "source": "CPFORMATION",
+  "date": "2026-12-23T18:35:04+00:00",
+  "extrait": "Budget 2027 adopté : les langues perdent leur protection CPF, la bataille se joue désormais sur l’arrêté CPFORMATION",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "3a5bf6073e342a90"
+ },
+ {
+  "titre": "CPF : après le vote du budget, des chômeurs devraient payer 150 € pour se former",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWEdhVW03ZWx2ZlhQNFA5LV9yQ05naVRVZ3FRblNoN1lBMTR1b3NXTUx6TFdUWU53Y0NEbnptTGJzN1ExVDlsNjh3ckNiTG1pUUZkaTAycjdPa0E0LTNDcXY4Vkg1UWxaSmJHalMwTVVTbGlER3lQU3RmLUxkblZVa01VNXhvM2tCSmU1cFV0aXBMNDRfTmRjQzBLOUhPZmZFbkljVEZlZw?oc=5",
+  "source": "Stéphane Larue News",
+  "date": "2026-12-23T15:40:42+00:00",
+  "extrait": "CPF : après le vote du budget, des chômeurs devraient payer 150 € pour se former Stéphane Larue News",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "4eed07fd036bfd0e",
+  "autres_sources": []
+ },
+ {
+  "titre": "Kaolack : Idrissa Samb détaille les contours du Programme de Reconnaissance et de Certification des Maîtres d’Apprentissage",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQXBnZi1KejlEeThVVTBLRTlYNlk3eUhfd05MVmdPTkdiSnM5SFFNQUJraERGYXJ1TXdOZzRfS18zeDZYTWwwQ25DN09OR1M4blF2VFpiNGFWUUZZak45T08wbEdOZks0VkIzeXpjYi1KWEJVc0o2NDdUWURRc0xtVnlrRHdOdlBCSFZnQXhiOGxwMEd4bVBNNmZqRU53T0lVZEVYXzBxa0JPSUdLVlBNM1hfUjlCQUVKYVZYZVhkUk14V3FDNERLSE8xbUhmWFR3Vlo2ZG1FNA?oc=5",
+  "source": "actusen",
+  "date": "2026-12-23T14:34:11+00:00",
+  "extrait": "Kaolack : Idrissa Samb détaille les contours du Programme de Reconnaissance et de Certification des Maîtres d’Apprentissage actusen",
+  "type_source": "presse",
+  "origine": "GNews · VAE OR \"validation des acquis\"",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "5a7634686592ad5e"
+ },
+ {
+  "titre": "Qualité, sécurisation, recentrage... Les propositions de la Cour des comptes pour l'apprentissage dans le supérieur",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS1Vsc0dlV2x1bnR2aHJfbHkwQkpUNG5DTU1FaXozT3hRdFRCMTBfSU8xeWlnUG5qNW5aYW5KYzNRamNxcGFOQlhISTFORU9SRjR3aGRYd2pJRWVoV05TczgwX20wVC0zaU5DM1kwNWtqekxwYmttQnR6T25vYkdOR2J4VkRSWUFhcGNJaWxOZklqVDhVbWNXZlM0MXU4S1doNXVnNi1naXBDTVc0RjF0MHpubTg1R0sxQ05FQkpudmhESzdaSmQ0OGRteGh4RHZydTRsalh1cDBlQTYxWTg1Qw?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-23T12:16:00+00:00",
+  "extrait": "Qualité, sécurisation, recentrage... Les propositions de la Cour des comptes pour l'apprentissage dans le supérieur AEF info",
+  "type_source": "presse",
+  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "7e802577a83be34b"
+ },
+ {
+  "titre": "Le commandement militaire provincial de Phu Tho met en place une milice permanente pour répondre aux besoins des missions locales.",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEZhYU42Rlh4UkNGSnVjLWc2VENxNnlQVnJ4ZHVJd2RBTXFXSmQ5WUJyZ1R1ZzVWWHlNenBnTWJyb2d1T0E1aG1fdHVZWUV6Y2VCQkM4aTJCQnh5dnFjYWJvSlJyUTVMdE8ta25IVWRpY2loaEFYQURrODFNRVpzaHNIUVVDSjdNOEQyUXRZZURBa3AtY0NqYWtsR0pfSFdzclZLbkMxaGFVY01MWEFuNnRBdlcwZzBTTE1lVlhR?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-23T09:57:59+00:00",
+  "extrait": "Le commandement militaire provincial de Phu Tho met en place une milice permanente pour répondre aux besoins des missions locales. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Missions locales"
+  ],
+  "termes": [
+   "missions locales"
+  ],
+  "score": 4,
+  "id": "46d1154e78f43731"
+ },
+ {
+  "titre": "La part des orientés parmi les bénéficiaires du RSA reste stable en 2025",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbFRKMUhKQUR3anBpS3J5SWZOXzQyRlp2U3JFS2t1bDFSYkRJWUdQMzNacnlFVHBQMWdNQkJzd2IzdE4tR0RXemItZmcyQmxDVHhYYnc4aXRucWp0T1BUQ3U2WjJqRlRRNzR0VHowYjJZYzRkZ0tKWllPUGZONmNOQWxfczgzdTJCWjloMFpWYUZnOVZUaXpoZXZicC1tSmFRY0IwWWIyZ2xJbVFYWkRiNzYwMm1fYUF1UWEzUmJRVFlkNFFzandZ?oc=5",
+  "source": "Aladom",
+  "date": "2026-12-23T09:08:42+00:00",
+  "extrait": "La part des orientés parmi les bénéficiaires du RSA reste stable en 2025 Aladom",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "RSA"
+  ],
+  "score": 4,
+  "id": "ad5d00f89d254d8a"
+ },
+ {
+  "titre": "Daten zu den Ölvorräten in Fujairah (VAE) für die Woche bis zum 21. Dezember",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xM053OW5nRWJRZERiamV2SEpYWnZwckwwN3c1YTFFSnBqYS1HM0tkTnFuTVpzclRPRXBOcFNZckFqSzBIVlF3TndzM3pOamplZDdyTVAtVjRyYkFhaEtHUDllal8tNU1raXh1bnR0dDN3ZDFZb0RB?oc=5",
+  "source": "TradingView",
+  "date": "2026-12-23T08:23:16+00:00",
+  "extrait": "Daten zu den Ölvorräten in Fujairah (VAE) für die Woche bis zum 21. Dezember TradingView",
+  "type_source": "presse",
+  "origine": "GNews · VAE OR \"validation des acquis\"",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "VAE"
+  ],
+  "termes": [
+   "VAE"
+  ],
+  "score": 4,
+  "id": "e4cf5dd428216128"
+ },
+ {
+  "titre": "École de la deuxième chance à Paris : deux rentrées en janvier dans l’énergie et le bâtiment",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT2NuclZPUXZRVHhPb2s0cEFsczNjcUFqWk5nelZsSU03bk1YRm5lbUY1UnpzNGFJQzNfTVluNS1UTUFUREZpYnF2d3h4MWtlV3VDTm1OVkNEZmt3cFZsbDYyZ0NMZXJFUmNYUFd6R0FyTUJ6R0ZRbzFfWjdMVHgyZXhkazkzUQ?oc=5",
+  "source": "Économie Matin",
+  "date": "2026-12-23T07:50:01+00:00",
+  "extrait": "École de la deuxième chance à Paris : deux rentrées en janvier dans l’énergie et le bâtiment Économie Matin",
+  "type_source": "presse",
+  "origine": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "E2C / EPIDE"
+  ],
+  "termes": [
+   "école de la deuxième chance"
+  ],
+  "score": 4,
+  "id": "d87979da9c37201e"
+ },
+ {
+  "titre": "France Travail : plus de monde à suivre, moins d’argent pour le faire",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNczdvb0FKek5mMi1oc2toX1BvOUQwa1V1Q1B4bEp5R2NhVFdJdVFuZ1dKTTRKYVBXSmoxMUhVeDVjZHBYZlRCaC1VbTZZMGZkNnVIY19SR3F2NEY4aVhLamhSb29PbkFpcVZOenBkdmN6Y2ZGRUJYMi16M3VJYUphdTY4Uzk5aWktdUNhZEhMODZ0aXBWQmp1eUx1OEQyc09CTEltbG5Cc21MQ2dEVkZVS2xpT0hEcXAz?oc=5",
+  "source": "Alternatives économiques",
+  "date": "2026-12-23T07:00:00+00:00",
+  "extrait": "France Travail : plus de monde à suivre, moins d’argent pour le faire Alternatives économiques",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "0f6c915426490c82"
+ },
+ {
+  "titre": "Étiquette : CPF -",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vUU1IVFdsczFJQWFMZEM1OW1zbFBDWkEwRTFLcEx2STNrc2RDNlhiX3JvTG5Db2xMeUhhdUwwamFXUjBZc1dZTzFvaUZNaFRsd0FNMjBockRlWXVJTmdGczZGcE5aZw?oc=5",
+  "source": "L'Echo du Mardi",
+  "date": "2026-12-23T01:00:13+00:00",
+  "extrait": "Étiquette : CPF - L'Echo du Mardi",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "da64301d2ee43ddf"
+ },
+ {
+  "titre": "Bac +5 : Manager en infrastructures et cybersécurité des systèmes d’information en alternance à Toulouse – Formation Haute-Garonne – Toulouse",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNM3hfeWVHd21EOEdDRDFNMm8wNDczejl0SmI4d1RzNkQteGVGQ2haTnlUSjRHU2xKRnFsNlp5NDhBRnZhenowMnVKS2VZTE1ORUFmbVV6RWotdUZULTUzZy0zWTBxdno4cUo0bFNaSjNyX3ZIQkNzX25nZ0Z5WDBBTk5TQ0NYcy1yZ0hCbmt0eDJPQW11QWhySGRWZy1qV2ROR1dWMXM3MjhlMlJUQVNsVHRIN2RDblJuazJnTy0yemk5WjhmYVctOVN4WVJCRGVuc1N4eWdzVHhMemFrUzBuSi1ZVl92YkdZajlyejNvejVzX3FCTUpTQkYwNGQxcFZhRWZyTDk2b2JvZm8?oc=5",
+  "source": "Béziers actualités",
+  "date": "2026-12-21T10:55:40+00:00",
+  "extrait": "Bac +5 : Manager en infrastructures et cybersécurité des systèmes d’information en alternance à Toulouse – Formation Haute-Garonne – Toulouse Béziers actualités",
+  "type_source": "presse",
+  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "alternance"
+  ],
+  "score": 4,
+  "id": "a92272cd6f77e4b3"
+ },
+ {
+  "titre": "Insertion par l'activité économique : ce qui change en 2027 pour les structures d'insertion",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNnUxUV9hS0ZYVC1fSkZma19Cd0hhTjJIaGpzaGtpZk9fRFowTUoyU3FvRER4RW1BNHg5UG9WOHlCdWRXQ3lWS2xCajdMYlVpeUtyZXJUUlAtVU9mNjVIZU8zVVdLSkpZbGxieW1mUmpLLS1TbFhteVBacWtVNXRWaHRsVmRySzBiSm1vQlNDajFiaGZaRGtwNHRVcEtiM2NzWDRZZ2xxZU5OaG9BZU03OWJfNE9FcXBmUnc?oc=5",
+  "source": "Ministère du Travail et des Solidarités",
+  "date": "2026-12-17T12:00:00+00:00",
+  "extrait": "Insertion par l'activité économique : ce qui change en 2027 pour les structures d'insertion Ministère du Travail et des Solidarités",
+  "type_source": "presse",
+  "origine": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "IAE"
+  ],
+  "termes": [
+   "insertion par l'activité économique"
+  ],
+  "score": 4,
+  "id": "0397e53a8764e6fc",
+  "autres_sources": []
+ },
+ {
+  "titre": "VAE assemblés en Europe : la Cour de justice de l’UE réexamine l’arrêt Prestige",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11VWhfWjlLTHRLckNEWGt5eWpaSXI2SGV1dElUZVpwelMyTmFXNGMycXN6YjYtcUxiajBybzd2b0RLLXlfN1R2X014cVd6cXM1T29nMExoUWFFeWZFbER3d21SQ01IZVl3OV9DY2p0N1ZHUGJfOEJSZw?oc=5",
+  "source": "https://www.velodisco.com/",
+  "date": "2026-12-16T13:48:00+00:00",
+  "extrait": "VAE assemblés en Europe : la Cour de justice de l’UE réexamine l’arrêt Prestige https://www.velodisco.com/",
+  "type_source": "presse",
+  "origine": "GNews · VAE OR \"validation des acquis\"",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "VAE"
+  ],
+  "termes": [
+   "VAE"
+  ],
+  "score": 4,
+  "id": "c20aa99fcd2ec955"
+ },
+ {
+  "titre": "Apprentissage : Actualité de la fonction publique territoriale et des collectivités locales",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdXBaS1pGRWtwZHdLRlk2RG96bTJnLV9sbzFZSXVCNXBYRFc2SW9ZQjhzclFPeHpuLWFSQUpnTGhyRWNXSTY5R3UwYk5JSnNRUlU1bVAtTkQyVTh2OVN1bEpvU1pNWDI0a2sxdDViN24tOUhOS2JBeWlnYVBiMGVlX291RVRPZkxDS0NLNkswekQ?oc=5",
+  "source": "La Gazette des Communes",
+  "date": "2026-12-11T08:00:00+00:00",
+  "extrait": "Apprentissage : Actualité de la fonction publique territoriale et des collectivités locales La Gazette des Communes",
+  "type_source": "medias_specialises",
+  "origine": "Site · lagazettedescommunes.com",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "081f42b8c965ab4e"
+ },
+ {
+  "titre": "France Travail, Cheops et Burger King signent un plan d'action pour renforcer les recrutements dans les territoires",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOVBhdGhicURBdm5uRG5lWjRqTk1TbDhxMW8zR3pzYktBT3ZiUzlSNk9HaGRNQ3h4TGRlUTd1bUs2WEw2eHlPNG51SGxjc2ZnZGdFUUR0cThuVWxiNS1qbkU4ck9GY2NyeDFTTmVRRTNxY21VS0xPZHV4U0d3cU5KaUJjQzI5MlpxVEs2UWxRWjJ0NGt1M3l3T3ZCQXNmbkI4QTVxak5ERkRwRzJubXZUZXZpVDJmUldGb1N6NXVjUU83V0d2aUg1cC1vU0NfUWxla2FHcm41bGNucUJmSG01T0QxYTM4UQ?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-10T08:00:00+00:00",
+  "extrait": "France Travail, Cheops et Burger King signent un plan d'action pour renforcer les recrutements dans les territoires AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "2eafe99f6b23a6e7"
+ },
+ {
+  "titre": "Chef de projet CFO/CFA (H/F)",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1c0N3QUd6Zmg2TlE5N3JDbmVUd2FweWo2S2hWNFE4V2VIQ29zd3dQMS1UVnBVak9WOU52UTNWU2lRdFpUN05QWFlYM2JMdUZrZnNFNXhEZ2lzREhWeS1hb3NNSUpsOFNacHpqemhsMzJxdw?oc=5",
+  "source": "Le Moniteur",
+  "date": "2026-12-10T08:00:00+00:00",
+  "extrait": "Chef de projet CFO/CFA (H/F) Le Moniteur",
+  "type_source": "medias_specialises",
+  "origine": "Site · lemoniteur.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "CFA"
+  ],
+  "score": 4,
+  "id": "c82069a6ff9cbd1b"
+ },
+ {
+  "titre": "La région Pays-de-la-Loire \"optimise\" les dispositifs de formation professionnelle, dans un budget 2027 contraint",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZzFZUU5jckx5eE9vakU0c2FZV3hRQlNuRDZYUWhxOXdYVTEtSENFdFJMdEVILXVMQjl3Qm44bmdDd1kxeGM2dUxENTZjdktqby1Hbk43ak8teFZCdHl6NkVkT0FDRVpHaTRhS05tQTI3QmJUZTdqVzM2NkxOWTBza2NzT2xBZW9CSVVfTTUzSm1DMXZLRGdIdnQ1aUxvYkVhYVVzLTZCcjBtd1RTVmNKc3FQeGlDVVdvNW5laWt4SVRueEJTb2w3RDEyNjc2TFVUNVpZNzFqQVRxcWtEZnNUa3NB?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-23T17:39:00+00:00",
+  "extrait": "La région Pays-de-la-Loire \"optimise\" les dispositifs de formation professionnelle, dans un budget 2027 contraint AEF info",
+  "type_source": "presse",
+  "origine": "GNews · France Compétences OR OPCO OR Qualiopi",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "4306c6e2bcba66d0",
+  "autres_sources": []
+ },
+ {
+  "titre": "Insertion professionnelle : ce que l’État va demander aux structures d’insertion en 2027",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOXhaUENtTXQtV21UREZvZ01NSW42aGsyYmtaUG9kQXB5WnhMV1pvQ2Z2TDBKdmRDTDZ1UVdqZm8tVmc1YTgyLWZ4N1VVd2VHOFR6QWZ4bnZraE93by1UUmVoczZTMjhaX05kY0NpVjJBeEpUaUNLeUdoMFB5VnZvZmZzTEFxTzVMUEhXbFM1T3o3bXhYMTVxZjYybVpPb3JNY1JZ?oc=5",
+  "source": "Social Mag",
+  "date": "2026-12-23T11:01:11+00:00",
+  "extrait": "Insertion professionnelle : ce que l’État va demander aux structures d’insertion en 2027 Social Mag",
+  "type_source": "presse",
+  "origine": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "insertion professionnelle"
+  ],
+  "score": 3,
+  "id": "a6d862c866393be5"
+ },
+ {
+  "titre": "Formation professionnelle : Les perspectives de renforcement du partenariat maroco-britannique au centre d'une rencontre à Marrakech",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRGV5cV90NTloS0hxRExxOEt2eWt6VzNVbkRqVGxNZVE5SnJUNUlleEVHMWpldzQ0MktnVlNuVFM2ajBwSWdPX2IwYXIxbF9jelN1eDU1WXdLTHVKbWlkVXZyZXBRMldNNjY5X2hTU1hwZkRtUGdiSlZKNGpEU0V6M0k3RUlnU2E2akY4d2MydW9xQm1mR3dfQm1VQlNEcE9kZnMtdXFqVnR4dVFocXU0azcxY0g0MU8wZ25SbXRJUUF3TXEtMFFVdmlwR3ROV3BLY2x5LWZfc3hnT2FKazlGcl9nRU40MmYwYUFRcGEzS0EyQ2VOZy1yRnRlXy12MHo0Y3VPZlFncmdFVU5V?oc=5",
+  "source": "MAP Express",
+  "date": "2026-12-16T17:58:13+00:00",
+  "extrait": "Formation professionnelle : Les perspectives de renforcement du partenariat maroco-britannique au centre d'une rencontre à Marrakech MAP Express",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "fc4a8198f886d30d"
+ },
+ {
+  "titre": "Formation professionnelle en Europe : la France est-elle vraiment mauvaise élève ?",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb01sVkczYklwNUxQRGZOaExjYWdpRWZVVWVmTUEzbFUzX0pkazl5UUtTbFZrTlg3ckltZzMyU2RYb0FEOEVaQkJIeEEwTzVBZlY4SVhNMzFmbGx3SnlRbTlkMnVtNldIUl92ZVZVUUM3S2VETEd4RXhMbXBuTEhva2Zn?oc=5",
+  "source": "CPFORMATION",
+  "date": "2026-12-10T08:00:00+00:00",
+  "extrait": "Formation professionnelle en Europe : la France est-elle vraiment mauvaise élève ? CPFORMATION",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "4e56ca6fb81efa37"
+ },
+ {
+  "titre": "RNCP43067 - BTSA - Agronomie et cultures durables",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qYlFQWl9UWjdYMVhzZ2pxNVAxZWxVTDF5MkdfdTdiOEllN0h3T3ZxbGdtMGFnVjJtdFpRcWc2SlRkR3ZZb3JwZlk4VWJieGpBZ2pfSEhnSWh2RkV5cF9DdGVDZw?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-24T03:45:18+00:00",
+  "extrait": "RNCP43067 - BTSA - Agronomie et cultures durables France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "59f66935b91b505f"
+ },
+ {
+  "titre": "Décision DG n° 2026-140 du 21 décembre 2026 (BO n° 2026-74)",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeDFvMzZpUzlrcUpicUhVZGtuVThSX0FFbkwzemY3RGJWWWllYnJma1ZMOFk5ZXFTYzlhTGRhbV8yXzhQMGRWazNDYVN1VW9FNnpvSTFNYUhwdUNDZzI3X1o3WVN3NDJoYkdmOFhVTXNkU2JSM1hNdHhQVjV5aWtDV1dWdDl4clhEd2h4TkNKNU5BWDJHVy1rb0tHS1F0U2xhZjlGdWpvMDFDVTJHZlh4VUc5cUo2R1FSaExKem1BMzN6ZGtFaWhrcGE2VTQ4M09qQzF3RVd6bDZCWmdCZTFoMnVSeXd3TV9zeXV4YWNySF9Rdw?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-21T08:00:00+00:00",
+  "extrait": "Décision DG n° 2026-140 du 21 décembre 2026 (BO n° 2026-74) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "c40dc2fa0c09d0aa"
+ },
+ {
+  "titre": "RNCP43180 - DEJEPS - spécialité « entraînement et perfectionnement sportif » mention « char à voile »",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iWG1FS24wa0dOR0JiQmRWTEhEeTJ5SkVWMThleTk2LWpxcy1kUXZSQkthTlVmUUQ1WUstSTBQV2dNdktob245NmI1N0NNQXhNSzUydnJRVmVmUldueWFHS1czaUM?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-21T08:00:00+00:00",
+  "extrait": "RNCP43180 - DEJEPS - spécialité « entraînement et perfectionnement sportif » mention « char à voile » France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "f9286bdbfeb6c35e"
+ },
+ {
+  "titre": "DÉLIBÉRATION DU CONSEIL D’ADMINISTRATION N°2026-12-42",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREFEcmxsbXFzTGZXSGJSdjZuTlVMY0RCSXRCT3JLdGxnSUFURGFwMDZERkkyMUw2RWV4eXgtQjhJYWg3ZjlYYUhERXBzUmVCc2dUNWxVVm1NbXM2VkpzRUhNckJnbmYzSnFVV0l6VDF0dkJRWjlMQjZYVjlDbFRJZ1ZhVTIzQ3AzZ2JDbm12dlVldjVKTHkxd0NORmhXVUlWSUNLd0xsQU01Z0dzZ1kxSnIxOVhYTVJWZWc?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "DÉLIBÉRATION DU CONSEIL D’ADMINISTRATION N°2026-12-42 France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "22c82adc499d9578"
+ },
+ {
+  "titre": "DÉLIBÉRATION DU CONSEIL D’ADMINISTRATION N°2026-12-43",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWXlBcEJCeUpNb29EUkswRi1LdU9PbWdNYlRlUWNBM3owRnlvVmU4UmxvSVR2TEd1MjlwSVEzemREZ1FyOUFhVzdhcnlsNjdxZVZabmhONF91QUJiUmJsVkxFN0s2Z3N5MF9rSTB0QWtVTXR6cS1JR3V1dFR0VTU5M2gyZnhac1JBb0dKWTR4U25ZY3J1YzJKa3R4eVJsVFVvNnBJSnB6QXFUc1ItdmlRd0x5a0xsTU5YYWRTX3VISTlSczljaUtsQ0RmUnZ5T2RBYV9QV0VzZWlxa1FHVDZoLVhibHI?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "DÉLIBÉRATION DU CONSEIL D’ADMINISTRATION N°2026-12-43 France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "f18fde1206d5721e"
+ },
+ {
+  "titre": "Décision Br n° 2026-36 DS DT du 10 décembre 2026 (BO n° 2026-71)",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUVphNDhOd2U2WDZyallsaWljelRmZEFvLWIyd0w5M01ESHYzQnlHdlJxejVrWElkVWcweDZsU3liREFFdXVtUDV6VmFDSnl0RGZiWGxpWjJybDRmWXNPTTZTV1dEOW1rRVQ3bEhTUlRHWWtMV0tKOHJsMW9IamNENnp4WkFVZzJDZkViY1gyaFhSbHpkcXk2WFg4c3BaN3FtWExBZTlaT0x4aG9OUTQ4NGlOdy1WX2ZFMUcxY0FIVjhiTUl1Mk9KTnFKV1puaHZ0WHNaVU5oVW1QeUVQYU1SdVlwb1ZBWnJfYjJxQUh3YmVSSEZtLW8zdw?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-10T08:00:00+00:00",
+  "extrait": "Décision Br n° 2026-36 DS DT du 10 décembre 2026 (BO n° 2026-71) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "684875ad44e5ba15"
+ },
+ {
+  "titre": "Décision Br n° 2026-34 DS PTF du 10 décembre 2026 (BO n° 2026-71)",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOblpQMnpzNmUwN3RmRG52ZkJHdVRCV0VSN3g2eXM0czNzdi1sSWFfRXVvSktueXZDY2hkTEV6QkVzZ2lfY2lBVTg0aDJVZ255MnBydzJjZGg5WEVsZVF5TXg1MlQ3dEZGd2NWZnpNLTZOZEluUFhKUVBkeWl1SS1zS3lnTUg2cHpDcVVKeHVtN3VDVllhdWRMbnpiVmVPemZHM2Exc3hpN3o5NTFmOXRDUXF5YWFidkhuT1UwcUZEM1dKOEc4SzBTYktweDZZZ3J1Z09KNXFHVzQ5Y05DNHY5WVl3bGN2MVdBOS1PVUZUZmxURWc2Z0c0aWVn?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-10T08:00:00+00:00",
+  "extrait": "Décision Br n° 2026-34 DS PTF du 10 décembre 2026 (BO n° 2026-71) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "622f584ed5cd514f"
+ },
+ {
+  "titre": "Décision Br n° 2026-33 DS Agences du 10 décembre 2026 (BO n° 2026-71)",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdkFOSFFwQ2VyWGpkS0JLekliMnB0azh3UjZPTExVRXVINFljYzJrZGNyV2lZVUQyeF9jR3Z6Z1Nnb2o1cGxKUWk0c3o3dGhxeUFRQjV0dG96Ni1LendkUGxlUEEtb0NOblhkdnZxLTZSQWxYVXppQl9QYkQxWUdySm9tVmhpZ3pKUnAtZEdGQ2pENmRrZ2x0aGRhV002TDNBclhvNGlaVGFoYnJpNW1MZkFXaXl5eFN5QzhEcVF4WlJMTnVEQnhDZFJlTS1hVFJ4Zk1tMnA5SktkUXdtdXBMeUxnc185S0dlMU84QnBnOXdPdkstU1ROOFdOWnlHaGM?oc=5",
+  "source": "Bulletin officiel de France Travail",
+  "date": "2026-12-10T08:00:00+00:00",
+  "extrait": "Décision Br n° 2026-33 DS Agences du 10 décembre 2026 (BO n° 2026-71) Bulletin officiel de France Travail",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "2ff8de07bd62039a"
+ },
+ {
   "titre": "L'inscription automatique des allocataires du RSA réduit la part des personnes indemnisées par France Travail (Dares)",
   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQUZibnBfR0djakRsYTJPOGEyVWFiNmRicGNJclByMjVtUjYtSWU3bk5QWkU2N2ZsTXBLUnFNVFhhU2xkOElPRk1WZ3d2ZEpFUDVNWTZfT2tYT01fdU5FLXdwYWs0SDVWak8tNW13ZzRGTzMyaEE5WFdNWUFIcU9VcE45cE1ONXRMVS1IX3BieU42a2pZQS1vT0duT2NWOWREUWp3UmJNbGpvbzVoT3hPMVZGZC00WVA5c3NSbHkyTjJxSUxKSGxTU1dZaGw5LXhTZ1RFNDRCSW9oek5jNlZ3OFlSaU5LZ1U?oc=5",
   "source": "AEF info",
