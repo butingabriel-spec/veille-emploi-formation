@@ -1,5 +1,389 @@
 [
  {
+  "titre": "La définition des formations prioritaires au titre du CPF et de l'apprentissage se poursuivra début 2027",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdWo5YVVGNlhlYV9ueGJSQjhDZkJEemNGbTVub0NQMnVUcnRka25semZpWWR6R1RIRDQzZ0F4aUtlU2stME94WnBRa0R3UWttVlV4bTU4dXFOMFo3aXhoaGc1RTBRSHdSUHpQcmYtMGZNeGdqQ3VvQmNTd0poa3RqbkJyTVJSXzdTR2VyQVQxSmdVSzF0TF9WMFRoUzFBcm8weTRac1JvRGhRSFNONGRHYi1oSFpYa1Vwc1l0NkpPa0FHNUZhT1FqdUdOcWd5ZktjLWMtTTV4TGM?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-24T12:00:00+00:00",
+  "extrait": "La définition des formations prioritaires au titre du CPF et de l'apprentissage se poursuivra début 2027 AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance",
+   "CPF"
+  ],
+  "termes": [
+   "CPF",
+   "apprentissage"
+  ],
+  "score": 8,
+  "id": "50d49eea64e3b420",
+  "autres_sources": []
+ },
+ {
+  "titre": "La Validation des Acquis de l’Expérience (VAE)",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRjFBdzItSXBZVlhzdmZZek1rSGRuX2syTVQwR0V2aHk3SlFDclZfMzVVSDY4cFJYMkUtVE5mbWlUQzFCcEp5ZGpxbGJ6TFM0eldHRXFDX2t6bjk3eUFoaGc0dEZiak0yTC1uVnM4WHlyTEFqdmRkM3JfcUxqYzF5azZMN2wtRkR1Mm83Ui1OaEZVbXZyZVBHMjRZTGRZUQ?oc=5",
+  "source": "La Rochelle Université",
+  "date": "2026-12-18T08:00:00+00:00",
+  "extrait": "La Validation des Acquis de l’Expérience (VAE) La Rochelle Université",
+  "type_source": "presse",
+  "origine": "GNews · VAE OR \"validation des acquis\"",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "VAE"
+  ],
+  "termes": [
+   "VAE",
+   "validation des acquis de l'expérience"
+  ],
+  "score": 8,
+  "id": "5359b6834074130d"
+ },
+ {
+  "titre": "Les jeunes les plus éloignés de l'emploi ne doivent pas être tenus à l'écart de l'apprentissage (HCSP)",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWDlnVi01ME9KSkFiRk9jYzUycG5ycUdsQnVtMDMtYjYzX1dNVnd4M1JxQ3ZxX0dZTV9kLWZ1QVlpMG56NDFqMkE2dFFSbW5yQ2gzTjRERFlZUWhjRUFYbUZjZ2E2YXNCbl85bjktRE1FVUFjMUd1YzY4eUUxanFUQ1hGQ2J6Zk1hMkFKOWZ4OTVhaURSVTlacXN4UC1PRnhlV1Jyc3dNYmRjOFRYeEcydmpVVmhSUjFfOWU4REdsZlIxemZKNTJadDlBSGgySndw?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-24T10:34:00+00:00",
+  "extrait": "Les jeunes les plus éloignés de l'emploi ne doivent pas être tenus à l'écart de l'apprentissage (HCSP) AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "eloignes",
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage",
+   "éloignés de l'emploi"
+  ],
+  "score": 7,
+  "id": "3607a6108aada694",
+  "autres_sources": []
+ },
+ {
+  "titre": "Un sénateur missionné par Sébastien Lecornu sur les finances départementales et l'efficacité des dépenses de RSA",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMFNObWIyelVIdUV2NUQwZmlEWlVGOGNpRUdsM3BzRDZyNEMtRDg1MUM2eURBZm16ZUNQSlZfaFFuaG5CNURnN0NHa2NrQmU4QUNiQkt5M2xWT2VDeFhDM0hnNzZuNFRNQkFMeHJwV2w2MlZ4T3FSVzVJUE1UbmtlZlNFeHl3VWIzMHZjeUlhZXBrSVlvR3dYc1VlR016OTBpcEcyNHFyWE9OQ243dTNBd0ZOb1E5c29Ra0xDSEQwQnVWUl91RzNxRjZWTFVaTUF1YV9tTGk5LTBsaDY4OExCeUxFOA?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-24T14:20:00+00:00",
+  "extrait": "Un sénateur missionné par Sébastien Lecornu sur les finances départementales et l'efficacité des dépenses de RSA AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "RSA"
+  ],
+  "score": 4,
+  "id": "b1faf71ef6abe956"
+ },
+ {
+  "titre": "Industrie : la région Auvergne-Rhône-Alpes et l'Opco 2i partenaires pour développer l'apprentissage et la formation des salariés",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kcFE1SEIwbEVzdEFrU3hBNEg5Q3lzU1lJRlB3Y3RJd3BOUVAtaGRweGdUOXp6U3FPTWZ6LVhNbHpvbEFHMmJZUlhRX3hDdw?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-24T11:33:00+00:00",
+  "extrait": "Industrie : la région Auvergne-Rhône-Alpes et l'Opco 2i partenaires pour développer l'apprentissage et la formation des salariés AEF info",
+  "type_source": "presse",
+  "origine": "GNews · France Compétences OR OPCO OR Qualiopi",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "e7fb7ef3e2cd1738",
+  "autres_sources": []
+ },
+ {
+  "titre": "Contrat d'engagement jeune : un dispositif efficace mais avec une offre rationnée (HCFEA)",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0k4UGpUbkFnMU9wcTY2ckRrY1hDMkhwekZ0LUo2d3h2UHNJU0JNbHN6cThCNUtoTXBDdWhESlZlbjUzSG1RQnpGSXpfaDZWRk9RSkxidThKaVh3N2hGb05LV2w1anRSOXgyUjVzOG9ja0o5NVA0SUlxbXRqcmxUbXp4TzJwSldnWUVmWnZHU2ZxeDljODQ3UktNbndhX285ZXBDdjZQcWRCNi1KdjVoTUw2V2xwbkZnZF9Ebm9VOA?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-24T10:19:00+00:00",
+  "extrait": "Contrat d'engagement jeune : un dispositif efficace mais avec une offre rationnée (HCFEA) AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "CEJ"
+  ],
+  "termes": [
+   "contrat d'engagement jeune"
+  ],
+  "score": 4,
+  "id": "57bc0690466863e8",
+  "autres_sources": []
+ },
+ {
+  "titre": "France Travail juge votre emploi fictif : 2 mois pour contester le trop-perçu",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUXVmdXRQaXJyLUNGSzloQUZDNnBfSF93WGhXUGxKaUkwSGRDcjE3WWtqa25MWkxnSmxnTE5JUXQ3d0UxQkEzQlVBc0RhV2o0dWpMOFJreWp6Y2tqTGpZd1JCLVJWVEFTdzQ5T0N6eWJCVExNeGN5dzBkeFZEblhHZEpyMHRYTHRGc1Z6T3NXVzhfY25QTW5WSEw3XzlxVFRNVF9TUQ?oc=5",
+  "source": "Stéphane Larue News",
+  "date": "2026-12-24T07:30:33+00:00",
+  "extrait": "France Travail juge votre emploi fictif : 2 mois pour contester le trop-perçu Stéphane Larue News",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "09418973139d5788"
+ },
+ {
+  "titre": "France Travail : 900 postes visés, les syndicats sonnent l’alarme",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcW04bGRMWTczSVhleGRjOGNZR3V5R2poRlNyTjZhWlo5WE1va0VxU3RzU2pOaGF0RFJ2UldQMDduS2w4NHl2VWVDMXl1enFZWVNzNDlQc1pjY3NIckhYbi13TkhfZ2JLb0ljdEtLNkdiX2ZVYU5URFVWOExjLWN5OFdSb3pmWTRNVTJVZE10OXJ1c2xsU045VQ?oc=5",
+  "source": "24matins",
+  "date": "2026-12-24T07:00:22+00:00",
+  "extrait": "France Travail : 900 postes visés, les syndicats sonnent l’alarme 24matins",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "33481ab01a992e93"
+ },
+ {
+  "titre": "Aide aux apprentis : le budget est voté, le décret manque, le barème expire le 31 décembre",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JR2M4WmNFUGxFcTQyNndYMGQ1RnB5aENqMkY1bzJvWVFoSGM4MEZBVG1CSFVLd2hHdGVZa2NmZUVrZXVtTWI4U2lpV3BLSkY2U3hHdFYzZDFFN3BXWk1wdzNHakRmNVNPWG5ZVFZHbzU?oc=5",
+  "source": "CPFORMATION",
+  "date": "2026-12-24T07:00:00+00:00",
+  "extrait": "Aide aux apprentis : le budget est voté, le décret manque, le barème expire le 31 décembre CPFORMATION",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentis"
+  ],
+  "score": 4,
+  "id": "bebe8606824f3c6d",
+  "autres_sources": []
+ },
+ {
+  "titre": "La ville d'Hô Chi Minh organise des formations sur la nouvelle réglementation relative au recrutement et à la gestion des travailleurs étrangers dans les établissements d'enseignement non publics.",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaHZsUk1TU0FVY0NycUJSdWlpZUVUblQ4ckpZaUVJd3ZfTkpNMnRzSnJZTVdWeHJBR3d1U25vd1hQYnQ5RHdoaUFPajJWQXkxQUgyMkxURFkxSW5pd0s3M0VqaXBfT2toRTczSGU3TGh4MW5Gbl9DT0c3ZXFGR3JqQlQ5UFhxYjM5T2s3SVJibkJuZWtscDVoTWhmQ0lYbG85U01Ea0d0WWtzUmZXSWZTeVgtTjY3LWUxVVp1OGhCRkJKODFqOUlkRQ?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-23T10:02:15+00:00",
+  "extrait": "La ville d'Hô Chi Minh organise des formations sur la nouvelle réglementation relative au recrutement et à la gestion des travailleurs étrangers dans les établissements d'enseignement non publics. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [
+   "Titres de séjour et métiers en tension"
+  ],
+  "termes": [
+   "travailleurs étrangers"
+  ],
+  "score": 4,
+  "id": "bd0f07aea6ba6e04"
+ },
+ {
+  "titre": "Contrat d’engagement jeune 2026 : jusqu’à 566,17 € par mois à 16-25 ans, mais ces 15 à 20 heures sont obligatoires",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS2htWkhDQlpMTjdGOFE2S2ZYS05BdHplOW1xSzN5V1hHTVZTTFVxNXdubzViWmVvUVFMLXBHRllDTGNpbGRZaDNKNXVzWHJVcnZOamtPSThOUlItUXJyc3RYdDY5SXJXVVhzLUVFaGFBWENIUHlfLVVyYVY5VlVuVXoxMkJPNVRnWlNJQVhFN1poLVNDaXFNMGRrV2lHSmNZWTdIaUQwRWhTRGJJX2stX1laTWtJNTdXZ3RVN1NIZWxGaFBFSXJQZm9ZdWh2d1pNVVVFOQ?oc=5",
+  "source": "The Union Star",
+  "date": "2026-12-23T08:00:00+00:00",
+  "extrait": "Contrat d’engagement jeune 2026 : jusqu’à 566,17 € par mois à 16-25 ans, mais ces 15 à 20 heures sont obligatoires The Union Star",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "CEJ"
+  ],
+  "termes": [
+   "contrat d'engagement jeune"
+  ],
+  "score": 4,
+  "id": "f0672192be77afd4"
+ },
+ {
+  "titre": "1,18 million de travailleurs étrangers : hausse de l'emploi chez les trentenaires et les jeunes",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fVWRuX3JpVmtXSVRxVmZLaXFhczdWYUJFRDdvLXFwR29nMjFhZVgtWUVXYmpPaHB6NUZfM1M5UGVfVjFRZW9jNkVVUm52azRRRmhQLWNvTi1EaHBtWjdacg?oc=5",
+  "source": "재경일보",
+  "date": "2026-12-21T03:55:22+00:00",
+  "extrait": "1,18 million de travailleurs étrangers : hausse de l'emploi chez les trentenaires et les jeunes 재경일보",
+  "type_source": "presse",
+  "origine": "GNews · intégration des étrangers emploi rapport OR étude",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [
+   "Titres de séjour et métiers en tension"
+  ],
+  "termes": [
+   "travailleurs étrangers"
+  ],
+  "score": 4,
+  "id": "a6a8ebdf5ec8ee7d"
+ },
+ {
+  "titre": "Compte Personnel de Formation : comment profiter de l'argent accumulé pendant votre carrière",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSkJBangyNnVEU3NPYVNuZThEUFFVb1ZmY2VYYWJNcEF3SlRST18wejUwX0tBQkZvTVNoRVQ0Nl9Lbk83OHBwOGw3dHYyWHo5VG0yZWh2bUp1a05pXzhSNDFKbjhtdmNGS1BkSXhXMTBNSTctQzQyUHZ2YnlFVnJwQmVHZDJFdkxoZU1veFVUSXNIZEc0MS0zYm45NkxsZEh2SEVlQzVwd1NwMGQwN2dPcnJfcDFTbk9BdWVadzREa01yVk00YnBTMGZNa2N5OUhTOVZteGlvRUUtTVNING5jeDVWcF9pZEJjakVjb29jZE5hOHBFZ0ZMQTBn?oc=5",
+  "source": "ici.fr",
+  "date": "2026-12-19T08:52:00+00:00",
+  "extrait": "Compte Personnel de Formation : comment profiter de l'argent accumulé pendant votre carrière ici.fr",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "compte personnel de formation"
+  ],
+  "score": 4,
+  "id": "5000f7aa853f2a6e"
+ },
+ {
+  "titre": "Présidentielle 2027 : les pistes des candidats sur les compétences, l’apprentissage et l’école",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ2NnVGp4RW1JZEdIVVJPaFdxa24tbXVZZ05DZFNlTS0xZXl2VXktVkVJSVFfbldGLTlNWGdUSk8xeERyR2F0bGs1SDZXZW9XVUJDZmI3dHVDNWw3aUZLcXBXTXI1Z3FONnl2M0RSZ0phYXZRZFQwN0NTNHQtZjI3ZXFOQ1kwYUNVRnhjRzZDODh5MjVIeVV0cE5zcXUzcVRKUmRVZTE4VGp3SUpDa016d3JWbWZGSTItVkFqTkJXUm0?oc=5",
+  "source": "News Tank Education",
+  "date": "2026-12-11T12:46:58+00:00",
+  "extrait": "Présidentielle 2027 : les pistes des candidats sur les compétences, l’apprentissage et l’école News Tank Education",
+  "type_source": "presse",
+  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "ee4af80f62bb46aa"
+ },
+ {
+  "titre": "Résoudre la crise des 2,9 millions de NEET: quelle alliance entre entreprises et société civile?",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHVaOE1ISldGc3ExcGJJMkVQelJqdFhhVjVPX0kyUnd0TU5hQi1hV2w5SXpoLWh4RDVwY0tja0FZVjhyLUdwUFhPQkN0Z2p0SGxMZzdrREhISWRIMjVNOEQzRE44aFE0SWRFbFdWbDRMU0xxVHJQSmp0V2RVdHgzVWtwVmU2aUtEUHMxclJiWXR0T3VWZ1VXX2c0bm5jaER3eUhWVk45UmR3R2VGUGZ0WE50OTgwTGptVVQ4?oc=5",
+  "source": "L'Economiste",
+  "date": "2026-12-24T21:33:58+00:00",
+  "extrait": "Résoudre la crise des 2,9 millions de NEET: quelle alliance entre entreprises et société civile? L'Economiste",
+  "type_source": "presse",
+  "origine": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "NEET"
+  ],
+  "score": 3,
+  "id": "86d047387e171804"
+ },
+ {
+  "titre": "Mwene-ditu : cap sur la qualité dans la formation professionnelle - Rtnc",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSOWZwMHZTZFBfRkx5aHBoY1NLUnk3X3N1cTV3V2JaTnhKdzhleFgzSlNvdm1zTmxwZDNZ?oc=5",
+  "source": "Howl.link",
+  "date": "2026-12-24T11:36:25+00:00",
+  "extrait": "Mwene-ditu : cap sur la qualité dans la formation professionnelle - Rtnc Howl.link",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "e8f09e5a838fa569"
+ },
+ {
+  "titre": "La ville d'Hô Chi Minh-Ville accorde jusqu'à 4,5 millions de VND d'aide à la formation professionnelle pour les personnes partant travailler à l'étranger.",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORUwzcGZhNDhOVWhUZFZaTXNaZnhZUGJVMHJuN0xQejVieXpMVmNhQ2lmYjJlWUR4cVFoMmZtVXFGZFI4REx1V3JYTFlaV1BnZWNsNzNzS1FoMVlUMjQyUXlIcVBVM3NZOEpNc0VLTDNZVW1USy1rWW5WdmI0d1NsRktuRW51Y0VxQmIxeFVFNlpJd0lna0FQNzVHWFVpMHRQT19KZzdqVTQ2Mng3N3c?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-24T11:16:33+00:00",
+  "extrait": "La ville d'Hô Chi Minh-Ville accorde jusqu'à 4,5 millions de VND d'aide à la formation professionnelle pour les personnes partant travailler à l'étranger. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "72b09878c3b929e3"
+ },
+ {
+  "titre": "DÉLIBÉRATION DU CONSEIL D’ADMINISTRATION N°2026-12-44",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNEQtdmdXTHI5eXdiN2IzV2UwVzdXelJqWWJtaFFtWXBRM0RNd0NlQXdiMkFFZG4yb1lrZU8xRDJaS0JHSGhhejJ4S0xKRHg5T3p1R2l5d1NxemtlZVFHSlJKb3k2ZU40MUZnS3I1QWFyOXFtZWdNc2xVRk9icndZOGVGWnd1cFNQUXFqT1hWSUJ0M2tWVUVzc3N6bURmTTdhXzB2U08zeXZkM1VFdDZ4SnZFVzhYTzA4ZWo2LThwbFNxZw?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "DÉLIBÉRATION DU CONSEIL D’ADMINISTRATION N°2026-12-44 France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "2480e0bdf24f9ce0"
+ },
+ {
+  "titre": "Modèle de délibération du Conseil d’administration",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjN2dzM4N3gxNVBLQ0VLTi01T01qNkp3OXQ2VHdtbWtyeTRpMFFJOFNyaVotMFUyUF8xWDZnN2l2aWIzTDVDNG02QUE1LUttSGRqbTF4WVVhYzVnYzg3Y2hKLUdSZXA0VFU3NFdVMGhWREpoSHNaWmlOSl9qY0lMX1RJWWZObGxZREszQ0N5VlNoUFlQZ1U4OGE3eTY4d3h4VjlacXpoTWJCNDFhS1Fv?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Modèle de délibération du Conseil d’administration France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "96e166fe079b70ad"
+ },
+ {
   "titre": "RSA : faut-il encore s’actualiser chaque mois auprès de France Travail ?",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHU1cGtrR293MTk1TFEyZkdtSGFBWE5tTnh2RkhSQ19Ud19tVUJzWXNlTjRyRXgtOVlUaGFrZ0ppWDhXcGc3dm02bk54aWI5eHVyWjlyVUR0VkpUQ2d1N0lmaTJwLVZDVXJlbkdCY3RCb3hvSjJwTmM3bmtyRWtIeDViWmdMUVdBZVJqMGQ0bjlHNzA?oc=5",
   "source": "Social Mag",

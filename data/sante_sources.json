@@ -6,47 +6,47 @@
  },
  {
   "source": "GNews · France Compétences OR OPCO OR Qualiopi",
-  "articles": 64,
+  "articles": 68,
   "erreur": null
  },
  {
   "source": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
-  "articles": 67,
+  "articles": 66,
   "erreur": null
  },
  {
   "source": "GNews · apprentissage alternance aide OR réforme OR décret",
-  "articles": 59,
+  "articles": 55,
   "erreur": null
  },
  {
   "source": "GNews · VAE OR \"validation des acquis\"",
-  "articles": 49,
+  "articles": 46,
   "erreur": null
  },
  {
   "source": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "articles": 52,
+  "articles": 51,
   "erreur": null
  },
  {
   "source": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
-  "articles": 25,
+  "articles": 21,
   "erreur": null
  },
  {
   "source": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
-  "articles": 25,
-  "erreur": null
- },
- {
-  "source": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
   "articles": 24,
   "erreur": null
  },
  {
+  "source": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
+  "articles": 18,
+  "erreur": null
+ },
+ {
   "source": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
@@ -56,12 +56,12 @@
  },
  {
   "source": "GNews · primo-arrivants OR \"formation linguistique\" OR \"contrat d'intégration républicaine\"",
-  "articles": 10,
+  "articles": 9,
   "erreur": null
  },
  {
   "source": "GNews · réfugiés emploi insertion professionnelle",
-  "articles": 5,
+  "articles": 4,
   "erreur": null
  },
  {
@@ -71,7 +71,7 @@
  },
  {
   "source": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
-  "articles": 48,
+  "articles": 51,
   "erreur": null
  },
  {
@@ -86,42 +86,42 @@
  },
  {
   "source": "GNews · intégration des étrangers emploi rapport OR étude",
-  "articles": 4,
+  "articles": 5,
   "erreur": null
  },
  {
   "source": "GNews · \"métiers en tension\" formation OR recrutement",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
   "source": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
   "source": "Site · travail-emploi.gouv.fr",
-  "articles": 26,
+  "articles": 19,
   "erreur": null
  },
  {
   "source": "Site · dares.travail-emploi.gouv.fr",
-  "articles": 14,
+  "articles": 11,
   "erreur": null
  },
  {
   "source": "Site · francetravail.org",
-  "articles": 82,
+  "articles": 57,
   "erreur": null
  },
  {
   "source": "Site · francecompetences.fr",
-  "articles": 65,
+  "articles": 64,
   "erreur": null
  },
  {
   "source": "Site · info.gouv.fr",
-  "articles": 34,
+  "articles": 37,
   "erreur": null
  },
  {
@@ -136,7 +136,7 @@
  },
  {
   "source": "Site · ccomptes.fr",
-  "articles": 56,
+  "articles": 47,
   "erreur": null
  },
  {
@@ -146,7 +146,7 @@
  },
  {
   "source": "Site · strategie-plan.gouv.fr",
-  "articles": 23,
+  "articles": 21,
   "erreur": null
  },
  {
@@ -156,27 +156,27 @@
  },
  {
   "source": "Site · lecese.fr",
-  "articles": 50,
+  "articles": 24,
   "erreur": null
  },
  {
   "source": "Site · tnova.fr",
-  "articles": 3,
+  "articles": 2,
   "erreur": null
  },
  {
   "source": "Site · jean-jaures.org",
-  "articles": 51,
+  "articles": 47,
   "erreur": null
  },
  {
   "source": "Site · institutmontaigne.org",
-  "articles": 15,
+  "articles": 10,
   "erreur": null
  },
  {
   "source": "Site · ipp.eu",
-  "articles": 3,
+  "articles": 2,
   "erreur": null
  },
  {
@@ -201,12 +201,12 @@
  },
  {
   "source": "Site · focusrh.com",
-  "articles": 8,
+  "articles": 9,
   "erreur": null
  },
  {
   "source": "Site · ash.tm.fr",
-  "articles": 37,
+  "articles": 35,
   "erreur": null
  },
  {
@@ -216,63 +216,63 @@
  },
  {
   "source": "International · \"vocational training\" policy OECD OR ILO OR Cedefop",
-  "articles": 6,
+  "articles": 7,
   "erreur": null
  },
  {
   "source": "International · \"active labour market\" policy evaluation",
-  "articles": 4,
+  "articles": 3,
   "erreur": null
  },
  {
   "source": "International · migrants \"labour market integration\"",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
   "source": "International · \"skills\" \"green transition\" workforce OECD",
-  "articles": 2,
+  "articles": 1,
   "erreur": null
  },
  {
   "source": "HAL · formation professionnelle",
-  "articles": 6,
-  "erreur": null
+  "articles": 0,
+  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22formation+professionnelle%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=producedDate_tdate+desc&ro"
  },
  {
   "source": "HAL · insertion professionnelle",
-  "articles": 1,
-  "erreur": null
+  "articles": 0,
+  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22insertion+professionnelle%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=producedDate_tdate+desc&ro"
  },
  {
   "source": "HAL · politiques de l'emploi",
   "articles": 0,
-  "erreur": null
+  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22politiques+de+l%27emploi%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=producedDate_tdate+desc&row"
  },
  {
   "source": "HAL · compte personnel de formation",
   "articles": 0,
-  "erreur": null
+  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22compte+personnel+de+formation%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=producedDate_tdate+des"
  },
  {
   "source": "HAL · insertion par l'activité économique",
-  "articles": 1,
-  "erreur": null
+  "articles": 0,
+  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22insertion+par+l%27activit%C3%A9+%C3%A9conomique%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=prod"
  },
  {
   "source": "HAL · intégration des réfugiés emploi",
   "articles": 0,
-  "erreur": null
+  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22int%C3%A9gration+des+r%C3%A9fugi%C3%A9s+emploi%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=produ"
  },
  {
   "source": "OpenAlex · formation professionnelle",
-  "articles": 15,
-  "erreur": null
+  "articles": 0,
+  "erreur": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=formation+professionnelle&filter=from_publication_date%3A2026-11-25%2Clanguage%3Afr&sort=publication_date%3Adesc&per-page=15&mailto="
  },
  {
   "source": "OpenAlex · insertion professionnelle",
-  "articles": 15,
-  "erreur": null
+  "articles": 0,
+  "erreur": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=insertion+professionnelle&filter=from_publication_date%3A2026-11-25%2Clanguage%3Afr&sort=publication_date%3Adesc&per-page=15&mailto="
  },
  {
   "source": "OpenAlex · politiques de l'emploi",
@@ -291,8 +291,8 @@
  },
  {
   "source": "OpenAlex · intégration des réfugiés emploi",
-  "articles": 13,
-  "erreur": null
+  "articles": 0,
+  "erreur": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=int%C3%A9gration+des+r%C3%A9fugi%C3%A9s+emploi&filter=from_publication_date%3A2026-11-25%2Clanguage%3Afr&sort=publication_date%3Adesc&per-page=15&mailto="
  },
  {
   "source": "Légifrance (JO) · non configuré",
