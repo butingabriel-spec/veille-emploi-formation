@@ -1,5 +1,299 @@
 [
  {
+  "titre": "L’enseignement/apprentissage du français langue seconde au niveau universitaire au Canada : le cas de l’Université de Toronto",
+  "url": "https://doi.org/10.34616/ajmp.2026.31.1",
+  "source": "Uniwersytet Wrocławski",
+  "date": "2026-12-23T00:00:00+00:00",
+  "extrait": "",
+  "type_source": "academique",
+  "origine": "OpenAlex · insertion professionnelle",
+  "themes": [
+   "etrangers",
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance",
+   "Formation linguistique / FLE"
+  ],
+  "termes": [
+   "apprentissage",
+   "apprentissage du français"
+  ],
+  "score": 8,
+  "id": "8accde379cf67575"
+ },
+ {
+  "titre": "Haute-Vienne : les apprentis du BTP CFA 87 qualifiés pour le championnat de France de foot à 7",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWW9zeHNGZVZHSEJ1bkhtXzdyYWdkX0RZb2txVWpDZmFlR0NEbXpzZkU0RDFJRzQyWk8xWC1JemlWRHFfLW1pV09EcVVtZmMwc1BYWFJ0OTctS2daMUU1aXhOaW5hOXczNHJ2Q3Z1cjVGLUFRcFFyMlA5cktvZFlvc2w1Um1HZGFCTzhzalpENTNxOG5aYnYwU0VKMDZjTlFlTl9vM2I2bGVsdVF1ak1KazJLSVpQc2VkWl9KaDJMYkNzVXlmc01NZ0REVjhrOWRVUkpxQzZPejM3Q3U4S0U1NDVHbw?oc=5",
+  "source": "Le Populaire du Centre",
+  "date": "2026-12-18T11:55:00+00:00",
+  "extrait": "Haute-Vienne : les apprentis du BTP CFA 87 qualifiés pour le championnat de France de foot à 7 Le Populaire du Centre",
+  "type_source": "presse",
+  "origine": "GNews · France Compétences OR OPCO OR Qualiopi",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "CFA",
+   "apprentis"
+  ],
+  "score": 8,
+  "id": "43ab35d1d64f395a"
+ },
+ {
+  "titre": "Directeur de projet CFO/CFA - grands projets H/F",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLUtPQnA4TFlfWXZmMUJvcXNiVTIwMTlNdzd3dmFCbWN5N1ZsSERQeTR4WUdmRWRXd0p0LU1xTzk3RDVaMkVLVEk0bFgxZzZHVTBJemd4STB3WXlDVkkyX3Zwc2pQdGZGX2J2S290aHhWNEVmanUtVDZvdHN1QVp6N2ZrQ2RNQWpWc2V5ZA?oc=5",
+  "source": "Le Moniteur",
+  "date": "2026-12-25T09:41:21+00:00",
+  "extrait": "Directeur de projet CFO/CFA - grands projets H/F Le Moniteur",
+  "type_source": "medias_specialises",
+  "origine": "Site · lemoniteur.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "CFA"
+  ],
+  "score": 4,
+  "id": "b5d246a27bb5506b"
+ },
+ {
+  "titre": "Moins d’agents, plus de chômeurs, les syndicats de France Travail alertent",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHdSR18wbWV0Ym9KTVZoSEVqVTMxVzY1TlNmUzdYWllnNUZRU3JCQ2VIVjhPX0hDSlhOWUhEdDE5VWQ0QlQ1YmpxVTVreV9LSXlPZ3NEZ2ZBMVI1ajNzTlZCRU1mN1BhTEYxNmh6UXRSdWtNSXVhYW95bVpoaVU0bE9rTzc0TVVCX3VrSUhpQ2FCOXhsUFl0RVE2VkVDU1pzMWxLOE1LUWhsUzE2MGg4Zjg0Uzh2dnBjbWVvRjZMMA?oc=5",
+  "source": "20 Minutes",
+  "date": "2026-12-21T16:33:00+00:00",
+  "extrait": "Moins d’agents, plus de chômeurs, les syndicats de France Travail alertent 20 Minutes",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "fe42a4f8bf9aabe8"
+ },
+ {
+  "titre": "Les travailleurs de Dien Bien reçoivent une bonne nouvelle du système de permis de travail (EPS) de la Corée du Sud pour les travailleurs étrangers.",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUXpEMlphUEhCVHpLLXVMSkVxQ2YxNzN5NkZxYjctWHB5ZlVKZUkyUkxtRHlCUGwzZXhLSlhCYU1UQmlWNlItVl9IZDF2UGk2Y18wZWhFWlR3RDR0a3RBWGV2QUZVT0ZvQUNJSl82RUJqLVpvWERidzctRUg3NTVmSXktLUFMSzFvUmhBdmNSeXJlbXZnR0xDSnJlQ0pvLVU5VXlBaGdoSzFnaVUwYjd2dnhmQno3UU9NM3NwS0NBWXAtS3JHaXNJOHlGSQ?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-21T08:00:00+00:00",
+  "extrait": "Les travailleurs de Dien Bien reçoivent une bonne nouvelle du système de permis de travail (EPS) de la Corée du Sud pour les travailleurs étrangers. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [
+   "Titres de séjour et métiers en tension"
+  ],
+  "termes": [
+   "travailleurs étrangers"
+  ],
+  "score": 4,
+  "id": "08e1e4a5ed777c83"
+ },
+ {
+  "titre": "Thibaut Guilluy reconduit à la tête de France Travail malgré les contestations internes",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObTQ0MzF3SmJFWFM1NzdHaFVnTEcwclJ0MzM0eUdMbjZNR2RLY0RhYmZzV1Q5SjdpMk5sZ0p5YXRVbzRkdUJQYUdtbnhPV1daYUpKYktuZnFaTUtIcWNqYzV3c2RHT0JueFo3WTZWWlhiUGtHMjlmWUNWeVdudjQyUXpzV2tnM3F1OHdUYUliZ3N2bUxNeTg4YmUteU0yRXlPWk1INXQ3RXk2SXpoQkRVWVdjRWdhQUx0cXdHUFhRY24xMUxzWEFMR2tZbVliOER5T0x6d1pjMU80TkhFQmpDWEp0VC1ZbTlaZWxaTGdpaGM?oc=5",
+  "source": "Le Monde.fr",
+  "date": "2026-12-16T08:00:00+00:00",
+  "extrait": "Thibaut Guilluy reconduit à la tête de France Travail malgré les contestations internes Le Monde.fr",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "f495d458a552117c"
+ },
+ {
+  "titre": "« Ça m’apprend à me lever tôt » : pour se réinsérer, ces personnes éloignées de l’emploi apprennent le maraîchage près de Falaise",
+  "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOcmNiYnYtUWdXQ0M5NGRkUHExeDA4Y2FSX0IzUjJxZnJLczhpaW0xaDNBaW5hcVFCY21wWXRxNnNVLUU2SDZORkRlZktrRzBTcVhoWG5kZ2kxUUFiRDJEQy1kTmt1b01oczdZZTZweUhwTmlrZDFEQi01cVZuY2JxSzB5SkRucmwyRnlueXVmeXctTTFmMGRmYTR1YnlpbEFoS042SC1EMnZVbktIVGZFWFdSUXg1Sm1GdW41TENIZWlXZjRrblAydV85N1JNa05scmFWbE9hbUlIMzdQMVdDM0ZtYk0zTlhDeWd3d2l4WDZHcTJoTkFEMkphTmc4dFprX01xLXFCQ3p6bFd3Vi1VVXBaZ2dRQ25WbW9EeGVCZDBjTmdNWDVaaQ?oc=5",
+  "source": "Ouest-France",
+  "date": "2026-12-25T13:07:01+00:00",
+  "extrait": "« Ça m’apprend à me lever tôt » : pour se réinsérer, ces personnes éloignées de l’emploi apprennent le maraîchage près de Falaise Ouest-France",
+  "type_source": "presse",
+  "origine": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "éloignées de l'emploi"
+  ],
+  "score": 3,
+  "id": "b6ab0d04456d1f9f",
+  "autres_sources": []
+ },
+ {
+  "titre": "Malgré une baisse des aides, les bénévoles d’Alec 36 à La Châtre restent mobilisés contre l’illettrisme",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdHdITXZVaEFxbXNFRlhFcm1FZ2lUNWEtVGpscm1vZGRtemw2V1NYWFRkdDlNemhNYkx3bHhSUFQ0V0JTMmgzajYzdmFaRXlqTUtGZTVXMnZkeDE5TG1od05BTW41WkRRaWNzcW1hUXNFWlRrYTNXMjd6VU83VWx0OHN4RFJNTEJPZXd4dE1fcHA3R1NZZXl0a0tNZGJkRmItbUxXOEhPSGxOMjNjTUxDSV9pNVluV0FUWEY1T3VjN0lyRUJIT21Ea3pZcDhLNkw4RFhGRlFPUkdhUFdnWGxvaTV2T01abFlQbm5EbTZDVE0?oc=5",
+  "source": "lanouvellerepublique.fr",
+  "date": "2026-12-25T09:00:00+00:00",
+  "extrait": "Malgré une baisse des aides, les bénévoles d’Alec 36 à La Châtre restent mobilisés contre l’illettrisme lanouvellerepublique.fr",
+  "type_source": "presse",
+  "origine": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "illettrisme"
+  ],
+  "score": 3,
+  "id": "5001135d2691c1fe"
+ },
+ {
+  "titre": "Améliorer la qualité de la formation professionnelle dans les zones rurales et les lycées professionnels.",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2lONUg3Z0pfWVdkc3dralZ2RGtmMjZDQWRQd1BHRGY1Mk9wZUhENEJuemlpNzE5VE04d3RmUGNabHJndmhQUGdmYVVmQXhzbm10SFdFRWRyTTFwVWxxT29PUk9XQjVuZnNmSDM3alh3a0lsSlcwekQ2ZndNSGtqNVNFRS1LdnhERlE?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-25T04:21:08+00:00",
+  "extrait": "Améliorer la qualité de la formation professionnelle dans les zones rurales et les lycées professionnels. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "2a9badf858ed54c0"
+ },
+ {
+  "titre": "Vinh Long innove en matière de formation professionnelle pour les travailleurs ruraux, en mettant en œuvre de manière proactive des programmes d'enseignement professionnel secondaire.",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGgzWmszcThXdGphNzdVOUpYMjhkeUsteG5MZk9henlDUXJVamppS0FXLWFUNTcyZEozbDJ1MHAxQ2gtS1BESHlWbUo5YUdyQWxyZFRxMXBEMDFZTUx1Q3dSaDA3U1ZKQ044dnkwZFlZWnFydXpJdTI3LUlzV1pBWlpUSjZPQ0YwVXNPX2VNM1RYVGtSamhVMURVdk1tdTZTa05oQWZQRDFqQWNPOEJtcHp0aXc?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-25T03:39:19+00:00",
+  "extrait": "Vinh Long innove en matière de formation professionnelle pour les travailleurs ruraux, en mettant en œuvre de manière proactive des programmes d'enseignement professionnel secondaire. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "a3f876fc3b2621cf"
+ },
+ {
+  "titre": "Les élus de PMA inquiets pour l’avenir de la formation professionnelle",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWG1yMDhIRmVDMF9JODY3VGlZUlpFU0UtY2ZMeURUMm5taFlqWHFkT3NaNEstTG9IWEZ2ZGEtcmo0SU9yVk1EY1E3RmtrZHNnMkVfZXJWdEFIV2lBc29vQ0k4djYzd09rMkR1dXA0SmFuRmVqM1c4TVg4RjhxYWxSUjkzR1FUUDdCaFN1TjZPZjFMQVNHVDY4WmZEcHV4Um11LWVv?oc=5",
+  "source": "Le Trois",
+  "date": "2026-12-19T16:57:27+00:00",
+  "extrait": "Les élus de PMA inquiets pour l’avenir de la formation professionnelle Le Trois",
+  "type_source": "presse",
+  "origine": "GNews · France Compétences OR OPCO OR Qualiopi",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "ee34bee34ba71bfa"
+ },
+ {
+  "titre": "« Ma Résilience » : un atelier de promotion de la résilience pour les étudiants",
+  "url": "https://doi.org/10.56746/exercer.2027.229.37",
+  "source": "EXERCER",
+  "date": "2026-12-26T05:50:40+00:00",
+  "extrait": "Introduction : Promouvoir la santé mentale des étudiants en médecine constitue un enjeu clé de leur formation. Développer leur résilience est considéré comme un facteur protecteur contre le syndrome d’épuisement professionnel et constitue un objet d’apprentissage. Planification : ‘Ma Résilience’, atelier destiné aux étudiants en Diplôme d’Études Spécialisées de Médecine Générale, a été construit à partir de l’atelier \" Everyday Resilience \" développé par la Docteure Gheihman. Il repose sur deux outils pratiques « Déconstruire le “ Facile ” » et « Ma Résilience ». Implantation : Trois sessions indépendantes ont été organisées en présentiel. Elles ont été proposées aux étudiants en Diplôme d’Études Spécialisées de Médecine Générale à Lyon, lors de journées d’enseignement du Collège Universitaire de Médecine Générale. Evaluation : L’atelier a été jugé comme utile et pertinent par les participants (n = 8). Les temps d’échange et le partage d’expérience entre participants ont été particulièrement appréciés. Discussion : La faible participation constitue la limite principale de ce travail exploratoire. Les contraintes organisationnelles et les préférences pédagogiques ne suffisent pas à ",
+  "type_source": "academique",
+  "origine": "OpenAlex · formation professionnelle",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 2,
+  "id": "a2cf6d5d83d40abf"
+ },
+ {
+  "titre": "Enseignants bénévoles au Burundi : compétences professionnelles, besoins de formation et enjeux de professionnalisation",
+  "url": "https://doi.org/10.55595/lakisa.v6i12.455",
+  "source": "LAKISA, Revue des Sciences de l’Éducation",
+  "date": "2026-12-23T00:00:00+00:00",
+  "extrait": "Face à la pénurie d’enseignants qualifiés, le système éducatif burundais recourt à des enseignants bénévoles afin d’assurer la continuité de l’offre éducative dans les écoles fondamentales. Toutefois, les compétences professionnelles de cette catégorie d’enseignants, leurs besoins de formation et leurs conditions d’exercice restent insuffisamment documentés dans le contexte burundais. Ainsi donc, cette étude vise à documenter ces dimensions afin de dégager des pistes de réflexion sur leur professionnalisation. Elle s’appuie sur une approche mixte à visée descriptive et exploratoire. Les données ont été recueillies auprès de 150 enseignants bénévoles issus de dix communes du Burundi au moyen d’un questionnaire de 29 items. Les résultats montrent que les enseignants enquêtés déclarent maîtriser certaines compétences de base, notamment la planification des leçons, la définition des objectifs d’apprentissage et l’évaluation des acquis. Toutefois, des difficultés sont déclarées en matière de différenciation pédagogique, de gestion des classes nombreuses, de prise en compte des élèves en difficulté ou en situation de handicap et de mise en œuvre de l’approche par compétences. Les princip",
+  "type_source": "academique",
+  "origine": "OpenAlex · insertion professionnelle",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 2,
+  "id": "366ac42822467a21",
+  "autres_sources": []
+ },
+ {
+  "titre": "RS6460 - Test de connaissance du français dit tout public (TCF TP)",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wZHNLRWdVamROMmNVUmRNNlVYVHJtQ040OWQ0UGRrOGZfSHNmWm91ekhzMHlVeV9lbzR1d1dNWHFQSl82QVV5QVhZcXlMNmNZVFhCaC1MdlJKMHVSVnU5bw?oc=5",
+  "source": "France compétences",
+  "date": "2026-12-21T08:00:00+00:00",
+  "extrait": "RS6460 - Test de connaissance du français dit tout public (TCF TP) France compétences",
+  "type_source": "institutionnel",
+  "origine": "Site · francecompetences.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "France Compétences"
+  ],
+  "termes": [
+   "France Compétences"
+  ],
+  "score": 2,
+  "id": "3d4b2d82cc2dcde0"
+ },
+ {
+  "titre": "Orientation scolaire et projets professionnels vers le marché de l’emploi portuaire: déterminants socio-éducatifs et perspectives d’insertion chez les lycéens d’Inagohi",
+  "url": "https://doi.org/10.55595/lakisa.v6i12.475",
+  "source": "LAKISA, Revue des Sciences de l’Éducation",
+  "date": "2026-12-23T00:00:00+00:00",
+  "extrait": "Cet article analyse la manière dont les déterminants socio-éducatifs influencent la construction des projets professionnels des lycéens d'Inagohi vers le marché de l'emploi portuaire, et examine leurs perspectives d'insertion professionnelle en Côte d'Ivoire. Deuxième port du pays, le port de San Pedro structure l’économie du Bas-Sassandra et constitue un pourvoyeur potentiel d’emplois. Pourtant, sa proximité géographique ne garantit pas la proximité sociale des élèves avec les métiers portuaires. Une enquête mixte est menée auprès de 225 élèves par questionnaire, complétée par 17 entretiens semi-directifs avec des élèves et des inspecteurs d’orientation. Les résultats obtenus montrent que la connaissance des emplois portuaires est limitée, que la famille, les pairs et l’école jouent un rôle déterminant dans la construction de ces représentations. En plus, ils révèlent l’existence d’un écart entre les aspirations des élèves et les profils recherchés par le port. L’article conclut sur la nécessité de renforcer l’information sur les métiers, les partenariats école-port et l’adéquation entre l’offre de formation et les besoins en main-d’œuvre locale. La mise en place de visites guidée",
+  "type_source": "academique",
+  "origine": "OpenAlex · insertion professionnelle",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "insertion professionnelle"
+  ],
+  "score": 1,
+  "id": "0b7f4615c076b0cf"
+ },
+ {
   "titre": "La définition des formations prioritaires au titre du CPF et de l'apprentissage se poursuivra début 2027",
   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdWo5YVVGNlhlYV9ueGJSQjhDZkJEemNGbTVub0NQMnVUcnRka25semZpWWR6R1RIRDQzZ0F4aUtlU2stME94WnBRa0R3UWttVlV4bTU4dXFOMFo3aXhoaGc1RTBRSHdSUHpQcmYtMGZNeGdqQ3VvQmNTd0poa3RqbkJyTVJSXzdTR2VyQVQxSmdVSzF0TF9WMFRoUzFBcm8weTRac1JvRGhRSFNONGRHYi1oSFpYa1Vwc1l0NkpPa0FHNUZhT1FqdUdOcWd5ZktjLWMtTTV4TGM?oc=5",
   "source": "AEF info",
