@@ -1,5 +1,266 @@
 [
  {
+  "titre": "Québec : quels travailleurs étrangers pourront demander un nouveau permis en 2027 ?",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2FjaENVWU8wemN6Z1V4eW54TERjWkpjM1EwMGpMZjZYY0pFNjV3OWhPSVFmNExRdm9OUmtEZE9IQXhpYnZiRzY5b2I5bF9GZmk5VG5vVUkxSkNsOWs5ejluZmFPMTBvUUhTSHRQekUwbnRhZUduQTN5VDFra0RzMzJCVnZyck11cFhF?oc=5",
+  "source": "Social Mag",
+  "date": "2026-12-27T02:51:42+00:00",
+  "extrait": "Québec : quels travailleurs étrangers pourront demander un nouveau permis en 2027 ? Social Mag",
+  "type_source": "presse",
+  "origine": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [
+   "Titres de séjour et métiers en tension"
+  ],
+  "termes": [
+   "travailleurs étrangers"
+  ],
+  "score": 4,
+  "id": "d6510f160385d148"
+ },
+ {
+  "titre": "Territoires zéro chômeur de longue durée : quand le travail s’adapte aux personnes",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc0VBNzZkZ2l6MUdHVVdURTlFMmtTUC1ONHdZQVkwZ0ozbDJJSmRVdEZYQ0NyRE5VN3FkdnVKT2RxNFRNbF9DWmk1cUxvT2t6ekZvNW91R0EyQi1tRjFHVGZHQkpkaFBra0ctYlM2VlU0OXlSbkVHdzFJbkNrVnc2Q0NxYTc2S1MtVVB4MERyQ1BnODNIWW0tSTNoU2F2Q3ZO?oc=5",
+  "source": "laclepublique.fr",
+  "date": "2026-12-26T21:57:09+00:00",
+  "extrait": "Territoires zéro chômeur de longue durée : quand le travail s’adapte aux personnes laclepublique.fr",
+  "type_source": "presse",
+  "origine": "GNews · \"territoires zéro chômeur\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "TZCLD"
+  ],
+  "termes": [
+   "territoires zéro chômeur"
+  ],
+  "score": 4,
+  "id": "35cfcb7c92b4a09b"
+ },
+ {
+  "titre": "CPF : l'absence sans motif à l'examen peut coûter cher",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWVHckhadVdwdXc0UVktU2I3OGhuam1wV21KaWFadDZKWG9QWVFQd0taQkdpN2tjUlNEQ1lDdTBjZEI4MEtDb3pmXzJLTUhVYk5Ub05ZX3BKZ05xeEtSVG9GSDQzQ3lJVHdOUHhfMWg1c3ItSE1IV011RjdKUE01dlkyaUJpT01wYThQZWVQQXNzMkdNNWZjcnBZdw?oc=5",
+  "source": "Dosya Haber",
+  "date": "2026-12-26T17:30:00+00:00",
+  "extrait": "CPF : l'absence sans motif à l'examen peut coûter cher Dosya Haber",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "0104177fce5103bb"
+ },
+ {
+  "titre": "CPF : examen manqué, quels motifs permettent de conserver le financement de sa formation ?",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOajdpMTdsNk9LSWVsbFpjMFJCaGQ0UkdOMXdMZEVWemZINEVkQkZVX29IZzdNeFlkWmJwdVZqNm5jazBEbndLZlFWWW51dlM1THg5WWR0T1k5YXQwYTE1S3l0RjhmaG51aFZwZ2E5cGlBNkdIbkJxbW9xeFdocUczQTZTYU9EdE1UZU1n?oc=5",
+  "source": "Économie Matin",
+  "date": "2026-12-26T15:58:00+00:00",
+  "extrait": "CPF : examen manqué, quels motifs permettent de conserver le financement de sa formation ? Économie Matin",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "0e7e06f3d6bb2b1c"
+ },
+ {
+  "titre": "CPF : manquer l'examen sans motif légitime oblige à rembourser la formation, 1 785 € en moyenne",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXdRaXVyOERiNmV6OTF5VlVhc2VRM2VCSVUwWmY2dFY0ZjNUSXNEVlJGYml3Yk9LdUpMUEpXRHVSU0hfbjVkTDl2c0Z1cjU3YUhRMFdFYTlQZVd4QUdkZldqazR1bmJiNmlLZUhNUHJsQjEtNmJuaXV4U0d2NDJlMm9RY0hTQlRZY0hTTzhJdjhVM0xPRjUxaVZERFNZSmlBWkdQM0VIY2I0QQ?oc=5",
+  "source": "JeChange",
+  "date": "2026-12-26T15:16:00+00:00",
+  "extrait": "CPF : manquer l'examen sans motif légitime oblige à rembourser la formation, 1 785 € en moyenne JeChange",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "f5832e1ab06abb6e",
+  "autres_sources": []
+ },
+ {
+  "titre": "Tay Giang dispense une formation linguistique en langue katu à près de 300 fonctionnaires et enseignants.",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkNkdzZYZEVvdmNwc1BuUHhKWUQ4Y3NyXzBsZVh4UTd1cWVicVRaaURpNVZFMjR1UWlOVDFoS0pxdG1ZdjFBTjRxUkg5QjVoaW40dndJSzZTTUJ2X1p6Qm4yN1dSNUlacmFtckpwaVg3cW5tczhVczdqeDcwall1WVBXeHVfaHJpYU55cHRXSQ?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-26T10:57:57+00:00",
+  "extrait": "Tay Giang dispense une formation linguistique en langue katu à près de 300 fonctionnaires et enseignants. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · primo-arrivants OR \"formation linguistique\" OR \"contrat d'intégration républicaine\"",
+  "themes": [
+   "etrangers"
+  ],
+  "dispositifs": [
+   "Formation linguistique / FLE"
+  ],
+  "termes": [
+   "formation linguistique"
+  ],
+  "score": 4,
+  "id": "034e6c61c29ccffa"
+ },
+ {
+  "titre": "CPF : dès le 27 décembre, ce qui excuse une absence à l’examen",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbDB3NENVajFzYWFteUdmSGZjb3h0RkFZb1hTSFNiaDgzTUtEMmJwb2FfblB0azRfeWx4LTh1X1F2STFGdmJUT2N2SVhhR2VGTUQ3U0NuMU1NN2oxYTZxVjRacDhsNjB5ZWZwX2czMTJKa19wWVZUZjdKYVNReUVfdlhzZw?oc=5",
+  "source": "CPFORMATION",
+  "date": "2026-12-26T10:23:36+00:00",
+  "extrait": "CPF : dès le 27 décembre, ce qui excuse une absence à l’examen CPFORMATION",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "28b6477221e46612",
+  "autres_sources": []
+ },
+ {
+  "titre": "CPF : quelles absences à un examen peuvent éviter le remboursement de la formation ?",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd0FUVFZ6SEV3UGVfNlZNU010S2d3RGJuNFBqQlBaYW51VC1rTi1pSm5MZUk0MmlqNTVVZG9mTHlFMnNPamVPVWlrWWphUTFxSExXN1Y1WE8ydVpyN3dqdlRoNWtwQzBRMGdKR1hCYU1ITUVDS2lXaHI4VENmNE5DY3pScEZod0RFd1hxczFsNWp6Uk9Y?oc=5",
+  "source": "Juriguide",
+  "date": "2026-12-26T05:49:40+00:00",
+  "extrait": "CPF : quelles absences à un examen peuvent éviter le remboursement de la formation ? Juriguide",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "20c9c21590a7238d",
+  "autres_sources": []
+ },
+ {
+  "titre": "Déclaration trimestrielle CAF 2026 : dates et calendrier RSA",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CVldJVXV4ZTlvNTZyMEs3MHI1LWEzR1AwUm1fUlgyWU1Dd2dCU2pYQll2QnBQQnNmR05NczNvOE5pb2QxdTlwc2tOdGdYNmNTYVZ1ckFLTVRCZFZZ?oc=5",
+  "source": "Aide-Sociale.fr",
+  "date": "2026-12-23T08:00:00+00:00",
+  "extrait": "Déclaration trimestrielle CAF 2026 : dates et calendrier RSA Aide-Sociale.fr",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "RSA"
+  ],
+  "score": 4,
+  "id": "6dda383f030712e7"
+ },
+ {
+  "titre": "France Travail encaisse 900 postes en moins et un budget sous tension",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRVVMQm5nVkRWMW9pYm1NUmdHMjZjaDM5TElESTVhTjcta0VyUzRSaVZnZGlTbU9OdEp6U2QyVU1FUTByU0k2VzFnYmo1WXZHVGtSZ09rc1MwV2xhRW01Q3l0U2dkN3VkRDJsSVk4d3FUQ0lWNnYtbFQ5RDV0ck9aWk9IaS00RWhTeU5mdV85bXI4RDVobjVhcDh4bWRxZw?oc=5",
+  "source": "Le Singulier",
+  "date": "2026-12-21T17:40:33+00:00",
+  "extrait": "France Travail encaisse 900 postes en moins et un budget sous tension Le Singulier",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "caf14a6963881f45"
+ },
+ {
+  "titre": "Vinh Long établit un lien entre la formation professionnelle et le défi de la transformation des moyens de subsistance.",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSk13cWxYQlFLT0kzeWswYkp6WHo1eEk4aGpOR29jcVhWRk9wb1lYWFJ1UThIUldvSm04aTRWN0t1aWtBTGQzWHRWS0VESUtCNnpELXB5elZKM0VtY3Z5dklONXZRcjRzbTluZ3d3UDVxQ2E5QTVBdm80Y01zWFhabFRualZGVjNEdU1NdA?oc=5",
+  "source": "Vietnam.vn",
+  "date": "2026-12-27T02:26:45+00:00",
+  "extrait": "Vinh Long établit un lien entre la formation professionnelle et le défi de la transformation des moyens de subsistance. Vietnam.vn",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "402de8c7b4866fa5"
+ },
+ {
+  "titre": "Offres d'emploi",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ0R1eXlONVJhdnVqNUpGTExfZWpyajBsMGEwajlid1kzYlg0SWd0bG5jRG93d0JFVDZ3c0xDcnE0aUdkRkJHQ25ldUtXWGpDYW1wMzgyVmQ5aFNPVTVoaEhzQXVOMzQtNEc4SXZTWWtzM1RXRHJrWkNlOTE4TERsWQ?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-26T20:28:08+00:00",
+  "extrait": "Offres d'emploi France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "ea634a5f33b9a107"
+ },
+ {
+  "titre": "France entière",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORFFZdGV2NlBYUGJrSXZmQjVzazNPVkdSYnJLTmZkN3c5SlNCTWpTR01MT2QzYk0xamttYXRJa2FFZ3M0LU91Nlp6b0tHVmYzN2xtYnk5RHREd0YtcnhlZUZZTGtTZThmRkQ3X3lHY1gwX0FoSUdrSkxET210SDBPQmpjUE9kaXZGODR2Ym9R?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-26T03:34:42+00:00",
+  "extrait": "France entière France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "b8b9d925455e70f1"
+ },
+ {
   "titre": "L’enseignement/apprentissage du français langue seconde au niveau universitaire au Canada : le cas de l’Université de Toronto",
   "url": "https://doi.org/10.34616/ajmp.2026.31.1",
   "source": "Uniwersytet Wrocławski",
