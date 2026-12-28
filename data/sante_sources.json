@@ -1,7 +1,7 @@
 [
  {
   "source": "GNews · \"compte personnel de formation\" OR CPF formation",
-  "articles": 42,
+  "articles": 46,
   "erreur": null
  },
  {
@@ -11,7 +11,7 @@
  },
  {
   "source": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
-  "articles": 66,
+  "articles": 65,
   "erreur": null
  },
  {
@@ -21,27 +21,27 @@
  },
  {
   "source": "GNews · VAE OR \"validation des acquis\"",
-  "articles": 40,
+  "articles": 39,
   "erreur": null
  },
  {
   "source": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "articles": 52,
+  "articles": 53,
   "erreur": null
  },
  {
   "source": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
-  "articles": 17,
+  "articles": 15,
   "erreur": null
  },
  {
   "source": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
-  "articles": 19,
+  "articles": 17,
   "erreur": null
  },
  {
   "source": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
-  "articles": 14,
+  "articles": 13,
   "erreur": null
  },
  {
@@ -56,12 +56,12 @@
  },
  {
   "source": "GNews · primo-arrivants OR \"formation linguistique\" OR \"contrat d'intégration républicaine\"",
-  "articles": 12,
+  "articles": 10,
   "erreur": null
  },
  {
   "source": "GNews · réfugiés emploi insertion professionnelle",
-  "articles": 3,
+  "articles": 2,
   "erreur": null
  },
  {
@@ -71,7 +71,7 @@
  },
  {
   "source": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
-  "articles": 51,
+  "articles": 47,
   "erreur": null
  },
  {
@@ -86,12 +86,12 @@
  },
  {
   "source": "GNews · intégration des étrangers emploi rapport OR étude",
-  "articles": 3,
+  "articles": 2,
   "erreur": null
  },
  {
   "source": "GNews · \"métiers en tension\" formation OR recrutement",
-  "articles": 10,
+  "articles": 6,
   "erreur": null
  },
  {
@@ -101,27 +101,27 @@
  },
  {
   "source": "Site · travail-emploi.gouv.fr",
-  "articles": 17,
+  "articles": 15,
   "erreur": null
  },
  {
   "source": "Site · dares.travail-emploi.gouv.fr",
-  "articles": 10,
+  "articles": 8,
   "erreur": null
  },
  {
   "source": "Site · francetravail.org",
-  "articles": 43,
+  "articles": 37,
   "erreur": null
  },
  {
   "source": "Site · francecompetences.fr",
-  "articles": 51,
+  "articles": 47,
   "erreur": null
  },
  {
   "source": "Site · info.gouv.fr",
-  "articles": 29,
+  "articles": 28,
   "erreur": null
  },
  {
@@ -136,7 +136,7 @@
  },
  {
   "source": "Site · ccomptes.fr",
-  "articles": 40,
+  "articles": 37,
   "erreur": null
  },
  {
@@ -146,7 +146,7 @@
  },
  {
   "source": "Site · strategie-plan.gouv.fr",
-  "articles": 16,
+  "articles": 17,
   "erreur": null
  },
  {
@@ -156,7 +156,7 @@
  },
  {
   "source": "Site · lecese.fr",
-  "articles": 15,
+  "articles": 13,
   "erreur": null
  },
  {
@@ -216,7 +216,7 @@
  },
  {
   "source": "International · \"vocational training\" policy OECD OR ILO OR Cedefop",
-  "articles": 4,
+  "articles": 3,
   "erreur": null
  },
  {
@@ -226,7 +226,7 @@
  },
  {
   "source": "International · migrants \"labour market integration\"",
-  "articles": 10,
+  "articles": 9,
   "erreur": null
  },
  {
