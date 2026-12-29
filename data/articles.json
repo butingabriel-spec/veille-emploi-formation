@@ -1,5 +1,420 @@
 [
  {
+  "titre": "RSA et France Travail : ce qui change pour l'inscription",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemRrMXd2dDU5ck56X1owOGoxQ1RFbERKNnpWQ01sUWJwSWFhV0xMQnctS3FhQVpQLUVxZURMZE5GOC12NDRCbE5KSDlCLTI5UDRpWW5hMUR5c1BsdVZxREEyNmE0WDMxT0RaVnFlTTFsTllGYVl4endmOXN1dHJPQnk4anM5Zjg?oc=5",
+  "source": "Reporteri.net",
+  "date": "2026-12-28T17:00:18+00:00",
+  "extrait": "RSA et France Travail : ce qui change pour l'inscription Reporteri.net",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi",
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "France Travail",
+   "RSA"
+  ],
+  "score": 8,
+  "id": "1b984f09507ecae9"
+ },
+ {
+  "titre": "Formation 2027 : reconversions, CPF, quelles pistes ?",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YbzJSMHl0UDdESjAxdWdGNHYzR1ZnLS1vLU5YSThyQW5mX09fREJBLUdkczFhMGpiaUx3RFlnTXR4d3lqTDdxajdtamN5S3ZTVjI5SnZEWGFHUEhMcUpaNTlKOEQ1bFNIc0R6b1dvS0E3N3RfbFE?oc=5",
+  "source": "Culture RH",
+  "date": "2026-12-28T17:24:49+00:00",
+  "extrait": "Formation 2027 : reconversions, CPF, quelles pistes ? Culture RH",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "ccf5619927d1f218"
+ },
+ {
+  "titre": "Un décret encadre les motifs légitimes d'absence des titulaires de compte personnel de formation aux sessions d'examen",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQanpmNXI5TGhubmIxeERQVnVUN09sYUFTYVBaamNzeU51WmVSM25aeVFWa01WZW5XNTlMd3lwR24tX3E2bERMNDVsTTlEUFMteDVFLVhmdU1QU1FQOHNpYW1BWGNCNG5SRmdYaTRjQ0FRQ3hsd2lBYnkyOVFvM0pYU2ZvelphZFhmVFFPMlZYNnVUZEo5MFpydlUzTEpGNHRNQXJxaHM1aUpFeEhKeG0zbzZZQ1BGcEZWSU10alVSZ1ZQcUVMV3hTengwNjdmS1U2UVY4d2RQeTB6WV9kYjZpT09NajZwcmVLbGc?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-28T15:01:00+00:00",
+  "extrait": "Un décret encadre les motifs légitimes d'absence des titulaires de compte personnel de formation aux sessions d'examen AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "compte personnel de formation"
+  ],
+  "score": 4,
+  "id": "95d9254a03b8950d",
+  "autres_sources": []
+ },
+ {
+  "titre": "Publication du décret sur le conventionnement entre MDPH, France Travail et organismes de placement des handicapés",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRDR0ZTJ1SndieVVmTmdMX3hXbGRZOGhzUDN5OFFhZ1lDdk5CWjdoMEdvai0tcGJEWFpTQVBJb0ZpakJTZVZQY0xxZXdWeUlaN1h4NmJpQXVqNzM5UWxydGduSGVJWTM0cC15ODZ5OHhOdDFfcThuV3EzblR1bGpnUDNVS25XdEFtV2RVQVMwYURTdmtZN290RzVzeTdyYjVnZ0RhSXViN3o3dlJpR2phbHhrRlBDSmZOQTRIeGh1UmYxV0VwczJSeGszVVhYdW5iM3h0V2ZpMno5QWUwTXNPaHVJaTlzZw?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-28T14:16:00+00:00",
+  "extrait": "Publication du décret sur le conventionnement entre MDPH, France Travail et organismes de placement des handicapés AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "4099b11ce57a27cb"
+ },
+ {
+  "titre": "Co-construction du CPF : Digilangues aide les entreprises à financer la formation en langues de leurs équipes",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMEQ0TEdSNkdvTUxGTVJGX2VKUmxwdFlRN2cyZDBlUXlxY0hETXR0WDZyZVNhZmMwYXJLZVEyYmJXOUo1eXFvcXNjTjZ4NnBMb2RpbjdwYTIwcjV4LXJIelN5aW0wYWhUODhkenRtZi1hV2dMUUJva2dRN1oxZmF4OE9kT3ZDdjFDT0x6NDJUM3RsNzJ0QUFJUmxCYU1jX0NiY0JBZDFkMDJRNm1Jbk5GU3VFV0pKb2NvVmNlSElBWXZRSHM2eC0zVk44R0FsaGdLNGpRQ04tTVZnQ0FfaHU1aUpmN0tzc2RnZ2V3cDBUNno?oc=5",
+  "source": "Le nouvel Économiste",
+  "date": "2026-12-28T14:04:17+00:00",
+  "extrait": "Co-construction du CPF : Digilangues aide les entreprises à financer la formation en langues de leurs équipes Le nouvel Économiste",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "cf06adb818b9ed0f"
+ },
+ {
+  "titre": "La Burgundy School of Business de Dijon et l’Agefiph s’engagent pour l’emploi des personnes en situation de handicap",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQXZEd2J1YTRlNDd6am5VWFhzcmkzdldyLUthckVnamlmdVl5UFBBRDJ6Tm9DWVd3WUtlUjBIRmQ5TWJJODlOZ0dtZkNSc0p4RHRGbGxBUFJWQ2JwdWZITjhmSGp6T3N2MHo4N29yWS05VUxEb2JCelpVRTFKanBxc28yUVJmREFkeFVzdl9MejNfTTRCM2xzNURGdEtOQl9ub0prakhnMVpITGpVQ0cydS1ldXBYQXNveFVZYV9ONUhOdDFvTEJBX3BiRlljbTZSZzQ0eUMwMjM?oc=5",
+  "source": "maCommune.info",
+  "date": "2026-12-28T13:32:00+00:00",
+  "extrait": "La Burgundy School of Business de Dijon et l’Agefiph s’engagent pour l’emploi des personnes en situation de handicap maCommune.info",
+  "type_source": "presse",
+  "origine": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Handicap et emploi"
+  ],
+  "termes": [
+   "Agefiph"
+  ],
+  "score": 4,
+  "id": "c665c131912e147b"
+ },
+ {
+  "titre": "Mon Compte Formation : après la fermeture, un retour à confirmer",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qM2dheU02UDB2MldGNWVSY1FXTGJtRm82QzlZVEwtZXVSYVhGMzdQQl9vNHdDMmN1ZGNtaEF0TVpoYVBuU0k0YkFQS2xMNld0UzRVMVlhdTNCNFR0a2dEcTRVYXFabVp2bUhmX25HVU9yazZXVkotR1ltdVlBS0E?oc=5",
+  "source": "CPFORMATION",
+  "date": "2026-12-28T11:18:50+00:00",
+  "extrait": "Mon Compte Formation : après la fermeture, un retour à confirmer CPFORMATION",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "mon compte formation"
+  ],
+  "score": 4,
+  "id": "425d8de86dba5b87",
+  "autres_sources": []
+ },
+ {
+  "titre": "Bonchamp. Les vestiaires du complexe sportif rénovés grâce à un chantier d'insertion",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSnIwZVVfMEx5ZWR4QUFLNGl1UjFlbmR6ZFh2ZzQwVXAzcTFRS2VOM0pRaWhpRGhfNVNSczlJOHowWXVfdDBOYVgwaThHRlN4Nm56dGVIQWZELTNudzd6eEdfRGE3TG5BbGhLazJxR0ZOSEpOZGZ3dWVYd194bnV0X2RvNHM5eUx3VGVYcm9UNVNtZ2xhc3BoWFduOUNnbnFscVViV0F2T0FDV1Q2YzJSMXRVbFYweXk0cHcxNF83aGVmSjBQN2Qzdk1LbldiR2Rhb3c?oc=5",
+  "source": "lecourrierdelamayenne.fr",
+  "date": "2026-12-28T06:35:00+00:00",
+  "extrait": "Bonchamp. Les vestiaires du complexe sportif rénovés grâce à un chantier d'insertion lecourrierdelamayenne.fr",
+  "type_source": "presse",
+  "origine": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "IAE"
+  ],
+  "termes": [
+   "chantier d'insertion"
+  ],
+  "score": 4,
+  "id": "698de23ac80b6492"
+ },
+ {
+  "titre": "Les meilleurs antivols vélo électrique pour protéger un VAE en ville",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORXpaVlZVUHpZZTVGVGp3NDRWdHZaNFQyNDBveDdlWkM4NTNGOGFyZ1hiZFpobFJ1MU1lRlhhcmNFbGVhOEtZOFBuYWgzWm41cWNXMWlHVXFNLVlLMVo5dk9nRUowcHBuSDk2YUltTVFSVEJxTzg3MWMxMlh4d01xdng1QWl0enFrRGFiQkdJcDY1VnhtNFF0c2M2Z1U3ZHhWQzNhSUtxZ2YtNXlmSGhDM2Vpa3ZZM1JnVERPR2lvc0JPSTdIMDNBaGJSaG5NSktMdE80SGp2QQ?oc=5",
+  "source": "L'Équipe",
+  "date": "2026-12-28T06:30:49+00:00",
+  "extrait": "Les meilleurs antivols vélo électrique pour protéger un VAE en ville L'Équipe",
+  "type_source": "presse",
+  "origine": "GNews · VAE OR \"validation des acquis\"",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "VAE"
+  ],
+  "termes": [
+   "VAE"
+  ],
+  "score": 4,
+  "id": "d9245d1931c450e0"
+ },
+ {
+  "titre": "RSA : ce département veut réduire votre allocation de 80 % dès le premier manquement",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wQjZGRXJETEdBejNzdE9FU0JJZlpDZ2lBUnI5TDUyelBLdlREeFNkVHBKWnBsaUNYMllLTkpSQ2hQLVZNRnRHRks0OXVpR0pINDJZN0FBS1FGVTZoaWJZR0UyblJYYkxHMW5YV2swZTV3U3lEUE9MLU53?oc=5",
+  "source": "Econostrum.info",
+  "date": "2026-12-23T14:04:00+00:00",
+  "extrait": "RSA : ce département veut réduire votre allocation de 80 % dès le premier manquement Econostrum.info",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "RSA"
+  ],
+  "score": 4,
+  "id": "b81ad94f65ea61ab"
+ },
+ {
+  "titre": "Éclairage : L’inscription automatique prévue par la loi pour le plein emploi expliquerait entre +0,1 et +0,2 point de la hausse de 0,8 point du taux de chômage en France depuis début 2025 − Embellie passagère, morosité persistante",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KOGtwVm5qQVRDcXVaZEFIWEFUdW5MVEpxWGNRNU45cENvTThpMUlBQ0g0OE56dXNldHhWZEtGeXprREpCZWdfdmpHN0sxRzczd3MtWWpTeE4yLWJnbnNGZlUtM2ROT2RuWm9fV3Nn?oc=5",
+  "source": "Insee",
+  "date": "2026-12-21T16:40:18+00:00",
+  "extrait": "Éclairage : L’inscription automatique prévue par la loi pour le plein emploi expliquerait entre +0,1 et +0,2 point de la hausse de 0,8 point du taux de chômage en France depuis début 2025 − Embellie passagère, morosité persistante Insee",
+  "type_source": "institutionnel",
+  "origine": "Site · insee.fr",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "loi pour le plein emploi"
+  ],
+  "score": 4,
+  "id": "29098cf3892e92a2"
+ },
+ {
+  "titre": "Indice de prix de production de l'industrie française pour l'ensemble des marchés − CPF 33 − Réparation et installation de machines et d'équipements",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CUk5PenZZN19teUFoaGM2aWc4aDNURlhNREZwV2N0WklxM0gzS3B1UlJ5MTdna3NIU3hHSzJBeDVDem43UjA0akZCdXd1RF9MTGxZZzFHTWZOYnkwb2xNeXF3?oc=5",
+  "source": "Insee",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Indice de prix de production de l'industrie française pour l'ensemble des marchés − CPF 33 − Réparation et installation de machines et d'équipements Insee",
+  "type_source": "institutionnel",
+  "origine": "Site · insee.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "aeb8f6c48d12c3b9"
+ },
+ {
+  "titre": "L'IAE de Grenoble annonce la création d'un \"cycle préparatoire en management et ingénierie\"",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdV9ZWDZYTWU0WnJPQjJLUWlHZm1zUklCWXBmaS1OcV9WbklTQzZiOS1RZVFvVldwUWY5VW02dTBJZExGbU9ZOExidE8tMGNRM19SNHNxSVRFMHVFUUp6SWxKSlJhUkpkU01ESHdHeE54cU9Vak9qZENLX19tNkpjMTYxdnpYQVNnNnBZNEE5aGJIU2ZHX21qamh6OW5YU0lXQ1ZFZlF6MG9YRll1TDZITWktVVV0OVZJaDB6RF9sWkJWNTA?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "L'IAE de Grenoble annonce la création d'un \"cycle préparatoire en management et ingénierie\" AEF info",
+  "type_source": "medias_specialises",
+  "origine": "Site · aefinfo.fr",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "IAE"
+  ],
+  "termes": [
+   "IAE"
+  ],
+  "score": 4,
+  "id": "9c4e8232ff5c3b08"
+ },
+ {
+  "titre": "En Belgique, la fin du chômage de longue durée enfonce davantage les pauvres dans la pauvreté",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObjdoYjk0SV9hQ2piMU1pb1RaNm5rN2R2UjVYcnY0OVBGNl9sRGZ2S013aWw3WGUzQjJZZG1RWFlPOHNJYUsxREh2anNjSlVNZTdSNzU4elQyS0Y3bjVVbndjZjE0QlVoaHFEVTJqejRxNmJLMzhFYm9LeHZnWkRwb3pIc2FnSEtGMDVvNWJRalF4NW9jbGxFa1FzazBNeFh1NDBYdmxWR3lhMS1zX1RhOTdSX0x2REpVNWZmMkN6YlRFOWI2UmZCX0tWbHR5bTJ5U3dnWEt2N3Mwa296?oc=5",
+  "source": "Virgule.lu",
+  "date": "2026-12-29T03:09:00+00:00",
+  "extrait": "En Belgique, la fin du chômage de longue durée enfonce davantage les pauvres dans la pauvreté Virgule.lu",
+  "type_source": "presse",
+  "origine": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "chômage de longue durée"
+  ],
+  "score": 3,
+  "id": "fda8b596feef809a"
+ },
+ {
+  "titre": "Kwango : des finalistes de 40 filières soumis aux épreuves certificatives nationales 2026.(Formation professionnelle et métiers)",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYmd0eVBZR2l3U1JSN21uQm5pZkhtNFlRYjNBZHF2cHVsQUtKZnk1YndPdkkxb3JuX3QtMFdNZW1wMVpvVm5mZEgtMFhZSWxiVE1EVkp1TlZ4TFZjeWpQbFVXN0xXQ3RiTFZKd3NrLXMtZkk0WkZSUlExMUNFaDFFbU16bUNkdS1yWTl3d2E4MmZEQmVCNktUUG4zSlcyUjUyS2hTUUg2YXFmYzZhYlgwMV93bk5KWHl0RVBxT0tqM042NHdhRXVQZllMNXhvblZZZGVrTC1ibWtCcHhQbEJYY3ZmSQ?oc=5",
+  "source": "ACP | Agence Congolaise de Presse",
+  "date": "2026-12-28T15:08:33+00:00",
+  "extrait": "Kwango : des finalistes de 40 filières soumis aux épreuves certificatives nationales 2026.(Formation professionnelle et métiers) ACP | Agence Congolaise de Presse",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "d517b4f23a40863c"
+ },
+ {
+  "titre": "Le budget formation professionnelle de la région Occitanie baisse fortement en 2027, l'investissement en recul",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54ZTI3cEN4UUhGMGU2bjVfTXZsRlpXNGhfWFRQMG1fc2ZwV2cwMV9qbFgxbkNwOUZrUFpwLVNfbXpDR2pOeENBT0ZSc1d3Zw?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-28T14:31:00+00:00",
+  "extrait": "Le budget formation professionnelle de la région Occitanie baisse fortement en 2027, l'investissement en recul AEF info",
+  "type_source": "presse",
+  "origine": "GNews · France Compétences OR OPCO OR Qualiopi",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "4ad3ed419432cab0",
+  "autres_sources": []
+ },
+ {
+  "titre": "Formation professionnelle : dans le Doubs, une école de maroquinerie risque de perdre une promotion",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLWRNLVgxNEVVVldHbmFEQmJ1eWRiN1ZwZV9td29RN1Fuc1JIdHNwdE9ONHdsTmRhVzZjbzZYQTd2cC1HMmp6dENISEcxYnc5bXJnUERiOGNXcXdUZ3JkUW1sakduZDZLSTU0VlM2RnVzb3dLM0FmT2hUQjhUU01xVUJYMHRKS1JESG9kME5mdWQ?oc=5",
+  "source": "Politique Matin",
+  "date": "2026-12-28T07:53:17+00:00",
+  "extrait": "Formation professionnelle : dans le Doubs, une école de maroquinerie risque de perdre une promotion Politique Matin",
+  "type_source": "presse",
+  "origine": "GNews · France Compétences OR OPCO OR Qualiopi",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "45da83849c62980f"
+ },
+ {
+  "titre": "L’OIT accompagne la pérennisation des acquis de la formation professionnelle au Mali",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjRpNTd2THZmNVk5TXJSQmhWWUROc3gxR19rM0NIYzhoMTZrem9oSkszMzRJYWJDeWgxcU5ubWc2VEhGR3ozU1J5UVhtazJoY3dEUEdUcGU1c1NsVEhhcHRRLXhfQ2VpMHdyM25QYjJ1QTdqOU8yZ3cycXA0b0MzR2ZHSWVRN2tUcUQ0RF96LXp5ZjNRTFozNnF1Y3lsNm5EbThMQjU1ZnF0SWlDYTVfbXk3WkZHZw?oc=5",
+  "source": "International Labour Organization",
+  "date": "2026-12-18T08:00:00+00:00",
+  "extrait": "L’OIT accompagne la pérennisation des acquis de la formation professionnelle au Mali International Labour Organization",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "aa0bd3d8d406183d"
+ },
+ {
+  "titre": "CONSEILLER(E) RELATION DEMANDEUR D'EMPLOI -AGENCE de SAINT GAUDENS",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUm1EVUJmYmlObllJeXctN0VJalJDcUNLNGtwb2RhLUo2dEpoYlphS29ab2g4U0g5eU5vSnpMd05OTFJXenJ4eUdZVG5DeHNiR05oUWVzemhOYlU4QlFHS1NLYUpXTDZuMkgzMDBnemoyYklZSHl3RTR1ZnNHaGJON0pac2NSLU93dzhFZk5OUHlyTjA3RlU4T0hpRUxDb0dGV3Z2UjhpWTFjNTJKZElUTnp3Wjd3cWtoTS1sQ18zald5UUgxYXFONUt3U00?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-28T15:32:19+00:00",
+  "extrait": "CONSEILLER(E) RELATION DEMANDEUR D'EMPLOI -AGENCE de SAINT GAUDENS France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "cbafb0bc785608ce"
+ },
+ {
+  "titre": "CONSEILLER(E) RELATION DEMANDEUR D'EMPLOI AJACCIO",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM3FkbmtQTm02SVlublpDc2FyTHdnbzJCb21TN1JnUnFQQy00bkFTQkFYYkxaekk2ZkxDYjlvSjNMMEc2ajMycG1pUUZDMlphVXZuMS1VWFpFZU1xZGxpNmg1T3ZpTVlsQkM2RlNoVGMxRmRDVjkzeUlFYm9rZHhMZGc0Z3BCZE9zTWU1MFpvc0dQZlU1bERpY0FpSFg1R0F4V20wX2w2S3dON3JqRFo0R1FPTVRla1k?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-28T10:21:52+00:00",
+  "extrait": "CONSEILLER(E) RELATION DEMANDEUR D'EMPLOI AJACCIO France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "5107beb44420d180"
+ },
+ {
+  "titre": "CONSEILLER(E) RELATION DEMANDEUR D'EMPLOI (TASSIN LA DEMI LUNE)",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcGVNQW9XRVRnR3MyWjMwSFd3QzFuN1lLNlZDcWtDRjV3eE1fX1dteC12aF9wamc0NnBNd0tNT3VNUnozNU1hWHNPU0w4VkktWG9QRHJSRVAzeEdmOVh5blFYeTBXaHVieWd6RUlETWxzb0UxRjRXR2NJMXltd3NEdEJ4c1Q3N2tnQ3ZtVlNtallDY1gtTkM4T1NKTEo3NE43R25jSllUOGxPdHF6VDFXQllXeXVLTWkzOHRsbTJPVkhTWHhlOUQ0TA?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-23T08:00:00+00:00",
+  "extrait": "CONSEILLER(E) RELATION DEMANDEUR D'EMPLOI (TASSIN LA DEMI LUNE) France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "2686c32f8a8ae206"
+ },
+ {
   "titre": "DPO organisme de formation : ce qui change pour un OF indépendant, un CFA ou un groupe de formation",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PZmdOOURmMEN4OTZ5d3ptNERkQ0dUb0VPQkpGLTBTLXdXU0lRT1g3bkstRGc0LUMxc3FCN0RwT1B2V2JUQnpzN0pTb1lnTkhFVTM3emVreGRibVhfVGR2RlVZci1BSUlhX1E?oc=5",
   "source": "dpo partage",
