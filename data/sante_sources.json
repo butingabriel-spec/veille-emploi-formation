@@ -1,22 +1,22 @@
 [
  {
   "source": "GNews · \"compte personnel de formation\" OR CPF formation",
-  "articles": 41,
+  "articles": 44,
   "erreur": null
  },
  {
   "source": "GNews · France Compétences OR OPCO OR Qualiopi",
-  "articles": 63,
+  "articles": 60,
   "erreur": null
  },
  {
   "source": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
-  "articles": 61,
+  "articles": 63,
   "erreur": null
  },
  {
   "source": "GNews · apprentissage alternance aide OR réforme OR décret",
-  "articles": 31,
+  "articles": 42,
   "erreur": null
  },
  {
@@ -26,7 +26,7 @@
  },
  {
   "source": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "articles": 47,
+  "articles": 48,
   "erreur": null
  },
  {
@@ -36,22 +36,22 @@
  },
  {
   "source": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
-  "articles": 17,
+  "articles": 19,
   "erreur": null
  },
  {
   "source": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
-  "articles": 10,
+  "articles": 16,
   "erreur": null
  },
  {
   "source": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
-  "articles": 8,
+  "articles": 9,
   "erreur": null
  },
  {
   "source": "GNews · \"territoires zéro chômeur\"",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
@@ -66,67 +66,67 @@
  },
  {
   "source": "GNews · OFII OR \"contrat d'intégration républicaine\" formation",
-  "articles": 4,
-  "erreur": null
- },
- {
-  "source": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
-  "articles": 42,
-  "erreur": null
- },
- {
-  "source": "GNews · \"français langue étrangère\" OR FLE adultes OR travail",
-  "articles": 3,
-  "erreur": null
- },
- {
-  "source": "GNews · \"métiers en tension\" titre de séjour OR régularisation",
-  "articles": 10,
-  "erreur": null
- },
- {
-  "source": "GNews · intégration des étrangers emploi rapport OR étude",
   "articles": 2,
   "erreur": null
  },
  {
-  "source": "GNews · \"métiers en tension\" formation OR recrutement",
-  "articles": 5,
+  "source": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
+  "articles": 36,
   "erreur": null
  },
  {
-  "source": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
-  "articles": 12,
+  "source": "GNews · \"français langue étrangère\" OR FLE adultes OR travail",
+  "articles": 2,
   "erreur": null
  },
  {
-  "source": "Site · travail-emploi.gouv.fr",
-  "articles": 16,
-  "erreur": null
- },
- {
-  "source": "Site · dares.travail-emploi.gouv.fr",
+  "source": "GNews · \"métiers en tension\" titre de séjour OR régularisation",
   "articles": 9,
   "erreur": null
  },
  {
+  "source": "GNews · intégration des étrangers emploi rapport OR étude",
+  "articles": 3,
+  "erreur": null
+ },
+ {
+  "source": "GNews · \"métiers en tension\" formation OR recrutement",
+  "articles": 6,
+  "erreur": null
+ },
+ {
+  "source": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
+  "articles": 11,
+  "erreur": null
+ },
+ {
+  "source": "Site · travail-emploi.gouv.fr",
+  "articles": 13,
+  "erreur": null
+ },
+ {
+  "source": "Site · dares.travail-emploi.gouv.fr",
+  "articles": 6,
+  "erreur": null
+ },
+ {
   "source": "Site · francetravail.org",
-  "articles": 75,
+  "articles": 92,
   "erreur": null
  },
  {
   "source": "Site · francecompetences.fr",
-  "articles": 20,
+  "articles": 14,
   "erreur": null
  },
  {
   "source": "Site · info.gouv.fr",
-  "articles": 28,
+  "articles": 31,
   "erreur": null
  },
  {
   "source": "Site · vie-publique.fr",
-  "articles": 100,
+  "articles": 94,
   "erreur": null
  },
  {
@@ -136,7 +136,7 @@
  },
  {
   "source": "Site · ccomptes.fr",
-  "articles": 23,
+  "articles": 25,
   "erreur": null
  },
  {
@@ -146,7 +146,7 @@
  },
  {
   "source": "Site · strategie-plan.gouv.fr",
-  "articles": 12,
+  "articles": 4,
   "erreur": null
  },
  {
@@ -156,7 +156,7 @@
  },
  {
   "source": "Site · lecese.fr",
-  "articles": 6,
+  "articles": 5,
   "erreur": null
  },
  {
@@ -166,12 +166,12 @@
  },
  {
   "source": "Site · jean-jaures.org",
-  "articles": 18,
+  "articles": 15,
   "erreur": null
  },
  {
   "source": "Site · institutmontaigne.org",
-  "articles": 7,
+  "articles": 2,
   "erreur": null
  },
  {
@@ -201,12 +201,12 @@
  },
  {
   "source": "Site · focusrh.com",
-  "articles": 6,
+  "articles": 4,
   "erreur": null
  },
  {
   "source": "Site · ash.tm.fr",
-  "articles": 28,
+  "articles": 22,
   "erreur": null
  },
  {
@@ -231,38 +231,38 @@
  },
  {
   "source": "International · \"skills\" \"green transition\" workforce OECD",
-  "articles": 1,
+  "articles": 0,
   "erreur": null
  },
  {
   "source": "HAL · formation professionnelle",
-  "articles": 0,
-  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22formation+professionnelle%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=producedDate_tdate+desc&ro"
+  "articles": 4,
+  "erreur": null
  },
  {
   "source": "HAL · insertion professionnelle",
   "articles": 0,
-  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22insertion+professionnelle%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=producedDate_tdate+desc&ro"
+  "erreur": null
  },
  {
   "source": "HAL · politiques de l'emploi",
   "articles": 0,
-  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22politiques+de+l%27emploi%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=producedDate_tdate+desc&row"
+  "erreur": null
  },
  {
   "source": "HAL · compte personnel de formation",
   "articles": 0,
-  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22compte+personnel+de+formation%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=producedDate_tdate+des"
+  "erreur": null
  },
  {
   "source": "HAL · insertion par l'activité économique",
-  "articles": 0,
-  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22insertion+par+l%27activit%C3%A9+%C3%A9conomique%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=prod"
+  "articles": 1,
+  "erreur": null
  },
  {
   "source": "HAL · intégration des réfugiés emploi",
   "articles": 0,
-  "erreur": "HTTPSConnectionPool(host='api.archives-ouvertes.fr', port=443): Max retries exceeded with url: /search/?q=%22int%C3%A9gration+des+r%C3%A9fugi%C3%A9s+emploi%22&fq=producedDate_tdate%3A%5BNOW-30DAYS+TO+NOW%5D&fl=title_s%2Curi_s%2CproducedDate_s%2Cabstract_s%2CjournalTitle_s%2CauthFullName_s&sort=produ"
+  "erreur": null
  },
  {
   "source": "OpenAlex · formation professionnelle",
@@ -291,7 +291,7 @@
  },
  {
   "source": "OpenAlex · intégration des réfugiés emploi",
-  "articles": 13,
+  "articles": 12,
   "erreur": null
  },
  {

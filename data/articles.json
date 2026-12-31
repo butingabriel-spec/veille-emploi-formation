@@ -1,5 +1,459 @@
 [
  {
+  "titre": "Le CPF, mesure phare d'Emmanuel Macron, a pris du plomb dans l'aile",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVERnMGV3Vk1ad05Pc2R2alB3U0xaYXJLTVkydDljSU9XYXhONGlyZ0ZrYnljeFRfX09nLVVEZ0g2YURLb19Wb3dzY0ZsM3ZyTEpmaGdyR0d1SmZRS056eC1ZXzZneHBpMmZwOTRHbGZsRFhyemU2Z2tDOFMzdkVJczE0UEtNR29rd3FOelVpenFfd244ZXk4dVJNdW0xNGg5MUlORU4wRWJaMnhXS2J1LXhtUGhIODg?oc=5",
+  "source": "Alternatives économiques",
+  "date": "2026-12-31T04:00:00+00:00",
+  "extrait": "Le CPF, mesure phare d'Emmanuel Macron, a pris du plomb dans l'aile Alternatives économiques",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "246f58f0d11e8586"
+ },
+ {
+  "titre": "CPF 2027 : le Conseil constitutionnel ne censure pas la majoration du reste à charge",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVp5SmFEU19VU0Q3eXFBQkxuOFY0YmhKcEpqNVZ4UG1aOXp0UGxIaDhJLWhSaUVZZENOZjZ0bHQ2cFg5SUZsVjM5cVNhY0RtaU9NWHVCODVTTXNuYzRZQy1CZ3NKTzVGeVVrUFpzQVhEZzY5NklpS25sbXNORzFQWWphNmdQOHJ0andv?oc=5",
+  "source": "CPFORMATION",
+  "date": "2026-12-30T23:48:07+00:00",
+  "extrait": "CPF 2027 : le Conseil constitutionnel ne censure pas la majoration du reste à charge CPFORMATION",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "cd31d18dbd1eb9f4"
+ },
+ {
+  "titre": "France Travail pourra suspendre certaines allocations sur soupçon de fraude",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVkhKMDhzTnBsd2NIaTFpaEhZRW9MOF9leDFlUms1eGNJV1pLRWowU0Y5QTJZREo0QnNtMWlBYU5UR3FGdTRfVzJTeVRSY0F4a1pja0loTy1IcTRkOUd4Zl9CVFp1cjYtdnFCRUVJa1hnX2xBeS1qYTdrdG16ZGZXekJsUTVvMGFuamxCMUp5ZFQxWTBPXzN4RGdXa3I1Tmc?oc=5",
+  "source": "24matins",
+  "date": "2026-12-30T20:00:55+00:00",
+  "extrait": "France Travail pourra suspendre certaines allocations sur soupçon de fraude 24matins",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "4b3a86a573ccc475"
+ },
+ {
+  "titre": "France Travail peut suspendre provisoirement les allocations en cas de fraude présumée",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQWZhM0ZUaFZfdHNSYmNfMU9URENXWHptUnpqQjZhUjlEb2Y0VS01WFRGQ1diQ3F3Wk9aangzM25KUmxJSndxbWZ4MVBIX2dJRXdfS1FCRVZQZkpBaEcwWjBuZXhBZjFHdUowWk1IS21nNU5YYmotOENNOTQ3dS1NN0VVZFF2Y2xwWVk3VzhTR2lia0lOdmdUNGNqcG4xMUVrcTNlcC15RzZlWTE4OUdubmdYN2RyMXJ4b0VPRmptdlNIT0NxSVk4N2NrbDA?oc=5",
+  "source": "www.prudencia.media",
+  "date": "2026-12-30T17:30:58+00:00",
+  "extrait": "France Travail peut suspendre provisoirement les allocations en cas de fraude présumée www.prudencia.media",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "b8bbee0a52d6e7fd"
+ },
+ {
+  "titre": "Les aides à l’apprentissage prolongées pour 2027",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PZnc0anVNUnc2RHQtcHdBMkdzUXVDMFJzZ3F1OVY0QnZsSU1kLWZJRTRFUHlRYlBQRWpIRDl0VnpOcEZ1UTZlOHF5Sk5NYWUtcUw5MW5vWjVsZkNHRTZmVVIyRERCZw?oc=5",
+  "source": "Helloworkplace",
+  "date": "2026-12-30T09:59:52+00:00",
+  "extrait": "Les aides à l’apprentissage prolongées pour 2027 Helloworkplace",
+  "type_source": "presse",
+  "origine": "GNews · apprentissage alternance aide OR réforme OR décret",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentissage"
+  ],
+  "score": 4,
+  "id": "ea75a917e4bbb13c"
+ },
+ {
+  "titre": "Le décret de prolongation à l'identique en 2027 de l'aide exceptionnelle aux employeurs d'apprentis est publié",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVjBUV3hnVjZ6bFNqRzV3XzdfWmY1d18wYW4xX3pVcFB2LW80aFZndlA0Znc0b1RGeG1LeG0ydEpQd19VNUV3SlpGMXNndy1NU2JMcF9fNi1zTjE4RnRqNlE5aS03UUFXSWxuVGppcDMxNm1SMzFHQVVZa0xFdnAyZ202RTVjZjNtYzQ2QW1keWUyQTlVdDBVb3NWZHNfU1ZvN2lpSTNacHhzcU5hZ0RQZVE2eWI1WjFaS3E2amhXMnJUUWN1UVo4S1NhOWk4R1AwOWVfdE9MeTR5aDB0bEE?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-30T09:18:00+00:00",
+  "extrait": "Le décret de prolongation à l'identique en 2027 de l'aide exceptionnelle aux employeurs d'apprentis est publié AEF info",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "Apprentissage / alternance"
+  ],
+  "termes": [
+   "apprentis"
+  ],
+  "score": 4,
+  "id": "34dc4f0c99f8eddd",
+  "autres_sources": []
+ },
+ {
+  "titre": "France Travail peut désormais suspendre l'allocation chômage pendant 3 mois sur « plusieurs indices sérieux » de fraude",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNXzRjY3lGaVZmaDRER3R4Tjg1TnhhZXQxa3BaRDBiWC1SZ29VZTYxSGJGZVZBWk1tU0JWYW9aR0dHUGJJSGhMUk51bXNRMDZnVlprZU1td3ZFVlZ0OWl5a3ZEUFVCaU5VRS0zNjA4bC16WjRJRkRCdG10TGItYnFyR1BwV2hQNXNpeEs0NTQ3UFpPTEhBcVJqMFpsb2FqbVR3c29odUlVdFdrUHJfcHZB?oc=5",
+  "source": "JeChange",
+  "date": "2026-12-30T09:15:00+00:00",
+  "extrait": "France Travail peut désormais suspendre l'allocation chômage pendant 3 mois sur « plusieurs indices sérieux » de fraude JeChange",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "93ece2896d918ffb"
+ },
+ {
+  "titre": "\"Roulez jeunesse\" : un chantier d'insertion redonne des couleurs au skate-park de Simiane-Collongue",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLTh1aWhYazY2d0N2aXFKcm1UaUlIUE1MUEJnemFiRXl5eVpJSnkybmhaRE9wTExxZmt5TlZyZWRDaWZtU0hJUTJDM0xCbWxxeU9Tb3pVdFNOaURuLTFpTGxwYTYzcndmOFlpa2h0bTBoOTZpc014UmduTUlXVU1VangxM1BSdzJudksyYVl6OG83Q195cFM3a3otZTJpTEpGRmlUQXkwczE3cXZSTmtyakcwVDktczFfRnB3d0R1bV9Md0hFUkxOTGZ2YjFMUG9aSVpNX1dfaXBwbV9pbEhFWmhHakt0X0Y2UWQtb1gyUkhlQQ?oc=5",
+  "source": "La Provence",
+  "date": "2026-12-30T09:10:01+00:00",
+  "extrait": "\"Roulez jeunesse\" : un chantier d'insertion redonne des couleurs au skate-park de Simiane-Collongue La Provence",
+  "type_source": "presse",
+  "origine": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "IAE"
+  ],
+  "termes": [
+   "chantier d'insertion"
+  ],
+  "score": 4,
+  "id": "ac870eddf392a33c",
+  "autres_sources": [
+   "Head Topics"
+  ]
+ },
+ {
+  "titre": "Fiche de paie, RSA, retraite, les chiffres à vérifier en janvier 2027",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZTDBVR2FBMTRkU1lOdHBaaFgwSVlBVzE3R3ZqYUFuVzl2QnlUZEQtS2dPd01iMGNBRHQwd2xUWVFIQTRUUFhfYUEzRUVrUnQwYlN2R25KUnl6UVdSWWE0d2x0YU42NWRMdHcwUW9LSUpCOEtMNTQ4RVA5UzY?oc=5",
+  "source": "Social Mag",
+  "date": "2026-12-30T08:00:00+00:00",
+  "extrait": "Fiche de paie, RSA, retraite, les chiffres à vérifier en janvier 2027 Social Mag",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "RSA (accompagnement)"
+  ],
+  "termes": [
+   "RSA"
+  ],
+  "score": 4,
+  "id": "6fa4d74f8de2e704"
+ },
+ {
+  "titre": "France Travail à Dax — Une nouvelle page pour l’emploi",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcnZGV1BQRGxXRjRLTV9GeHRVZTlFT21Ec0Ftb0tJNEZzWmdFdk5IYmFoMGdvNTVKZkVlRjQxZnI2WUF0RlV3U2VzUzZuZkZ3U01NUjAwYnVURHIxdDBSV1d6eHhmR3dBdEE5VUhCemowWUZQQnVRYkE4Vm4yS04xYmdWNWRqUFRETjVKQmZBTUl5MFZyZXhpMmNYY3g?oc=5",
+  "source": "Les Annonces Landaises",
+  "date": "2026-12-30T07:30:00+00:00",
+  "extrait": "France Travail à Dax — Une nouvelle page pour l’emploi Les Annonces Landaises",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "c152b95df8521756"
+ },
+ {
+  "titre": "Contribution AGEFIPH : la disparition progressive de la déduction au titre des ECAP est programmée",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd09JRG1rNkxtRXB6VU0wbm9LbzJuYmNleGZ2X19YV29tQng3NHA3NW84NGtDU2h3YWhkUGdDY3ZXelZjZEZnVWxSREp4YzdCcnhnQnY5MkttVENpTWVFWWdKQnBZZjhEdTg4WDE3d3FEQmxyN0I5a0NxejNtUnNUYWVJTU1xcEptSHJ2ZDR3UzNsNHB4OG1uLUZRa2F2dDA0dkN5SmJlbk9BbGs3N2N5bEtwMktTNURQc3U1ZzVuTFNHTjVLMVZLVWN6T3AzSFZSSkl6cFFMMVpFQlh0SDV4cg?oc=5",
+  "source": "Revue Fiduciaire",
+  "date": "2026-12-30T07:10:00+00:00",
+  "extrait": "Contribution AGEFIPH : la disparition progressive de la déduction au titre des ECAP est programmée Revue Fiduciaire",
+  "type_source": "presse",
+  "origine": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "Handicap et emploi"
+  ],
+  "termes": [
+   "Agefiph"
+  ],
+  "score": 4,
+  "id": "3d8244a730d5c307"
+ },
+ {
+  "titre": "Diplômes du travail social : les échéances de VAE changent, mais pas pour tous",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzJrN3ZkdVo2X1k1SDVwSjRjU19kTFZ6X2QxUFdCRnRmX0dGNlQ5MDVVODhrQUlTTzkzTVlyTWRNQi0ydk1vNkNxcXpCTHpEY0FQSGl4WnItaVNQZW9YQVptTzRfZ1huUUlZZFlwYm1zMjY1WC14WkEwaTBZZ1VrM0xEOUF0VTlqNFQyeGJuTQ?oc=5",
+  "source": "Social Mag",
+  "date": "2026-12-30T06:52:19+00:00",
+  "extrait": "Diplômes du travail social : les échéances de VAE changent, mais pas pour tous Social Mag",
+  "type_source": "presse",
+  "origine": "GNews · VAE OR \"validation des acquis\"",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "VAE"
+  ],
+  "termes": [
+   "VAE"
+  ],
+  "score": 4,
+  "id": "0aa7b91b4b63e925"
+ },
+ {
+  "titre": "Combien doit-il rester pour vivre si France Travail suspend votre allocation chômage ?",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1NGRmMzY2F6S1hWWHMwOTZGUVhEQTZnSDVnVjVINzl4cUNvV0RhZllfVDlJSkFNc3BhcUZYd2h1UVVtdUhWM0xNdUUwSnRobE4xSENtZWdkRTJvLW41clhBcmQ4a25idzlFbk9vY05MRXhUMHRST2J0aDk4SEJ1VE1DTFFwWjg4eWVOeG9ydWhFUQ?oc=5",
+  "source": "Social Mag",
+  "date": "2026-12-30T05:41:00+00:00",
+  "extrait": "Combien doit-il rester pour vivre si France Travail suspend votre allocation chômage ? Social Mag",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "5eb94133174e600f"
+ },
+ {
+  "titre": "France Travail : le décret sur la suspension des allocations en cas de suspicion de fraudes est publié",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdTFxNV9rUmdpRm1fX19uUDN4d1pITjdwSU40UTJyZEM5NTRNZDFpa1ZGUWw3dU1oMU0xQS1ReG8tRXZlUm5BaC1nakliNTlJT19sX3YyNEEwYU5vVXJTa1BhTW5LNENuRkNaRG9pVDV2X2Y1M0wzQXl5SUpldDhhNG9zVVZQMWxCd2dMeXl5UFJ6M1QyV1VVaTF5QUwyNXc5c2ZlZ2loS2pGVHp3YVRNTTJHcGxqUHFPc1VxcWtFWV8waktLUzhfNlJhc015NHlDaFcwZw?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-29T13:16:00+00:00",
+  "extrait": "France Travail : le décret sur la suspension des allocations en cas de suspicion de fraudes est publié AEF info",
+  "type_source": "medias_specialises",
+  "origine": "Site · aefinfo.fr",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "9982d4daad202d4a"
+ },
+ {
+  "titre": "France Travail : que comptent les 7,7 millions d’inscrits de novembre ?",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeU5sc3V5RVBwNGY0ejVfVWRyN2RWZC1NcTVsajlrQzlfVkxyYnE1T3VuR09kT2tQN1VwNWZieEpTek11bXZyOTJBa1E0aVB3aEl6bXVla2RVdzY0aHZ0YmpGeEdHR24zVGxFTHk1NlRFZ1pBOEQxLV92a21tekVfTzFJQmhkSElPdmc?oc=5",
+  "source": "Économie Matin",
+  "date": "2026-12-29T08:00:00+00:00",
+  "extrait": "France Travail : que comptent les 7,7 millions d’inscrits de novembre ? Économie Matin",
+  "type_source": "presse",
+  "origine": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "49348205d5c27fee"
+ },
+ {
+  "titre": "Plateforme de l'inclusion : l'essentiel des services numériques va être transféré à France Travail",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXJSeTdkY1R0a2dtRVNGSlNYa20zMUFwazF3YzdKYVQyQ1A0d3VYQTBOTGxqX3pyNUU3MlNYQnNFYnlTQkJ2eGg1UjBBOVE1UUdUZFNESXNrRlBEOTdjTFJVaVp2RXdYVWJGQWlYZlZxdGFCdDdMRFJpY3gtbVRDdVV6WDh1d2tKNE56M3RPWE5WZ3NCcHlsTjJPc3U1RExUcGxwd0JtTVZLbmphOHFmZVZZaTlmbVlKaWJ2d0RjZUp6ZWJwTW5kQ25PWnM?oc=5",
+  "source": "AEF info",
+  "date": "2026-12-28T14:30:00+00:00",
+  "extrait": "Plateforme de l'inclusion : l'essentiel des services numériques va être transféré à France Travail AEF info",
+  "type_source": "medias_specialises",
+  "origine": "Site · aefinfo.fr",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 4,
+  "id": "5a2fc290486dc112"
+ },
+ {
+  "titre": "Indice de prix de production de l'industrie française pour le marché français − CPF 27 − Fabrication d'équipements électriques",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUc0FEYTZTaEJabHFqNGhraUx2RTRiN0hPdXFGNjVVc2s4V1NOUGd6Zmk4SnRTdzFOTS1aM2dMd3h5c0ZvSGN2U3BJTUJITW53QWkzUmtvTTNScVRBak13UFlR?oc=5",
+  "source": "Insee",
+  "date": "2026-12-17T08:00:00+00:00",
+  "extrait": "Indice de prix de production de l'industrie française pour le marché français − CPF 27 − Fabrication d'équipements électriques Insee",
+  "type_source": "institutionnel",
+  "origine": "Site · insee.fr",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [
+   "CPF"
+  ],
+  "termes": [
+   "CPF"
+  ],
+  "score": 4,
+  "id": "33da8c1a7c4096b6"
+ },
+ {
+  "titre": "Formation professionnelle : 5,8 millions d’euros de compensation supplémentaire pour les régions",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWURnQmo3Q0hyckNreTc4WldDTFNNSXIzRi1yNXJPMDFjQklDSnU5UTRZcmF3b0xFTXlWcDBZdFJjSXZnQlpwaHlqQW5yandlWFVWVmRIQndOOWRKempNOThJUE5vSWFuSU1ZREVQN3A0NlppV1pmb3Y1TFM0bXRSRF96b18zV3EwMVZrenhWTlptYWJiUG1TVWVOUEdDUnJD?oc=5",
+  "source": "Politique Matin",
+  "date": "2026-12-30T20:59:20+00:00",
+  "extrait": "Formation professionnelle : 5,8 millions d’euros de compensation supplémentaire pour les régions Politique Matin",
+  "type_source": "presse",
+  "origine": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "formation professionnelle"
+  ],
+  "score": 3,
+  "id": "c1a662e8560babdf"
+ },
+ {
+  "titre": "Marché du travail: 6,86 millions d’actifs au Sénégal et léger repli des jeunes NEET au troisième trimestre 2026",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTE50aHdQRmhlbV9aZUlpT2kxalFMc01OZ0NsNS1xMUlOR2lhRDMyM3JoYkY4XzBDNUFKcWhaaDFKcXpzTGdFVHpPT1hTMW1jOXVnM0hMWDNiX3dpcnFhcXpnam5tOXpEdzBlV21CWERiVTlkenkzLTJCUEFIZEJkREc0V3pvd1V2dFY1YWNPX2ZxeTJqZGczQThQeDZPd0JtSlVqTzJ3YkZFRlprRVpWOTYyYjZUNDk5Ty1JaWEyekV6MmtBbUJTV2tLT1B2VVNvbHRleVIySVZweGJka3VGWWRYdw?oc=5",
+  "source": "Pressafrik",
+  "date": "2026-12-30T19:17:00+00:00",
+  "extrait": "Marché du travail: 6,86 millions d’actifs au Sénégal et léger repli des jeunes NEET au troisième trimestre 2026 Pressafrik",
+  "type_source": "presse",
+  "origine": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "NEET"
+  ],
+  "score": 3,
+  "id": "1ee6ced3c6ea0d1e"
+ },
+ {
+  "titre": "Emploi. Avec 45 clauses et 20 contrats de travail signés, le chantier d’Agrinove à Nérac fait figure d’exemple de l’insertion professionnelle",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0Y0RnBnMncxQjBDUnNpODI1Z1ZuYk9zZ25ZMzZ5cHVXREdsYmpqbUNiN2FobFo2bTdzNW5JUExhN1ZuQ1BGSVBVeGlGaGI1R21aSWRocnhXSW0yRzdHeldNVEZBaXhyc2h2aXZHZ0NRMXBqSnduSXhOenNmVkdGaTZmc0RHRjRRVzJuLXVfbzhaZ0stb0E5NTZYYw?oc=5",
+  "source": "Head Topics",
+  "date": "2026-12-30T06:34:00+00:00",
+  "extrait": "Emploi. Avec 45 clauses et 20 contrats de travail signés, le chantier d’Agrinove à Nérac fait figure d’exemple de l’insertion professionnelle Head Topics",
+  "type_source": "presse",
+  "origine": "GNews · réfugiés emploi insertion professionnelle",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "insertion professionnelle"
+  ],
+  "score": 3,
+  "id": "568b2308e454450e"
+ },
+ {
+  "titre": "NEET_OS : un système fondé sur Nix sans systemd",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5icV9kcjZpNWNFbG5fUWZENGVMY2pUWjFpNVNKNnZLdlQzc21RT0o4S09NWm1XNWRrVTVzbWUxT3J3Z3FNcEtJRjlmNFVXaHQ0X2stUlAtMlN3T0R6em5ldEZCckREMDFLLUY3OEdtNTFVODVab29nY2ZnV0d2UQ?oc=5",
+  "source": "remio",
+  "date": "2026-12-29T13:38:19+00:00",
+  "extrait": "NEET_OS : un système fondé sur Nix sans systemd remio",
+  "type_source": "presse",
+  "origine": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "NEET"
+  ],
+  "score": 3,
+  "id": "2e15cde65751d86a"
+ },
+ {
+  "titre": "De PlayStation au montage vidéo : la reconversion de Thien, apprenante Gaming Campus pour les PROS",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOemdMRm5uZ3BXQWlrVjNVNlgzUThST3VucldGY1NXYXhWQmxtR3RwME81LVZSLUZVWVBHSnY4UUlNcTBGVF9SZHRNQ0tTTHFjTzVwd1ZzQm1HTmFkbVdMdHlHUktnOG9KRTJsamFHZUp3anpHaG1fUFZwUXhxaEtXZ3lVWjV0TW9qb1ZEWkJPbm1jMnpiMm1melRtVHE5czFZakd1WUlKdHZRRjY3RHpqcFdQbkRvSWhWSkJ3?oc=5",
+  "source": "Gaming Campus",
+  "date": "2026-12-17T14:00:00+00:00",
+  "extrait": "De PlayStation au montage vidéo : la reconversion de Thien, apprenante Gaming Campus pour les PROS Gaming Campus",
+  "type_source": "presse",
+  "origine": "GNews · \"compte personnel de formation\" OR CPF formation",
+  "themes": [
+   "formation"
+  ],
+  "dispositifs": [],
+  "termes": [
+   "reconversion"
+  ],
+  "score": 3,
+  "id": "57835482a7eb0113"
+ },
+ {
+  "titre": "Résultat de votre recherche (7 offres, page 1) / Pays : DR Provence-Cote d'Azur",
+  "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTGFFakVybFgyV21ONDIxQURXRGZWVG55VGZuMlBtcGVaOWFKNzM4NkFxbjBnTXZ4bUJXMjlHSFNuOWtwQ0JpaEY3TVVoaVBHTmg3MlctemJyejdHYWgyY09MaXIxSThIWDRGX0J1WEhuMGRqb3E2QmdWQ19xdU45WHQtRXdsVWl3azJxVDkzQlpsNVVjMFJvaTJSUVg1WEtJN3g2d1RyeWowbkFrbUNJMmxnVDVMMFVIZV9fb1d0aVRYMHFmMlc2ck85UmlDNDQxYkU0MUdYakdDTlRpZHZqa3BvVHdjNHZhY2ZlaDl3Nkg1eG02VGgyRHYzclUwa01SdUxtMThlVzVFdWlnb2h3SF9LZTNwUmpsaFJVbWpIbVpta0N1VlpHRVhB?oc=5",
+  "source": "France Travail.org",
+  "date": "2026-12-29T23:00:10+00:00",
+  "extrait": "Résultat de votre recherche (7 offres, page 1) / Pays : DR Provence-Cote d'Azur France Travail.org",
+  "type_source": "institutionnel",
+  "origine": "Site · francetravail.org",
+  "themes": [
+   "eloignes"
+  ],
+  "dispositifs": [
+   "France Travail / réseau pour l'emploi"
+  ],
+  "termes": [
+   "France Travail"
+  ],
+  "score": 2,
+  "id": "d1a7c80c7c4a917d"
+ },
+ {
   "titre": "Apprentissage : l’aide exceptionnelle aux employeurs est prolongée en 2027",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYW9WLXowMUprRDVJem9VRmttN01lNUowanAxbzlKcEZFQUFsQjE2TjYzRVhzWHE3azdtY2Z1dzNWZlk1cHJVQlBVUm52QXhDY1VhQ2pEbGh4SUVkOW95cTFSZWg3UXN3amtDSng0UjZ1bkEzVW1oeUhUTjFyYzJpSEpRSUxLc1daYl92dnFkYmNtXzE1T1E?oc=5",
   "source": "Économie Matin",
