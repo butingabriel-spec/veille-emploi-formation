@@ -1,22 +1,22 @@
 [
  {
   "source": "GNews · \"compte personnel de formation\" OR CPF formation",
-  "articles": 44,
+  "articles": 46,
   "erreur": null
  },
  {
   "source": "GNews · France Compétences OR OPCO OR Qualiopi",
-  "articles": 60,
+  "articles": 61,
   "erreur": null
  },
  {
   "source": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
-  "articles": 63,
+  "articles": 62,
   "erreur": null
  },
  {
   "source": "GNews · apprentissage alternance aide OR réforme OR décret",
-  "articles": 42,
+  "articles": 44,
   "erreur": null
  },
  {
@@ -26,27 +26,27 @@
  },
  {
   "source": "GNews · \"France Travail\" accompagnement OR réforme OR RSA",
-  "articles": 48,
+  "articles": 52,
   "erreur": null
  },
  {
   "source": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
-  "articles": 12,
+  "articles": 11,
   "erreur": null
  },
  {
   "source": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
-  "articles": 19,
-  "erreur": null
- },
- {
-  "source": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
   "articles": 16,
   "erreur": null
  },
  {
+  "source": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
+  "articles": 14,
+  "erreur": null
+ },
+ {
   "source": "GNews · handicap emploi Agefiph OR \"entreprises adaptées\" OR OETH",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
@@ -56,7 +56,7 @@
  },
  {
   "source": "GNews · primo-arrivants OR \"formation linguistique\" OR \"contrat d'intégration républicaine\"",
-  "articles": 9,
+  "articles": 8,
   "erreur": null
  },
  {
@@ -71,7 +71,7 @@
  },
  {
   "source": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
-  "articles": 36,
+  "articles": 37,
   "erreur": null
  },
  {
@@ -81,17 +81,17 @@
  },
  {
   "source": "GNews · \"métiers en tension\" titre de séjour OR régularisation",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
   "source": "GNews · intégration des étrangers emploi rapport OR étude",
-  "articles": 3,
+  "articles": 2,
   "erreur": null
  },
  {
   "source": "GNews · \"métiers en tension\" formation OR recrutement",
-  "articles": 6,
+  "articles": 7,
   "erreur": null
  },
  {
@@ -101,42 +101,42 @@
  },
  {
   "source": "Site · travail-emploi.gouv.fr",
-  "articles": 13,
+  "articles": 9,
   "erreur": null
  },
  {
   "source": "Site · dares.travail-emploi.gouv.fr",
-  "articles": 6,
+  "articles": 4,
   "erreur": null
  },
  {
   "source": "Site · francetravail.org",
-  "articles": 92,
-  "erreur": null
- },
- {
-  "source": "Site · francecompetences.fr",
-  "articles": 14,
-  "erreur": null
- },
- {
-  "source": "Site · info.gouv.fr",
-  "articles": 31,
-  "erreur": null
- },
- {
-  "source": "Site · vie-publique.fr",
-  "articles": 94,
-  "erreur": null
- },
- {
-  "source": "Site · insee.fr",
   "articles": 100,
   "erreur": null
  },
  {
+  "source": "Site · francecompetences.fr",
+  "articles": 4,
+  "erreur": null
+ },
+ {
+  "source": "Site · info.gouv.fr",
+  "articles": 35,
+  "erreur": null
+ },
+ {
+  "source": "Site · vie-publique.fr",
+  "articles": 84,
+  "erreur": null
+ },
+ {
+  "source": "Site · insee.fr",
+  "articles": 86,
+  "erreur": null
+ },
+ {
   "source": "Site · ccomptes.fr",
-  "articles": 25,
+  "articles": 24,
   "erreur": null
  },
  {
@@ -146,7 +146,7 @@
  },
  {
   "source": "Site · strategie-plan.gouv.fr",
-  "articles": 4,
+  "articles": 3,
   "erreur": null
  },
  {
@@ -156,27 +156,27 @@
  },
  {
   "source": "Site · lecese.fr",
-  "articles": 5,
+  "articles": 6,
   "erreur": null
  },
  {
   "source": "Site · tnova.fr",
-  "articles": 2,
+  "articles": 0,
   "erreur": null
  },
  {
   "source": "Site · jean-jaures.org",
-  "articles": 15,
+  "articles": 9,
   "erreur": null
  },
  {
   "source": "Site · institutmontaigne.org",
-  "articles": 2,
+  "articles": 3,
   "erreur": null
  },
  {
   "source": "Site · ipp.eu",
-  "articles": 6,
+  "articles": 15,
   "erreur": null
  },
  {
@@ -201,12 +201,12 @@
  },
  {
   "source": "Site · focusrh.com",
-  "articles": 4,
+  "articles": 3,
   "erreur": null
  },
  {
   "source": "Site · ash.tm.fr",
-  "articles": 22,
+  "articles": 17,
   "erreur": null
  },
  {
@@ -226,7 +226,7 @@
  },
  {
   "source": "International · migrants \"labour market integration\"",
-  "articles": 10,
+  "articles": 9,
   "erreur": null
  },
  {
@@ -236,12 +236,12 @@
  },
  {
   "source": "HAL · formation professionnelle",
-  "articles": 4,
+  "articles": 8,
   "erreur": null
  },
  {
   "source": "HAL · insertion professionnelle",
-  "articles": 0,
+  "articles": 1,
   "erreur": null
  },
  {
@@ -291,7 +291,7 @@
  },
  {
   "source": "OpenAlex · intégration des réfugiés emploi",
-  "articles": 12,
+  "articles": 10,
   "erreur": null
  },
  {
