@@ -1,7 +1,7 @@
 [
  {
   "source": "GNews · \"compte personnel de formation\" OR CPF formation",
-  "articles": 46,
+  "articles": 42,
   "erreur": null
  },
  {
@@ -11,12 +11,12 @@
  },
  {
   "source": "GNews · \"formation professionnelle\" réforme OR décret OR rapport",
-  "articles": 62,
+  "articles": 64,
   "erreur": null
  },
  {
   "source": "GNews · apprentissage alternance aide OR réforme OR décret",
-  "articles": 44,
+  "articles": 45,
   "erreur": null
  },
  {
@@ -31,17 +31,17 @@
  },
  {
   "source": "GNews · \"contrat d'engagement jeune\" OR \"missions locales\"",
-  "articles": 11,
+  "articles": 9,
   "erreur": null
  },
  {
   "source": "GNews · \"insertion par l'activité économique\" OR \"chantier d'insertion\"",
-  "articles": 16,
+  "articles": 14,
   "erreur": null
  },
  {
   "source": "GNews · \"école de la deuxième chance\" OR EPIDE OR NEET",
-  "articles": 14,
+  "articles": 13,
   "erreur": null
  },
  {
@@ -61,17 +61,17 @@
  },
  {
   "source": "GNews · réfugiés emploi insertion professionnelle",
-  "articles": 2,
+  "articles": 1,
   "erreur": null
  },
  {
   "source": "GNews · OFII OR \"contrat d'intégration républicaine\" formation",
-  "articles": 2,
+  "articles": 4,
   "erreur": null
  },
  {
   "source": "GNews · étrangers emploi \"France Travail\" OR insertion OR formation",
-  "articles": 37,
+  "articles": 32,
   "erreur": null
  },
  {
@@ -91,22 +91,22 @@
  },
  {
   "source": "GNews · \"métiers en tension\" formation OR recrutement",
-  "articles": 7,
-  "erreur": null
- },
- {
-  "source": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
-  "articles": 11,
-  "erreur": null
- },
- {
-  "source": "Site · travail-emploi.gouv.fr",
   "articles": 9,
   "erreur": null
  },
  {
+  "source": "GNews · \"chômage de longue durée\" OR \"éloignés de l'emploi\"",
+  "articles": 10,
+  "erreur": null
+ },
+ {
+  "source": "Site · travail-emploi.gouv.fr",
+  "articles": 6,
+  "erreur": null
+ },
+ {
   "source": "Site · dares.travail-emploi.gouv.fr",
-  "articles": 4,
+  "articles": 3,
   "erreur": null
  },
  {
@@ -116,32 +116,32 @@
  },
  {
   "source": "Site · francecompetences.fr",
-  "articles": 4,
+  "articles": 7,
   "erreur": null
  },
  {
   "source": "Site · info.gouv.fr",
-  "articles": 35,
+  "articles": 26,
   "erreur": null
  },
  {
   "source": "Site · vie-publique.fr",
-  "articles": 84,
+  "articles": 55,
   "erreur": null
  },
  {
   "source": "Site · insee.fr",
-  "articles": 86,
+  "articles": 55,
   "erreur": null
  },
  {
   "source": "Site · ccomptes.fr",
-  "articles": 24,
+  "articles": 17,
   "erreur": null
  },
  {
   "source": "Site · igas.gouv.fr",
-  "articles": 3,
+  "articles": 1,
   "erreur": null
  },
  {
@@ -166,17 +166,17 @@
  },
  {
   "source": "Site · jean-jaures.org",
-  "articles": 9,
+  "articles": 7,
   "erreur": null
  },
  {
   "source": "Site · institutmontaigne.org",
-  "articles": 3,
+  "articles": 2,
   "erreur": null
  },
  {
   "source": "Site · ipp.eu",
-  "articles": 15,
+  "articles": 18,
   "erreur": null
  },
  {
@@ -201,12 +201,12 @@
  },
  {
   "source": "Site · focusrh.com",
-  "articles": 3,
+  "articles": 2,
   "erreur": null
  },
  {
   "source": "Site · ash.tm.fr",
-  "articles": 17,
+  "articles": 15,
   "erreur": null
  },
  {
@@ -216,17 +216,17 @@
  },
  {
   "source": "International · \"vocational training\" policy OECD OR ILO OR Cedefop",
-  "articles": 4,
+  "articles": 5,
   "erreur": null
  },
  {
   "source": "International · \"active labour market\" policy evaluation",
-  "articles": 1,
+  "articles": 0,
   "erreur": null
  },
  {
   "source": "International · migrants \"labour market integration\"",
-  "articles": 9,
+  "articles": 10,
   "erreur": null
  },
  {
@@ -236,7 +236,7 @@
  },
  {
   "source": "HAL · formation professionnelle",
-  "articles": 8,
+  "articles": 7,
   "erreur": null
  },
  {
@@ -256,7 +256,7 @@
  },
  {
   "source": "HAL · insertion par l'activité économique",
-  "articles": 1,
+  "articles": 0,
   "erreur": null
  },
  {
@@ -291,7 +291,7 @@
  },
  {
   "source": "OpenAlex · intégration des réfugiés emploi",
-  "articles": 10,
+  "articles": 9,
   "erreur": null
  },
  {
